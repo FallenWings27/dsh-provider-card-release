@@ -2,7 +2,279 @@
   "version": 1,
   "note": "R87-K1 · 卡 ↔ 视觉档 ↔ L3 背景视频绑定表（sha256 指向素材库里的那一条资产）。由 scripts/gen-art-scenes.mjs 生成；素材本体在素材库（仓外，只读），仓里只留绑定。rejected 段是历史留档：带 REJECTED 的废片永不进 scenes。 2026-11-02：家族卡条目 form 标明素材所属成员（sourceModel 为原生产目标），只匹配同一形态；缺件保留 1.0 形象。可在 forms[家族/成员][scenes|figures|ambience][档位] 登记其他成员专属素材。",
   "base": "pilot-<no>/video/<file>",
-  "scenes": {},
+  "scenes": {
+    "001": {
+      "deep": {
+        "sha256": "b9d81708aee9e14e0a48e8b64477f2d082351cbcff4ed59af6cfb9c0c098440d",
+        "bytes": 1321497,
+        "name": "B-001-v2-540x808.webm",
+        "source": "pilot-001/video/B-001-v2-540x808.webm",
+        "effort": "high",
+        "artTier": "deep",
+        "bindTier": "deep",
+        "form": "gemini/flash",
+        "sourceModel": "gemini-3.8-flash-tiered"
+      }
+    },
+    "002": {
+      "deep": {
+        "sha256": "957620df6fa3f4c9782fbecb7dcd4442abce881082a89ad8268bf9066d780037",
+        "bytes": 1561192,
+        "name": "B-002-v2-540x808.webm",
+        "source": "pilot-002/video/B-002-v2-540x808.webm",
+        "effort": "high",
+        "artTier": "deep",
+        "bindTier": "deep",
+        "loopStart": 4.9167
+      }
+    },
+    "003": {
+      "extreme": {
+        "sha256": "759fc7da949b0d5e960f98261f2363096bb28c63cdf0e75beed80d98ff5d926b",
+        "bytes": 1595756,
+        "name": "B-003-max-v2-540x808.webm",
+        "source": "pilot-003/video/B-003-max-v2-540x808.webm",
+        "effort": "max",
+        "artTier": "extreme",
+        "bindTier": "extreme",
+        "form": "glm/flash",
+        "sourceModel": "GLM-5.3-Flash"
+      }
+    },
+    "004": {
+      "extreme": {
+        "sha256": "9800d8d585d0244d0886c7f92aef14270481127c677282575356dfe58b20666e",
+        "bytes": 2009381,
+        "name": "B-004-v2-540x808.webm",
+        "source": "pilot-004/video/B-004-v2-540x808.webm",
+        "effort": "max",
+        "artTier": "extreme",
+        "bindTier": "extreme",
+        "loopStart": 5.25
+      }
+    },
+    "005": {
+      "deep": {
+        "sha256": "4ccd0c87983707b2b3702d0349076b466b326fdec2c2a97bd3d570a4ffea1430",
+        "bytes": 1905106,
+        "name": "B-005-v2-540x808.webm",
+        "source": "pilot-005/video/B-005-v2-540x808.webm",
+        "effort": "high",
+        "artTier": "deep",
+        "bindTier": "deep"
+      }
+    },
+    "006": {
+      "plain": {
+        "sha256": "0e266cf45b0fc1382661f0f941bc4e3efae8b832dd587c92fa8a39d9c104ed58",
+        "bytes": 952078,
+        "name": "B-006-max-v2-540x808.webm",
+        "source": "pilot-006/video/B-006-max-v2-540x808.webm",
+        "effort": "max",
+        "artTier": "extreme",
+        "bindTier": "plain"
+      }
+    },
+    "007": {
+      "plain": {
+        "sha256": "65f32463ad72610945fb0bdd3c72f0d5a9103c71c733f46525e58c486a0bd66a",
+        "bytes": 1419936,
+        "name": "B-007-v2-540x808.webm",
+        "source": "pilot-007/video/B-007-v2-540x808.webm",
+        "effort": "max",
+        "artTier": "extreme",
+        "bindTier": "plain",
+        "form": "deepseek/flash",
+        "sourceModel": "deepseek-v4.1-flash"
+      }
+    },
+    "008": {
+      "plain": {
+        "sha256": "925cdc3db8628adb16bd1b2702554b9cfa420d7c77ec0e7aef1bd9e8e63890ab",
+        "bytes": 1754279,
+        "name": "B-008-v2-540x808.webm",
+        "source": "pilot-008/video/B-008-v2-540x808.webm",
+        "effort": "max",
+        "artTier": "extreme",
+        "bindTier": "plain"
+      }
+    },
+    "009": {
+      "deep": {
+        "sha256": "bee455c8cb3f3af253b207e3c93b72822c2145440ee84d60c83c7afc3cbbac57",
+        "bytes": 1584851,
+        "name": "B-009-v4-540x808.webm",
+        "source": "pilot-009/video/B-009-v4-540x808.webm",
+        "effort": "high",
+        "artTier": "deep",
+        "bindTier": "deep",
+        "form": "anthropic/opus",
+        "sourceModel": "claude-opus-5-5"
+      }
+    },
+    "010": {
+      "deep": {
+        "sha256": "fc388822eb9ab53a7b4e34568f8d95d8771ce26a9c8d7d8f3d2f6f4db3f76b4a",
+        "bytes": 800837,
+        "name": "B-010-v2-540x808.webm",
+        "source": "pilot-010/video/B-010-v2-540x808.webm",
+        "effort": "high",
+        "artTier": "deep",
+        "bindTier": "deep",
+        "form": "openai/sol",
+        "sourceModel": "gpt-6.1-sol"
+      }
+    },
+    "011": {
+      "extreme": {
+        "sha256": "d0288191740d2b078a53b7ee135ec2bfe6b1589e1e9da9ad66656837ad1aae18",
+        "bytes": 1509634,
+        "name": "B-011-v2-540x808.webm",
+        "source": "pilot-011/video/B-011-v2-540x808.webm",
+        "effort": "xhigh",
+        "artTier": "extreme",
+        "bindTier": "extreme",
+        "form": "qwen/flash",
+        "sourceModel": "qfmodel"
+      }
+    },
+    "012": {
+      "plain": {
+        "sha256": "42a380db0b294f6b827fc645b95ba6680de2eb6a6b64494f29400e1e3ebdef2b",
+        "bytes": 1515166,
+        "name": "B-012-v2-540x808.webm",
+        "source": "pilot-012/video/B-012-v2-540x808.webm",
+        "effort": "max",
+        "artTier": "extreme",
+        "bindTier": "plain",
+        "loopStart": 4.6667
+      }
+    },
+    "013": {
+      "deep": {
+        "sha256": "d753224e9e8ccafcbfefe6919e4c7494d5b328cd91ac7f5ce1723b1531818bde",
+        "bytes": 1231696,
+        "name": "B-013-v5-540x808.webm",
+        "source": "pilot-013/video/B-013-v5-540x808.webm",
+        "effort": "max",
+        "artTier": "extreme",
+        "bindTier": "deep"
+      }
+    },
+    "014": {
+      "extreme": {
+        "sha256": "711aef6812b61a33ff0ed3ed62a9f2098294a0f1a69a335f9f7f5e66baf52d42",
+        "bytes": 1534237,
+        "name": "B-014-v2-540x808.webm",
+        "source": "pilot-014/video/B-014-v2-540x808.webm",
+        "effort": "xhigh",
+        "artTier": "extreme",
+        "bindTier": "extreme",
+        "loopStart": 4
+      }
+    },
+    "015": {
+      "plain": {
+        "sha256": "f3b59d3cff12acb6145716305884a0914240e84217bbf4fb6d4a406087efe39b",
+        "bytes": 630502,
+        "name": "B-015-v2-540x808.webm",
+        "source": "pilot-015/video/B-015-v2-540x808.webm",
+        "effort": "max",
+        "artTier": "extreme",
+        "bindTier": "plain"
+      }
+    },
+    "016": {
+      "plain": {
+        "sha256": "0855972c6f2d15b817ae3842a8390a13335d04de58c220c3e90a58a03e9dcdb4",
+        "bytes": 2056377,
+        "name": "B-016-v2-540x808.webm",
+        "source": "pilot-016/video/B-016-v2-540x808.webm",
+        "effort": "max",
+        "artTier": "extreme",
+        "bindTier": "plain",
+        "loopStart": 5.25
+      }
+    },
+    "017": {
+      "plain": {
+        "sha256": "ef16b693bc3fa233a6d792d0cb32a2de498d6a4fb202526e490da051650e8753",
+        "bytes": 2534424,
+        "name": "B-017-max-540x808.webm",
+        "source": "pilot-017/video/B-017-max-540x808.webm",
+        "effort": "max",
+        "artTier": "extreme",
+        "bindTier": "plain"
+      }
+    },
+    "018": {
+      "plain": {
+        "sha256": "0772f8092330c813961cb2dda76ebadf0eccb6c20488bc2f77d4447f0a628dea",
+        "bytes": 1532599,
+        "name": "B-018-max-540x808.webm",
+        "source": "pilot-018/video/B-018-max-540x808.webm",
+        "effort": "max",
+        "artTier": "extreme",
+        "bindTier": "plain",
+        "loopStart": 5
+      }
+    },
+    "019": {
+      "plain": {
+        "sha256": "e46e9aaeb0e4b0c093944e8a370f14e246acdf5652fdfcae64ad0fce45435f6e",
+        "bytes": 2549108,
+        "name": "B-019-max-540x808.webm",
+        "source": "pilot-019/video/B-019-max-540x808.webm",
+        "effort": "max",
+        "artTier": "extreme",
+        "bindTier": "plain"
+      }
+    },
+    "020": {
+      "plain": {
+        "sha256": "efdd5ba3e5877e664d3b9cf0b6b4d5c89c540b8e91e2ced5ecbbac65e96d5ac6",
+        "bytes": 1350139,
+        "name": "B-020-max-540x808.webm",
+        "source": "pilot-020/video/B-020-max-540x808.webm",
+        "effort": "max",
+        "artTier": "extreme",
+        "bindTier": "plain"
+      }
+    },
+    "021": {
+      "plain": {
+        "sha256": "6f4d2930e06850a7b1c98866ea1852f827d1d590fe3d23b3232ee66bc13244ad",
+        "bytes": 2212410,
+        "name": "B-021-max-540x808.webm",
+        "source": "pilot-021/video/B-021-max-540x808.webm",
+        "effort": "max",
+        "artTier": "extreme",
+        "bindTier": "plain"
+      }
+    },
+    "022": {
+      "plain": {
+        "sha256": "d638950b7fbe7bd7229a53f14e0de017c5c2553dca8f815da47ce6811ba492ba",
+        "bytes": 2192102,
+        "name": "B-022-max-540x808.webm",
+        "source": "pilot-022/video/B-022-max-540x808.webm",
+        "effort": "max",
+        "artTier": "extreme",
+        "bindTier": "plain"
+      }
+    },
+    "023": {
+      "plain": {
+        "sha256": "b55f501c21234f7c9d7153b2353ad913ea7896d4b899fbe2623e81759ff40725",
+        "bytes": 1909614,
+        "name": "B-023-max-540x808.webm",
+        "source": "pilot-023/video/B-023-max-540x808.webm",
+        "effort": "max",
+        "artTier": "extreme",
+        "bindTier": "plain"
+      }
+    }
+  },
   "rejected": [
     {
       "no": "009",
@@ -24,6 +296,457 @@
     }
   ],
   "forms": {
+    "qwen/max": {
+      "scenes": {
+        "extreme": {
+          "sha256": "648a3ae6950e3f6f6c48113d78c88af23d4baef3466a1bab12b48481707d7120",
+          "bytes": 1238011,
+          "name": "B-011-max-v5-mcode-h3-540x808.webm",
+          "source": "pilot-011/video/B-011-max-v5-mcode-h3-540x808.webm",
+          "effort": "xhigh",
+          "artTier": "extreme",
+          "bindTier": "extreme",
+          "form": "qwen/max",
+          "sourceModel": "qfmodel"
+        },
+        "plain": {
+          "sha256": "b7177f461e5142471fbcfccabe67d2c9555e334d0a835c3120c522631122de12",
+          "bytes": 933197,
+          "name": "r120-011-qwen-max-plain-540x808.webm",
+          "source": "r120/r120-011-qwen-max-plain-540x808.webm",
+          "effort": "low",
+          "artTier": "plain",
+          "bindTier": "plain",
+          "form": "qwen/max",
+          "sourceModel": "qfmodel",
+          "loopStart": 5.0833
+        },
+        "std": {
+          "sha256": "b7177f461e5142471fbcfccabe67d2c9555e334d0a835c3120c522631122de12",
+          "bytes": 933197,
+          "name": "r120-011-qwen-max-plain-540x808.webm",
+          "source": "r120/r120-011-qwen-max-plain-540x808.webm",
+          "effort": "low",
+          "artTier": "std",
+          "bindTier": "std",
+          "form": "qwen/max",
+          "sourceModel": "qfmodel",
+          "loopStart": 5.0833
+        },
+        "deep": {
+          "sha256": "b4b0369cff6a196ee5999e43682092e91e799f36c228f8596df0cb6a5cbe9856",
+          "bytes": 877304,
+          "name": "r120-011-qwen-max-deep-540x808.webm",
+          "source": "r120/r120-011-qwen-max-deep-540x808.webm",
+          "effort": "high",
+          "artTier": "deep",
+          "bindTier": "deep",
+          "form": "qwen/max",
+          "sourceModel": "qfmodel",
+          "loopStart": 5.0833
+        }
+      }
+    },
+    "gemini/argon": {
+      "scenes": {
+        "plain": {
+          "sha256": "8cb7e7a1f04416b3373a19baf28744971d4a1003df0293e84610b47046294e34",
+          "bytes": 813643,
+          "name": "r120-001-gemini-argon-plain-540x808.webm",
+          "source": "r120/r120-001-gemini-argon-plain-540x808.webm",
+          "effort": "low",
+          "artTier": "plain",
+          "bindTier": "plain",
+          "form": "gemini/argon",
+          "sourceModel": "gemini-4-argon",
+          "loopStart": 5.0833
+        },
+        "std": {
+          "sha256": "8cb7e7a1f04416b3373a19baf28744971d4a1003df0293e84610b47046294e34",
+          "bytes": 813643,
+          "name": "r120-001-gemini-argon-plain-540x808.webm",
+          "source": "r120/r120-001-gemini-argon-plain-540x808.webm",
+          "effort": "low",
+          "artTier": "std",
+          "bindTier": "std",
+          "form": "gemini/argon",
+          "sourceModel": "gemini-4-argon",
+          "loopStart": 5.0833
+        },
+        "deep": {
+          "sha256": "4521ce4a8eaf3e4b48e3213eb45ee2de3459bdff4a35ad30e8418f0a0e8b15de",
+          "bytes": 1182069,
+          "name": "r120-001-gemini-argon-deep-540x808.webm",
+          "source": "r120/r120-001-gemini-argon-deep-540x808.webm",
+          "effort": "high",
+          "artTier": "deep",
+          "bindTier": "deep",
+          "form": "gemini/argon",
+          "sourceModel": "gemini-4-argon",
+          "loopStart": 5.0833
+        }
+      }
+    },
+    "gemini/hydrogen": {
+      "scenes": {
+        "deep": {
+          "sha256": "74b2e6431c4965606b604d866762633500b5630e432fa449f531b514f0fb8c3a",
+          "bytes": 910464,
+          "name": "r120-001-gemini-hydrogen-deep-540x808.webm",
+          "source": "r120/r120-001-gemini-hydrogen-deep-540x808.webm",
+          "effort": "high",
+          "artTier": "deep",
+          "bindTier": "deep",
+          "form": "gemini/hydrogen",
+          "sourceModel": "gemini-4-hydrogen",
+          "loopStart": 5.0833
+        },
+        "plain": {
+          "sha256": "0e3887bb6711176d7bef014b7575ba8cad73fc9c02bc5bf960f90a02f52cc751",
+          "bytes": 985999,
+          "name": "r120-001-gemini-hydrogen-plain-540x808.webm",
+          "source": "r120/r120-001-gemini-hydrogen-plain-540x808.webm",
+          "effort": "low",
+          "artTier": "plain",
+          "bindTier": "plain",
+          "form": "gemini/hydrogen",
+          "sourceModel": "gemini-4-hydrogen",
+          "loopStart": 5.0833
+        },
+        "std": {
+          "sha256": "0e3887bb6711176d7bef014b7575ba8cad73fc9c02bc5bf960f90a02f52cc751",
+          "bytes": 985999,
+          "name": "r120-001-gemini-hydrogen-plain-540x808.webm",
+          "source": "r120/r120-001-gemini-hydrogen-plain-540x808.webm",
+          "effort": "low",
+          "artTier": "std",
+          "bindTier": "std",
+          "form": "gemini/hydrogen",
+          "sourceModel": "gemini-4-hydrogen",
+          "loopStart": 5.0833
+        }
+      }
+    },
+    "gemini/carbon": {
+      "scenes": {
+        "deep": {
+          "sha256": "173006ea2d7c7033ced86f129741a62ffcbbd4a3b8a00cdbcf462b75f1018c2e",
+          "bytes": 844574,
+          "name": "r120-001-gemini-carbon-deep-540x808.webm",
+          "source": "r120/r120-001-gemini-carbon-deep-540x808.webm",
+          "effort": "high",
+          "artTier": "deep",
+          "bindTier": "deep",
+          "form": "gemini/carbon",
+          "sourceModel": "gemini-4-carbon",
+          "loopStart": 5.0833
+        },
+        "plain": {
+          "sha256": "136db577ddebc48210393e4e95aa00ffef470f4946964a0a64fd269acb2da9b2",
+          "bytes": 1066839,
+          "name": "r120-001-gemini-carbon-plain-540x808.webm",
+          "source": "r120/r120-001-gemini-carbon-plain-540x808.webm",
+          "effort": "low",
+          "artTier": "plain",
+          "bindTier": "plain",
+          "form": "gemini/carbon",
+          "sourceModel": "gemini-4-carbon",
+          "loopStart": 5.0833
+        },
+        "std": {
+          "sha256": "136db577ddebc48210393e4e95aa00ffef470f4946964a0a64fd269acb2da9b2",
+          "bytes": 1066839,
+          "name": "r120-001-gemini-carbon-plain-540x808.webm",
+          "source": "r120/r120-001-gemini-carbon-plain-540x808.webm",
+          "effort": "low",
+          "artTier": "std",
+          "bindTier": "std",
+          "form": "gemini/carbon",
+          "sourceModel": "gemini-4-carbon",
+          "loopStart": 5.0833
+        }
+      }
+    },
+    "gemini/neon": {
+      "scenes": {
+        "plain": {
+          "sha256": "e11d3154bf5e89bedcc94a9d2d8e41dce33fce9764be681a87776928a4df8611",
+          "bytes": 898651,
+          "name": "r120-001-gemini-neon-plain-540x808.webm",
+          "source": "r120/r120-001-gemini-neon-plain-540x808.webm",
+          "effort": "low",
+          "artTier": "plain",
+          "bindTier": "plain",
+          "form": "gemini/neon",
+          "sourceModel": "gemini-4-neon",
+          "loopStart": 5.0833
+        },
+        "std": {
+          "sha256": "e11d3154bf5e89bedcc94a9d2d8e41dce33fce9764be681a87776928a4df8611",
+          "bytes": 898651,
+          "name": "r120-001-gemini-neon-plain-540x808.webm",
+          "source": "r120/r120-001-gemini-neon-plain-540x808.webm",
+          "effort": "low",
+          "artTier": "std",
+          "bindTier": "std",
+          "form": "gemini/neon",
+          "sourceModel": "gemini-4-neon",
+          "loopStart": 5.0833
+        },
+        "deep": {
+          "sha256": "3aec93f16f6e64058c7977c92ad7a58ccfcbb0775d31ca7804f9b553c1017ccb",
+          "bytes": 738801,
+          "name": "r120-001-gemini-neon-deep-540x808.webm",
+          "source": "r120/r120-001-gemini-neon-deep-540x808.webm",
+          "effort": "high",
+          "artTier": "deep",
+          "bindTier": "deep",
+          "form": "gemini/neon",
+          "sourceModel": "gemini-4-neon",
+          "loopStart": 5.0833
+        }
+      }
+    },
+    "anthropic/fable": {
+      "scenes": {
+        "deep": {
+          "sha256": "ae69ca5bf17de4bae399b838b095406a708292f284f8d65ca90f91342a509f5a",
+          "bytes": 1212086,
+          "name": "r120-009-anthropic-fable-deep-540x808.webm",
+          "source": "r120/r120-009-anthropic-fable-deep-540x808.webm",
+          "effort": "high",
+          "artTier": "deep",
+          "bindTier": "deep",
+          "form": "anthropic/fable",
+          "sourceModel": "claude-fable-5-2",
+          "loopStart": 5.0833
+        },
+        "plain": {
+          "sha256": "ab9e1d344bac551598e9f2e1f440598776d40893f3ad60556e8c87a036ad5785",
+          "bytes": 792573,
+          "name": "r119-009-anthropic-fable-plain-540x808.webm",
+          "source": "r119/r119-009-anthropic-fable-plain-540x808.webm",
+          "effort": "low",
+          "artTier": "plain",
+          "bindTier": "plain",
+          "form": "anthropic/fable",
+          "sourceModel": "gflow/omni-1.2-flash",
+          "loopStart": 5.0833
+        },
+        "std": {
+          "sha256": "ab9e1d344bac551598e9f2e1f440598776d40893f3ad60556e8c87a036ad5785",
+          "bytes": 792573,
+          "name": "r119-009-anthropic-fable-plain-540x808.webm",
+          "source": "r119/r119-009-anthropic-fable-plain-540x808.webm",
+          "effort": "low",
+          "artTier": "std",
+          "bindTier": "std",
+          "form": "anthropic/fable",
+          "sourceModel": "gflow/omni-1.2-flash",
+          "loopStart": 5.0833
+        }
+      }
+    },
+    "anthropic/sonnet": {
+      "scenes": {
+        "deep": {
+          "sha256": "fd0ed235ce3a349a73205c836575c2e4e1d2ec4482e123116afc00cb46919510",
+          "bytes": 456895,
+          "name": "r120-009-anthropic-sonnet-deep-540x808.webm",
+          "source": "r120/r120-009-anthropic-sonnet-deep-540x808.webm",
+          "effort": "high",
+          "artTier": "deep",
+          "bindTier": "deep",
+          "form": "anthropic/sonnet",
+          "sourceModel": "claude-sonnet-5-5",
+          "loopStart": 5.0833
+        },
+        "plain": {
+          "sha256": "6dad9857aa42e39ab1a91116af6367c7361c7e25103518c4e8fc3d9e3d909ee4",
+          "bytes": 840209,
+          "name": "r120-009-anthropic-sonnet-plain-540x808.webm",
+          "source": "r120/r120-009-anthropic-sonnet-plain-540x808.webm",
+          "effort": "low",
+          "artTier": "plain",
+          "bindTier": "plain",
+          "form": "anthropic/sonnet",
+          "sourceModel": "claude-sonnet-5-5",
+          "loopStart": 5.0833
+        },
+        "std": {
+          "sha256": "6dad9857aa42e39ab1a91116af6367c7361c7e25103518c4e8fc3d9e3d909ee4",
+          "bytes": 840209,
+          "name": "r120-009-anthropic-sonnet-plain-540x808.webm",
+          "source": "r120/r120-009-anthropic-sonnet-plain-540x808.webm",
+          "effort": "low",
+          "artTier": "std",
+          "bindTier": "std",
+          "form": "anthropic/sonnet",
+          "sourceModel": "claude-sonnet-5-5",
+          "loopStart": 5.0833
+        }
+      }
+    },
+    "anthropic/haiku": {
+      "scenes": {
+        "deep": {
+          "sha256": "0bcf9e31861d55423f449fc0af7d68827a5a7cb4502bb47f3ae14e4d0b08d35a",
+          "bytes": 799426,
+          "name": "r120-009-anthropic-haiku-deep-540x808.webm",
+          "source": "r120/r120-009-anthropic-haiku-deep-540x808.webm",
+          "effort": "high",
+          "artTier": "deep",
+          "bindTier": "deep",
+          "form": "anthropic/haiku",
+          "sourceModel": "claude-haiku-5-5",
+          "loopStart": 5.0833
+        },
+        "plain": {
+          "sha256": "8256d9b75043d2a1481f950edc0271c40451159bdb6937383549514f395add07",
+          "bytes": 773439,
+          "name": "r120-009-anthropic-haiku-plain-540x808.webm",
+          "source": "r120/r120-009-anthropic-haiku-plain-540x808.webm",
+          "effort": "low",
+          "artTier": "plain",
+          "bindTier": "plain",
+          "form": "anthropic/haiku",
+          "sourceModel": "claude-haiku-5-5",
+          "loopStart": 5.0833
+        },
+        "std": {
+          "sha256": "8256d9b75043d2a1481f950edc0271c40451159bdb6937383549514f395add07",
+          "bytes": 773439,
+          "name": "r120-009-anthropic-haiku-plain-540x808.webm",
+          "source": "r120/r120-009-anthropic-haiku-plain-540x808.webm",
+          "effort": "low",
+          "artTier": "std",
+          "bindTier": "std",
+          "form": "anthropic/haiku",
+          "sourceModel": "claude-haiku-5-5",
+          "loopStart": 5.0833
+        }
+      }
+    },
+    "openai/astra": {
+      "scenes": {
+        "deep": {
+          "sha256": "29581d5b2f9107b64de0d6ddeb35a1dc6650947042d62893cc92e7b730c4aaec",
+          "bytes": 1193277,
+          "name": "r120-010-openai-astra-deep-540x808.webm",
+          "source": "r120/r120-010-openai-astra-deep-540x808.webm",
+          "effort": "high",
+          "artTier": "deep",
+          "bindTier": "deep",
+          "form": "openai/astra",
+          "sourceModel": "gpt-6.2-astra",
+          "loopStart": 5.0833
+        },
+        "plain": {
+          "sha256": "b4cbf4a5843970687f6fde68e8afc7cd34be1e6ab2a5c202aed58576f8750db5",
+          "bytes": 1124639,
+          "name": "r120-010-openai-astra-plain-540x808.webm",
+          "source": "r120/r120-010-openai-astra-plain-540x808.webm",
+          "effort": "low",
+          "artTier": "plain",
+          "bindTier": "plain",
+          "form": "openai/astra",
+          "sourceModel": "gpt-6.2-astra",
+          "loopStart": 5.0833
+        },
+        "std": {
+          "sha256": "b4cbf4a5843970687f6fde68e8afc7cd34be1e6ab2a5c202aed58576f8750db5",
+          "bytes": 1124639,
+          "name": "r120-010-openai-astra-plain-540x808.webm",
+          "source": "r120/r120-010-openai-astra-plain-540x808.webm",
+          "effort": "low",
+          "artTier": "std",
+          "bindTier": "std",
+          "form": "openai/astra",
+          "sourceModel": "gpt-6.2-astra",
+          "loopStart": 5.0833
+        }
+      }
+    },
+    "openai/terra": {
+      "scenes": {
+        "deep": {
+          "sha256": "fc86f3aa351a7d95ca327ad65a493798aa1f1de436007cd70e9b653bb8325966",
+          "bytes": 740354,
+          "name": "r120-010-openai-terra-deep-540x808.webm",
+          "source": "r120/r120-010-openai-terra-deep-540x808.webm",
+          "effort": "high",
+          "artTier": "deep",
+          "bindTier": "deep",
+          "form": "openai/terra",
+          "sourceModel": "gpt-6.2-terra",
+          "loopStart": 5.0833
+        },
+        "plain": {
+          "sha256": "354d062fc26133f481b9d4ac1ea780c2e90d6e207c2d0eb20442f44a318bacca",
+          "bytes": 702052,
+          "name": "r120-010-openai-terra-plain-540x808.webm",
+          "source": "r120/r120-010-openai-terra-plain-540x808.webm",
+          "effort": "low",
+          "artTier": "plain",
+          "bindTier": "plain",
+          "form": "openai/terra",
+          "sourceModel": "gpt-6.2-terra",
+          "loopStart": 5.0833
+        },
+        "std": {
+          "sha256": "354d062fc26133f481b9d4ac1ea780c2e90d6e207c2d0eb20442f44a318bacca",
+          "bytes": 702052,
+          "name": "r120-010-openai-terra-plain-540x808.webm",
+          "source": "r120/r120-010-openai-terra-plain-540x808.webm",
+          "effort": "low",
+          "artTier": "std",
+          "bindTier": "std",
+          "form": "openai/terra",
+          "sourceModel": "gpt-6.2-terra",
+          "loopStart": 5.0833
+        }
+      }
+    },
+    "openai/luna": {
+      "scenes": {
+        "deep": {
+          "sha256": "4addf250f6890d94f4ad25518df4bb305ba2feaaa3def68614fc4b5d9cc13ed3",
+          "bytes": 647159,
+          "name": "r120-010-openai-luna-deep-540x808.webm",
+          "source": "r120/r120-010-openai-luna-deep-540x808.webm",
+          "effort": "high",
+          "artTier": "deep",
+          "bindTier": "deep",
+          "form": "openai/luna",
+          "sourceModel": "gpt-6-luna",
+          "loopStart": 5.0833
+        },
+        "plain": {
+          "sha256": "07bd0974df06a187c44eee0ee10facf789e5bd6022c0d990d9c124184a275a1a",
+          "bytes": 706303,
+          "name": "r120-010-openai-luna-plain-540x808.webm",
+          "source": "r120/r120-010-openai-luna-plain-540x808.webm",
+          "effort": "low",
+          "artTier": "plain",
+          "bindTier": "plain",
+          "form": "openai/luna",
+          "sourceModel": "gpt-6-luna",
+          "loopStart": 5.0833
+        },
+        "std": {
+          "sha256": "07bd0974df06a187c44eee0ee10facf789e5bd6022c0d990d9c124184a275a1a",
+          "bytes": 706303,
+          "name": "r120-010-openai-luna-plain-540x808.webm",
+          "source": "r120/r120-010-openai-luna-plain-540x808.webm",
+          "effort": "low",
+          "artTier": "std",
+          "bindTier": "std",
+          "form": "openai/luna",
+          "sourceModel": "gpt-6-luna",
+          "loopStart": 5.0833
+        }
+      }
+    },
     "glm/flagship": {
       "scenes": {
         "extreme": {
@@ -36,6 +759,322 @@
           "bindTier": "extreme",
           "form": "glm/flagship",
           "sourceModel": "glm-5.3"
+        },
+        "plain": {
+          "sha256": "a6563b252f26fabca46a7857b53126a730c0b9f6c09b405b86a5317a322312f7",
+          "bytes": 1048904,
+          "name": "r120-003-glm-flagship-plain-540x808.webm",
+          "source": "r120/r120-003-glm-flagship-plain-540x808.webm",
+          "effort": "low",
+          "artTier": "plain",
+          "bindTier": "plain",
+          "form": "glm/flagship",
+          "sourceModel": "glm-5.3",
+          "loopStart": 5.0833
+        },
+        "std": {
+          "sha256": "a6563b252f26fabca46a7857b53126a730c0b9f6c09b405b86a5317a322312f7",
+          "bytes": 1048904,
+          "name": "r120-003-glm-flagship-plain-540x808.webm",
+          "source": "r120/r120-003-glm-flagship-plain-540x808.webm",
+          "effort": "low",
+          "artTier": "std",
+          "bindTier": "std",
+          "form": "glm/flagship",
+          "sourceModel": "glm-5.3",
+          "loopStart": 5.0833
+        },
+        "deep": {
+          "sha256": "52615003c8962898db1ae68b201935bfdafce3212e025fe718ed27303d0d7a6f",
+          "bytes": 922645,
+          "name": "r120-003-glm-flagship-deep-540x808.webm",
+          "source": "r120/r120-003-glm-flagship-deep-540x808.webm",
+          "effort": "high",
+          "artTier": "deep",
+          "bindTier": "deep",
+          "form": "glm/flagship",
+          "sourceModel": "glm-5.3",
+          "loopStart": 5.0833
+        }
+      }
+    },
+    "deepseek/pro": {
+      "scenes": {
+        "plain": {
+          "sha256": "b8e6cfd9b130e64b2292a15beab18b03dd02289ade33663ed6404c94b3a3b1b2",
+          "bytes": 1007055,
+          "name": "r120-007-deepseek-pro-plain-540x808.webm",
+          "source": "r120/r120-007-deepseek-pro-plain-540x808.webm",
+          "effort": "low",
+          "artTier": "plain",
+          "bindTier": "plain",
+          "form": "deepseek/pro",
+          "sourceModel": "deepseek-v4-pro",
+          "loopStart": 5.0833
+        },
+        "deep": {
+          "sha256": "67bde3790ea5ad42db405d0db9795bc8d83ff77099a75a3ad53932b9f8161e00",
+          "bytes": 757158,
+          "name": "r120-007-deepseek-pro-deep-540x808.webm",
+          "source": "r120/r120-007-deepseek-pro-deep-540x808.webm",
+          "effort": "high",
+          "artTier": "deep",
+          "bindTier": "deep",
+          "form": "deepseek/pro",
+          "sourceModel": "deepseek-v4-pro",
+          "loopStart": 5.0833
+        },
+        "std": {
+          "sha256": "b8e6cfd9b130e64b2292a15beab18b03dd02289ade33663ed6404c94b3a3b1b2",
+          "bytes": 1007055,
+          "name": "r120-007-deepseek-pro-plain-540x808.webm",
+          "source": "r120/r120-007-deepseek-pro-plain-540x808.webm",
+          "effort": "low",
+          "artTier": "std",
+          "bindTier": "std",
+          "form": "deepseek/pro",
+          "sourceModel": "deepseek-v4-pro",
+          "loopStart": 5.0833
+        }
+      }
+    },
+    "anthropic/opus": {
+      "scenes": {
+        "plain": {
+          "sha256": "983fb32581b2b557ef4397e573a531e414e60d6cc5dbea0b656cc3c012d80c5f",
+          "bytes": 939334,
+          "name": "r120-009-anthropic-opus-plain-540x808.webm",
+          "source": "r120/r120-009-anthropic-opus-plain-540x808.webm",
+          "effort": "low",
+          "artTier": "plain",
+          "bindTier": "plain",
+          "form": "anthropic/opus",
+          "sourceModel": "claude-opus-5-5",
+          "loopStart": 5.0833
+        },
+        "std": {
+          "sha256": "983fb32581b2b557ef4397e573a531e414e60d6cc5dbea0b656cc3c012d80c5f",
+          "bytes": 939334,
+          "name": "r120-009-anthropic-opus-plain-540x808.webm",
+          "source": "r120/r120-009-anthropic-opus-plain-540x808.webm",
+          "effort": "low",
+          "artTier": "std",
+          "bindTier": "std",
+          "form": "anthropic/opus",
+          "sourceModel": "claude-opus-5-5",
+          "loopStart": 5.0833
+        },
+        "deep": {
+          "sha256": "ed5575cc83a22a4bb3803da417375157e8654b9f60458aeb6fc05cfca4795049",
+          "bytes": 702205,
+          "name": "r120-009-anthropic-opus-deep-540x808.webm",
+          "source": "r120/r120-009-anthropic-opus-deep-540x808.webm",
+          "effort": "high",
+          "artTier": "deep",
+          "bindTier": "deep",
+          "form": "anthropic/opus",
+          "sourceModel": "claude-opus-5-5",
+          "loopStart": 5.0833
+        }
+      }
+    },
+    "gemini/flash": {
+      "scenes": {
+        "plain": {
+          "sha256": "7a9dce2db93da87306cb76e4b9f393c442c4ad3821fcf810bf19b95a9a271d0e",
+          "bytes": 791032,
+          "name": "r120-001-gemini-flash-plain-540x808.webm",
+          "source": "r120/r120-001-gemini-flash-plain-540x808.webm",
+          "effort": "low",
+          "artTier": "plain",
+          "bindTier": "plain",
+          "form": "gemini/flash",
+          "sourceModel": "gemini-4-flash",
+          "loopStart": 5.0833
+        },
+        "std": {
+          "sha256": "7a9dce2db93da87306cb76e4b9f393c442c4ad3821fcf810bf19b95a9a271d0e",
+          "bytes": 791032,
+          "name": "r120-001-gemini-flash-plain-540x808.webm",
+          "source": "r120/r120-001-gemini-flash-plain-540x808.webm",
+          "effort": "low",
+          "artTier": "std",
+          "bindTier": "std",
+          "form": "gemini/flash",
+          "sourceModel": "gemini-4-flash",
+          "loopStart": 5.0833
+        },
+        "deep": {
+          "sha256": "676348d9c6487537e8965a5638b6e88078bf841bb5fa686f9f8f91b706cc8083",
+          "bytes": 1007042,
+          "name": "r120-001-gemini-flash-deep-540x808.webm",
+          "source": "r120/r120-001-gemini-flash-deep-540x808.webm",
+          "effort": "high",
+          "artTier": "deep",
+          "bindTier": "deep",
+          "form": "gemini/flash",
+          "sourceModel": "gemini-4-flash",
+          "loopStart": 5.0833
+        }
+      }
+    },
+    "glm/flash": {
+      "scenes": {
+        "plain": {
+          "sha256": "057279e5ad70cd47bb69d36f6de2f34ab93942401f0c5ff964169214ebc83226",
+          "bytes": 1048553,
+          "name": "r120-003-glm-flash-plain-540x808.webm",
+          "source": "r120/r120-003-glm-flash-plain-540x808.webm",
+          "effort": "low",
+          "artTier": "plain",
+          "bindTier": "plain",
+          "form": "glm/flash",
+          "sourceModel": "glm-4-flash",
+          "loopStart": 5.0833
+        },
+        "std": {
+          "sha256": "057279e5ad70cd47bb69d36f6de2f34ab93942401f0c5ff964169214ebc83226",
+          "bytes": 1048553,
+          "name": "r120-003-glm-flash-plain-540x808.webm",
+          "source": "r120/r120-003-glm-flash-plain-540x808.webm",
+          "effort": "low",
+          "artTier": "std",
+          "bindTier": "std",
+          "form": "glm/flash",
+          "sourceModel": "glm-4-flash",
+          "loopStart": 5.0833
+        },
+        "deep": {
+          "sha256": "8345c3b2faf0b8aaa995ddd1f4d5ccf5491fe3180d1a4e9bb11bc2c3fb44351a",
+          "bytes": 920541,
+          "name": "r120-003-glm-flash-deep-540x808.webm",
+          "source": "r120/r120-003-glm-flash-deep-540x808.webm",
+          "effort": "high",
+          "artTier": "deep",
+          "bindTier": "deep",
+          "form": "glm/flash",
+          "sourceModel": "glm-4-flash",
+          "loopStart": 5.0833
+        }
+      }
+    },
+    "openai/sol": {
+      "scenes": {
+        "plain": {
+          "sha256": "b7e0759230f83d23e8ed3c794e2ec9f40a1ca9feeecbf04e28d5bed5094ab54f",
+          "bytes": 731933,
+          "name": "r120-010-openai-sol-plain-540x808.webm",
+          "source": "r120/r120-010-openai-sol-plain-540x808.webm",
+          "effort": "low",
+          "artTier": "plain",
+          "bindTier": "plain",
+          "form": "openai/sol",
+          "sourceModel": "gpt-6.2-sol",
+          "loopStart": 5.0833
+        },
+        "std": {
+          "sha256": "b7e0759230f83d23e8ed3c794e2ec9f40a1ca9feeecbf04e28d5bed5094ab54f",
+          "bytes": 731933,
+          "name": "r120-010-openai-sol-plain-540x808.webm",
+          "source": "r120/r120-010-openai-sol-plain-540x808.webm",
+          "effort": "low",
+          "artTier": "std",
+          "bindTier": "std",
+          "form": "openai/sol",
+          "sourceModel": "gpt-6.2-sol",
+          "loopStart": 5.0833
+        },
+        "deep": {
+          "sha256": "7cdb36acffe849abf7d497220e31bd2819fe7d195fbb7999783dafb4c5b7a867",
+          "bytes": 524694,
+          "name": "r120-010-openai-sol-deep-540x808.webm",
+          "source": "r120/r120-010-openai-sol-deep-540x808.webm",
+          "effort": "high",
+          "artTier": "deep",
+          "bindTier": "deep",
+          "form": "openai/sol",
+          "sourceModel": "gpt-6.2-sol",
+          "loopStart": 5.0833
+        }
+      }
+    },
+    "qwen/flash": {
+      "scenes": {
+        "plain": {
+          "sha256": "da250a15a0939adcb674231585f2eb32b87207a64930531efc2f41923b7e5ddd",
+          "bytes": 1030947,
+          "name": "r120-011-qwen-flash-plain-540x808.webm",
+          "source": "r120/r120-011-qwen-flash-plain-540x808.webm",
+          "effort": "low",
+          "artTier": "plain",
+          "bindTier": "plain",
+          "form": "qwen/flash",
+          "sourceModel": "gflow/omni-1.2-flash",
+          "loopStart": 5.0833
+        },
+        "std": {
+          "sha256": "da250a15a0939adcb674231585f2eb32b87207a64930531efc2f41923b7e5ddd",
+          "bytes": 1030947,
+          "name": "r120-011-qwen-flash-plain-540x808.webm",
+          "source": "r120/r120-011-qwen-flash-plain-540x808.webm",
+          "effort": "low",
+          "artTier": "std",
+          "bindTier": "std",
+          "form": "qwen/flash",
+          "sourceModel": "gflow/omni-1.2-flash",
+          "loopStart": 5.0833
+        },
+        "deep": {
+          "sha256": "43aadc0f73f7d6616e00cb7513964c17c5a56ab10426e05e70deef189251e38e",
+          "bytes": 938998,
+          "name": "r120-011-qwen-flash-deep-540x808.webm",
+          "source": "r120/r120-011-qwen-flash-deep-540x808.webm",
+          "effort": "high",
+          "artTier": "deep",
+          "bindTier": "deep",
+          "form": "qwen/flash",
+          "sourceModel": "gflow/omni-1.2-flash",
+          "loopStart": 5.0833
+        }
+      }
+    },
+    "deepseek/flash": {
+      "scenes": {
+        "deep": {
+          "sha256": "42306a61ee581a61b2c7280c63383134dd5095ad58690ab9658125fb722c61f6",
+          "bytes": 508108,
+          "name": "r120-007-deepseek-flash-deep-540x808.webm",
+          "source": "r120/r120-007-deepseek-flash-deep-540x808.webm",
+          "effort": "high",
+          "artTier": "deep",
+          "bindTier": "deep",
+          "form": "deepseek/flash",
+          "sourceModel": "deepseek-v4-flash",
+          "loopStart": 5.0833
+        },
+        "plain": {
+          "sha256": "5630291b428cc7a77ac8617d5aae66eeb9f83ca3c7e5d914003634146818920d",
+          "bytes": 602924,
+          "name": "r120-007-deepseek-flash-plain-540x808.webm",
+          "source": "r120/r120-007-deepseek-flash-plain-540x808.webm",
+          "effort": "low",
+          "artTier": "plain",
+          "bindTier": "plain",
+          "form": "deepseek/flash",
+          "sourceModel": "deepseek-v4-flash",
+          "loopStart": 5.0833
+        },
+        "std": {
+          "sha256": "5630291b428cc7a77ac8617d5aae66eeb9f83ca3c7e5d914003634146818920d",
+          "bytes": 602924,
+          "name": "r120-007-deepseek-flash-plain-540x808.webm",
+          "source": "r120/r120-007-deepseek-flash-plain-540x808.webm",
+          "effort": "low",
+          "artTier": "std",
+          "bindTier": "std",
+          "form": "deepseek/flash",
+          "sourceModel": "deepseek-v4-flash",
+          "loopStart": 5.0833
         }
       }
     }

@@ -90,7 +90,7 @@ LICENSE / ASSET_LICENSE.md / README.md
 
 3. 重启宿主，刷新页面。设置页的插件列表里出现「角色卡」，模型选择器的座位上出现卡面，就算装好了。
 
-更新：npm 装法换新版本；发布仓装法在 `<PLUGIN_DIR>` 里 `git pull --ff-only`。两种都要重启宿主。
+更新：npm 装法换新版本；发布仓装法在 `<PLUGIN_DIR>` 里 `git pull --ff-only`。两种都要重启宿主。每一版改了什么、升级要注意什么，见 [CHANGELOG](https://github.com/FallenWings27/dsh-provider-card-release/blob/main/CHANGELOG.md)。注意：发布仓的首装素材库只在数据目录为空时播种一次，升级不会自动补进新素材，详见 CHANGELOG 各版的「升级须知」。
 
 `src/locale/` 里只放语言字典。宿主解析插件元信息时会把那个目录里的每个 `.json` 都当语言字典，文件名必须像语言 id（`en.json`、`zh-CN.json`），否则设置页报「包元信息错误：… must use a language id as its filename」。界面英译表放在 `src/i18n/`，插件自己按路径读。
 

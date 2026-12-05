@@ -1820,6 +1820,46 @@
       "name": "m78-m4-summon-hud-loop-v2.webm",
       "createdAt": "2026-12-05T10:19:00.317Z",
       "loopStart": 8.8333
+    },
+    "fb765c77-a53d-4dc2-9426-b4fe8fe781b4": {
+      "id": "fb765c77-a53d-4dc2-9426-b4fe8fe781b4",
+      "ext": "webm",
+      "mime": "video/webm",
+      "bytes": 1798933,
+      "sha256": "242bd07c9548c264d120146557773bbcc5fbe9443b454bb8d342778d983574d0",
+      "name": "r110-001-hydrogen-summon-hud-loop.webm",
+      "createdAt": "2026-11-17T05:42:27.000Z",
+      "loopStart": 4.25
+    },
+    "2e5cfe96-7cd8-4dae-aa13-b538f8986920": {
+      "id": "2e5cfe96-7cd8-4dae-aa13-b538f8986920",
+      "ext": "png",
+      "mime": "image/png",
+      "bytes": 419287,
+      "sha256": "f482f3f0c5ea448b7cd43d654fddcb51f75f6453d558f42e40c6e95fc15925b2",
+      "name": "001-hydrogen-high-alpha-768x1024.png",
+      "createdAt": "2026-11-13T12:06:20.864Z",
+      "cutout": false
+    },
+    "a4bb8a68-07e6-4ad6-b4bb-1d943ca5781b": {
+      "id": "a4bb8a68-07e6-4ad6-b4bb-1d943ca5781b",
+      "ext": "webm",
+      "mime": "video/webm",
+      "bytes": 1357042,
+      "sha256": "dae491037fa2c810283662bb9c31ba5fec44bebcfc30387edaf3a6a754767c91",
+      "name": "r110-001-carbon-summon-hud-loop.webm",
+      "createdAt": "2026-11-17T05:42:27.000Z",
+      "loopStart": 4.25
+    },
+    "fbf0d6d5-4d62-434e-b992-641e08dc2934": {
+      "id": "fbf0d6d5-4d62-434e-b992-641e08dc2934",
+      "ext": "png",
+      "mime": "image/png",
+      "bytes": 606973,
+      "sha256": "b0cedabcb8ab53d02562c84083ab80b149deb4bbaaa40fb4f6e1b45db7752860",
+      "name": "001-carbon-high-alpha-768x1024.png",
+      "createdAt": "2026-11-13T12:06:20.854Z",
+      "cutout": false
     }
   }
 }

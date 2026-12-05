@@ -66,7 +66,7 @@
 | 模型 | 卡 | 说明 |
 |---|---|---|
 | `gemini-4-neon`、`gemini-4-neon-xhigh` | 001 星喵（Gemini） | 新形态 **氖曜**：把整条街点亮的那盏灯。有自己的立绘、氛围层、台词和中英文案 |
-| `minimax-m4`（MiniMax-M4） | 004 麦麦（MiniMax） | 有专属登场动画：麦麦从画面中心的涡旋里由小变大现身，落到海边栈道后转入待机循环 |
+| `minimax-m4`（MiniMax-M4） | 004 麦麦（MiniMax） | 有专属登场动画：测试代号是 M78，所以试着让麦麦 neta 了一下奥特曼变身，不过做得不是特别好 |
 | `step-5`（Step 5 正式版） | 013 拾阶（StepFun） | 沿用 Step 5 Preview 的卡面和素材 |
 
 另外这些型号现在也登记进了对应的卡：`LongCat-2.5`（002 龙猫）、`GLM-5.4` 与 `GLM-X-Preview`（003 清弦）、`hy4flash` / `hy4-flash`（008 拓荒）、`Qwen4-Max`（011 青岚）、`DeepSeek-V4.1-Flash-1017` 与 `DeepSeek-V4-Flash-1017`（007 小鲸）。

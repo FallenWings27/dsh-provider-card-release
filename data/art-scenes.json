@@ -24,96 +24,6 @@
     }
   ],
   "forms": {
-    "anthropic/fable": {
-      "scenes": {
-        "deep": {
-          "sha256": "a47ff46b1a2943156c24283b1694a42be36f534276f999922ce7b855d4e5d8cb",
-          "bytes": 917380,
-          "name": "009-fable-deep-scene.jpg",
-          "source": "pilot-009/scene/009-fable-deep-scene.jpg",
-          "effort": "high",
-          "artTier": "deep",
-          "bindTier": "deep",
-          "form": "anthropic/fable",
-          "sourceModel": "claude-fable-5-1"
-        }
-      }
-    },
-    "anthropic/sonnet": {
-      "scenes": {
-        "deep": {
-          "sha256": "aee0a2560bdf1f51810022fc90d9674599b7328a788d33c50e39b99c8ff4840e",
-          "bytes": 846689,
-          "name": "009-sonnet-deep-scene.jpg",
-          "source": "pilot-009/scene/009-sonnet-deep-scene.jpg",
-          "effort": "high",
-          "artTier": "deep",
-          "bindTier": "deep",
-          "form": "anthropic/sonnet",
-          "sourceModel": "claude-sonnet-5-5"
-        }
-      }
-    },
-    "anthropic/haiku": {
-      "scenes": {
-        "deep": {
-          "sha256": "d1a9204f02367a43b9ccaeb6b3603c7bb1dc1e86bd636b26eb990345e7f1ff75",
-          "bytes": 873064,
-          "name": "009-haiku-deep-scene.jpg",
-          "source": "pilot-009/scene/009-haiku-deep-scene.jpg",
-          "effort": "high",
-          "artTier": "deep",
-          "bindTier": "deep",
-          "form": "anthropic/haiku",
-          "sourceModel": "claude-haiku-5-5"
-        }
-      }
-    },
-    "openai/astra": {
-      "scenes": {
-        "deep": {
-          "sha256": "19084019e23848d8640aa8f15feb18ce336a35b97abea299daf471ac1e5dd39c",
-          "bytes": 892588,
-          "name": "010-astra-deep-scene.jpg",
-          "source": "pilot-010/scene/010-astra-deep-scene.jpg",
-          "effort": "high",
-          "artTier": "deep",
-          "bindTier": "deep",
-          "form": "openai/astra",
-          "sourceModel": "gpt-6-astra"
-        }
-      }
-    },
-    "openai/terra": {
-      "scenes": {
-        "deep": {
-          "sha256": "81d7edcf3fb819b33d21edfdb289ab195732422baee13ccdf14aa896e75f1db6",
-          "bytes": 906405,
-          "name": "010-terra-deep-scene.jpg",
-          "source": "pilot-010/scene/010-terra-deep-scene.jpg",
-          "effort": "high",
-          "artTier": "deep",
-          "bindTier": "deep",
-          "form": "openai/terra",
-          "sourceModel": "gpt-6.1-terra"
-        }
-      }
-    },
-    "openai/luna": {
-      "scenes": {
-        "deep": {
-          "sha256": "e1d2f5bc95d3f64123278b75e80be2f26aca3a2a92f3e68facb0150f72886348",
-          "bytes": 814378,
-          "name": "010-luna-deep-scene.jpg",
-          "source": "pilot-010/scene/010-luna-deep-scene.jpg",
-          "effort": "high",
-          "artTier": "deep",
-          "bindTier": "deep",
-          "form": "openai/luna",
-          "sourceModel": "gpt-6-luna"
-        }
-      }
-    },
     "glm/flagship": {
       "scenes": {
         "extreme": {
@@ -126,21 +36,6 @@
           "bindTier": "extreme",
           "form": "glm/flagship",
           "sourceModel": "glm-5.3"
-        }
-      }
-    },
-    "deepseek/pro": {
-      "scenes": {
-        "plain": {
-          "sha256": "843aa14fc5192f883d5626819df3497c7ce98121bd9af2fa4769286f4f75f721",
-          "bytes": 936388,
-          "name": "007-ds-pro-plain-scene.jpg",
-          "source": "pilot-007/scene/007-ds-pro-plain-scene.jpg",
-          "effort": "max",
-          "artTier": "extreme",
-          "bindTier": "plain",
-          "form": "deepseek/pro",
-          "sourceModel": "deepseek-v4-pro"
         }
       }
     }

@@ -175,6 +175,49 @@
               }
             }
           }
+        },
+        "neon": {
+          "alias": "Neon-Glow Cat",
+          "persona": {
+            "name": "NEON",
+            "title": "The Lamp That Lights Up the Whole Street",
+            "summon": "I only arrive the instant every sign comes on. …Which lamp? Name one.",
+            "effort": {
+              "low": "Just this one? I'll switch it on as I go.",
+              "medium": "The tube's warming up — go on.",
+              "high": "Every light on this street stays on for me — this one, I'm up all night."
+            },
+            "lowQuota": "The tube flickered… {lbl} has {left}% left — I'll switch the power back on after {reset}.",
+            "skills": [
+              [
+                "Straight from the Signs",
+                "Skip the transformer — plug this job straight into me."
+              ],
+              [
+                "Lit Till Dawn",
+                "Once the light's on it stays on till sunrise — don't expect me to dim first."
+              ]
+            ]
+          },
+          "dialogue": {
+            "effort": {
+              "low": {
+                "lines": [
+                  "Just this one? I'll switch it on as I go."
+                ]
+              },
+              "medium": {
+                "lines": [
+                  "The tube's warming up — go on."
+                ]
+              },
+              "high": {
+                "lines": [
+                  "Every light on this street stays on for me — this one, I'm up all night."
+                ]
+              }
+            }
+          }
         }
       }
     },

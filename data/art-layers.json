@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "note": "R87-C2 · 卡 ↔ 视觉档 ↔ L1 人物抠像 / L2 氛围层绑定表（sha256 指向素材库里的那一条资产）。 形状与 data/art-scenes.json（L3）同构：卡号 → 视觉档 → 条目。素材本体在素材库（仓外），仓里只留绑定； 装库走 scripts/install-art-figures.mjs（共享装库逻辑在 lib/assetinstall.cjs）。**口径**： ① 键＝解析出来的视觉档（lib/arttiers.cjs 的 artTierOf，浏览器半体不复制）；该档没有条目 ⇒ 没有 L1 素材 ⇒ 回落现役立绘，不回落别的档。 ② cutout 段＝透明伴生件（透明循环 WebM）；装库时回填主资产的 cutout 指针（素材库既有约定，见 lib/binding.cjs resolveCutout）⇒ 服务端 mediaPlan 直接给出 cutoutKind='video'。 ③ levels＝氛围层强度 → 不透明度；强度名取自 data/art-tiers.json 的 ambience 字段（none/faint/medium/strong），数值上限 .32（DESIGN §2.3.1：L3 背景板不透明度 ≤ .35，氛围层不许高过它）。 ④ ambience 本波为空对象＝0 件素材：只留空槽位、不出素材（L2 素材生产见 backlog）。 2026-11-02：家族卡条目 form 标明素材所属成员（sourceModel 为原生产目标），只匹配同一形态；缺件保留 1.0 形象。可在 forms[家族/成员][scenes|figures|ambience][档位] 登记其他成员专属素材。 2026-11-13（D 卡）：forms 段按形态补上一版 CG（不产新图、不产视频）：16 个形态按 plain/std/deep/extreme 四档铺满（已有专属件的 5 个槽位不在本段重复登记，见下），同一形态各档复用同一张上一版 CG； 条目 sha256/bytes 取自生产素材库 manifest 的真值，source 相对 install-art-figures 的 --src 根（effort-deco）。 **不覆盖更高档专属件**：本形态已有专属件的槽位保留原值——forms[gemini/argon].figures.deep 的 argon alpha 件，以及卡级 legacy 的 001/deep(gemini/flash)、009/deep(anthropic/opus)、010/deep(openai/sol)、003/extreme(glm/flash)、011/extreme(qwen/flash)（它们经 scopedArtEntry 的 legacy 回落在解析时命中，故 forms 段不再重复登记）。 卡声明 efforts 覆盖不到的档位（如 001 无 max ⇒ extreme 不可达、007 无 efforts ⇒ 只有 plain）填了也解析不到，属 providers.json 的 tier 轴问题，不在本表处理。",
+  "note": "R87-C2 · 卡 ↔ 视觉档 ↔ L1 人物抠像 / L2 氛围层绑定表（sha256 指向素材库里的那一条资产）。 形状与 data/art-scenes.json（L3）同构：卡号 → 视觉档 → 条目。素材本体在素材库（仓外），仓里只留绑定； 装库走 scripts/install-art-figures.mjs（共享装库逻辑在 lib/assetinstall.cjs）。**口径**： ① 键＝解析出来的视觉档（lib/arttiers.cjs 的 artTierOf，浏览器半体不复制）；该档没有条目 ⇒ 没有 L1 素材 ⇒ 回落现役立绘，不回落别的档。 ② cutout 段＝透明伴生件（透明循环 WebM）；装库时回填主资产的 cutout 指针（素材库既有约定，见 lib/binding.cjs resolveCutout）⇒ 服务端 mediaPlan 直接给出 cutoutKind='video'。 ③ levels＝氛围层强度 → 不透明度；强度名取自 data/art-tiers.json 的 ambience 字段（none/faint/medium/strong），数值上限 .32（DESIGN §2.3.1：L3 背景板不透明度 ≤ .35，氛围层不许高过它）。 ④ ambience 两段：卡级 ambience[卡号][档位] 仍为空（单卡 L2 未产）；形态级 L2 登记在 forms[<家族>/<形态>].ambience[<档位>]，2026-11-30 R118 起先铺谷歌五形态，条目只有 sha256/bytes/name/source/tier/form——强度与不透明度仍取档轴与 levels，条目不写 level。 2026-11-02：家族卡条目 form 标明素材所属成员（sourceModel 为原生产目标），只匹配同一形态；缺件保留 1.0 形象。可在 forms[家族/成员][scenes|figures|ambience][档位] 登记其他成员专属素材。 2026-11-13（D 卡）：forms 段按形态补上一版 CG（不产新图、不产视频）：16 个形态按 plain/std/deep/extreme 四档铺满（已有专属件的 5 个槽位不在本段重复登记，见下），同一形态各档复用同一张上一版 CG； 条目 sha256/bytes 取自生产素材库 manifest 的真值，source 相对 install-art-figures 的 --src 根（effort-deco）。 **不覆盖更高档专属件**：本形态已有专属件的槽位保留原值——forms[gemini/argon].figures.deep 的 argon alpha 件，以及卡级 legacy 的 001/deep(gemini/flash)、009/deep(anthropic/opus)、010/deep(openai/sol)、003/extreme(glm/flash)、011/extreme(qwen/flash)（它们经 scopedArtEntry 的 legacy 回落在解析时命中，故 forms 段不再重复登记）。 卡声明 efforts 覆盖不到的档位（如 001 无 max ⇒ extreme 不可达、007 无 efforts ⇒ 只有 plain）填了也解析不到，属 providers.json 的 tier 轴问题，不在本表处理。",
   "levels": {
     "none": 0,
     "faint": 0.12,
@@ -219,9 +219,533 @@
           "source": "pilot-014/video/A-014-xhigh-480x640-alpha.webm"
         }
       }
+    },
+    "006": {
+      "plain": {
+        "sha256": "31f3fa10675d3c8583831d606faff82a15e6a7ff82c8628323a1a2a64c3437dc",
+        "bytes": 2067896,
+        "name": "cg-hd-codex-006-idle.png",
+        "source": "../cg-hd/codex/006-idle.png",
+        "tier": "plain",
+        "fit": "contain",
+        "objectPosition": "center top"
+      }
+    },
+    "008": {
+      "plain": {
+        "sha256": "f71a997e96dd5471cbc9958b4e62e21bf01fa0d547daa2af92ee08394ed25ea3",
+        "bytes": 2122524,
+        "name": "cg-hd-codex-008-idle.png",
+        "source": "../cg-hd/codex/008-idle.png",
+        "tier": "plain",
+        "fit": "contain",
+        "objectPosition": "center top"
+      }
+    },
+    "012": {
+      "plain": {
+        "sha256": "eb3002fd5f5c728119af10195606ffbcb1e15b6eb74dde4c0ec790168493c05a",
+        "bytes": 2208686,
+        "name": "r53-012-idle.png",
+        "source": "../cg-hd/site-only/kimi-idle.png",
+        "tier": "plain",
+        "fit": "contain",
+        "objectPosition": "center top"
+      }
+    },
+    "015": {
+      "plain": {
+        "sha256": "e0298efacdf092774f5d179251b51449865652951aa70ddad5f3c28d878f83e1",
+        "bytes": 1945557,
+        "name": "r53-015-idle.png",
+        "source": "../cg-hd/new-personas/ant-ling-idle.png",
+        "tier": "plain",
+        "fit": "contain",
+        "objectPosition": "center top"
+      }
+    },
+    "016": {
+      "plain": {
+        "sha256": "1a5cce3b8eb2d44174ddb2b5489fc674c04068abf3b12954f8a3f1856242af51",
+        "bytes": 2168852,
+        "name": "r53-016-idle.png",
+        "source": "../cg-hd/new-personas/unisound-u2-idle.png",
+        "tier": "plain",
+        "fit": "contain",
+        "objectPosition": "center top"
+      }
+    },
+    "017": {
+      "plain": {
+        "sha256": "e1fb85afee9754c8ecc5d462d729a3b0653cf9337053c0ff7a3d85893c22d9b4",
+        "bytes": 1873213,
+        "name": "seed-doubao-idle.png",
+        "source": "../cg-hd/site-only/seed-doubao-idle.png",
+        "tier": "plain",
+        "fit": "contain",
+        "objectPosition": "center top"
+      }
+    },
+    "018": {
+      "plain": {
+        "sha256": "cc00e9e1b9104d73a6e748206f042b10264af27737ce628a931d231b0978dfd5",
+        "bytes": 1935682,
+        "name": "llama-idle.png",
+        "source": "../cg-hd/site-only/llama-idle.png",
+        "tier": "plain",
+        "fit": "contain",
+        "objectPosition": "center top"
+      }
+    },
+    "019": {
+      "plain": {
+        "sha256": "91750ca3abb20f90e2f6990686238457d2a528a913430c1fbad4de16c2af6933",
+        "bytes": 2450791,
+        "name": "mistral-idle.png",
+        "source": "../cg-hd/site-only/mistral-idle.png",
+        "tier": "plain",
+        "fit": "contain",
+        "objectPosition": "center top"
+      }
+    },
+    "020": {
+      "plain": {
+        "sha256": "51f39a26eb098ddc3a8ed1f04014b97b79f6e53a76b6054afc79e626a83799c4",
+        "bytes": 2649157,
+        "name": "perplexity-idle.png",
+        "source": "../cg-hd/site-only/perplexity-idle.png",
+        "tier": "plain",
+        "fit": "contain",
+        "objectPosition": "center top"
+      }
+    },
+    "021": {
+      "plain": {
+        "sha256": "1138c1d7dc7eff4ce6486ca959237a0fcfab11a1b71b8da747946dad253cff55",
+        "bytes": 2284911,
+        "name": "wenxin-ernie-idle.png",
+        "source": "../cg-hd/site-only/wenxin-ernie-idle.png",
+        "tier": "plain",
+        "fit": "contain",
+        "objectPosition": "center top"
+      }
+    },
+    "022": {
+      "plain": {
+        "sha256": "44243d09ba31567a7ff1eff1306be3a44beae449252ef9d8bda63c5f17907b56",
+        "bytes": 2306659,
+        "name": "jev-idle.png",
+        "source": "../cg-hd/site-only/jev-idle.png",
+        "tier": "plain",
+        "fit": "contain",
+        "objectPosition": "center top"
+      }
+    },
+    "023": {
+      "plain": {
+        "sha256": "e48a911eb4d0b848a8f474fcbc98f548713753830e8362c04c4e8a33883ea04d",
+        "bytes": 2324963,
+        "name": "rwkv-idle.png",
+        "source": "../cg-hd/site-only/rwkv-idle.png",
+        "tier": "plain",
+        "fit": "contain",
+        "objectPosition": "center top"
+      }
     }
   },
-  "ambience": {},
+  "ambience": {
+    "002": {
+      "std": {
+        "sha256": "4d5beab97e4048d83b7d233cae49dc22aab7879b079e7f14923009d7b14c0e4a",
+        "bytes": 165822,
+        "name": "002-ambience-540x808.jpg",
+        "source": "ambience/002-ambience-540x808.jpg",
+        "tier": "std"
+      },
+      "deep": {
+        "sha256": "4d5beab97e4048d83b7d233cae49dc22aab7879b079e7f14923009d7b14c0e4a",
+        "bytes": 165822,
+        "name": "002-ambience-540x808.jpg",
+        "source": "ambience/002-ambience-540x808.jpg",
+        "tier": "deep"
+      },
+      "extreme": {
+        "sha256": "4d5beab97e4048d83b7d233cae49dc22aab7879b079e7f14923009d7b14c0e4a",
+        "bytes": 165822,
+        "name": "002-ambience-540x808.jpg",
+        "source": "ambience/002-ambience-540x808.jpg",
+        "tier": "extreme"
+      }
+    },
+    "004": {
+      "std": {
+        "sha256": "ae40d31e1e88a639e7f6de81f58f6d3d1153ba6a49df2b84e0aa0c3c87b77d8b",
+        "bytes": 120429,
+        "name": "004-ambience-540x808.jpg",
+        "source": "ambience/004-ambience-540x808.jpg",
+        "tier": "std"
+      },
+      "deep": {
+        "sha256": "ae40d31e1e88a639e7f6de81f58f6d3d1153ba6a49df2b84e0aa0c3c87b77d8b",
+        "bytes": 120429,
+        "name": "004-ambience-540x808.jpg",
+        "source": "ambience/004-ambience-540x808.jpg",
+        "tier": "deep"
+      },
+      "extreme": {
+        "sha256": "ae40d31e1e88a639e7f6de81f58f6d3d1153ba6a49df2b84e0aa0c3c87b77d8b",
+        "bytes": 120429,
+        "name": "004-ambience-540x808.jpg",
+        "source": "ambience/004-ambience-540x808.jpg",
+        "tier": "extreme"
+      }
+    },
+    "005": {
+      "std": {
+        "sha256": "26be79fe78c67d52ed2333b0938dbde0839a9afb2e1dc6489ffad2821b24f577",
+        "bytes": 111112,
+        "name": "005-ambience-540x808.jpg",
+        "source": "ambience/005-ambience-540x808.jpg",
+        "tier": "std"
+      },
+      "deep": {
+        "sha256": "26be79fe78c67d52ed2333b0938dbde0839a9afb2e1dc6489ffad2821b24f577",
+        "bytes": 111112,
+        "name": "005-ambience-540x808.jpg",
+        "source": "ambience/005-ambience-540x808.jpg",
+        "tier": "deep"
+      },
+      "extreme": {
+        "sha256": "26be79fe78c67d52ed2333b0938dbde0839a9afb2e1dc6489ffad2821b24f577",
+        "bytes": 111112,
+        "name": "005-ambience-540x808.jpg",
+        "source": "ambience/005-ambience-540x808.jpg",
+        "tier": "extreme"
+      }
+    },
+    "006": {
+      "std": {
+        "sha256": "2ffa5fecce2c51029ed0c80ea18052039a85153c2b6c1e1cee9757846cd5bdff",
+        "bytes": 137236,
+        "name": "006-ambience-540x808.jpg",
+        "source": "ambience/006-ambience-540x808.jpg",
+        "tier": "std"
+      },
+      "deep": {
+        "sha256": "2ffa5fecce2c51029ed0c80ea18052039a85153c2b6c1e1cee9757846cd5bdff",
+        "bytes": 137236,
+        "name": "006-ambience-540x808.jpg",
+        "source": "ambience/006-ambience-540x808.jpg",
+        "tier": "deep"
+      },
+      "extreme": {
+        "sha256": "2ffa5fecce2c51029ed0c80ea18052039a85153c2b6c1e1cee9757846cd5bdff",
+        "bytes": 137236,
+        "name": "006-ambience-540x808.jpg",
+        "source": "ambience/006-ambience-540x808.jpg",
+        "tier": "extreme"
+      }
+    },
+    "008": {
+      "std": {
+        "sha256": "fa9bb98917aa8e842864303de9c29d40579e023b9cc15496e5e1fa3fad1cf917",
+        "bytes": 82595,
+        "name": "008-ambience-540x808.jpg",
+        "source": "ambience/008-ambience-540x808.jpg",
+        "tier": "std"
+      },
+      "deep": {
+        "sha256": "fa9bb98917aa8e842864303de9c29d40579e023b9cc15496e5e1fa3fad1cf917",
+        "bytes": 82595,
+        "name": "008-ambience-540x808.jpg",
+        "source": "ambience/008-ambience-540x808.jpg",
+        "tier": "deep"
+      },
+      "extreme": {
+        "sha256": "fa9bb98917aa8e842864303de9c29d40579e023b9cc15496e5e1fa3fad1cf917",
+        "bytes": 82595,
+        "name": "008-ambience-540x808.jpg",
+        "source": "ambience/008-ambience-540x808.jpg",
+        "tier": "extreme"
+      }
+    },
+    "012": {
+      "std": {
+        "sha256": "8d4a491fc70d3c3ab9eceda4a27a1db5cec29c7cd9f45455fa7dae7755a7fbc2",
+        "bytes": 138940,
+        "name": "012-ambience-540x808.jpg",
+        "source": "ambience/012-ambience-540x808.jpg",
+        "tier": "std"
+      },
+      "deep": {
+        "sha256": "8d4a491fc70d3c3ab9eceda4a27a1db5cec29c7cd9f45455fa7dae7755a7fbc2",
+        "bytes": 138940,
+        "name": "012-ambience-540x808.jpg",
+        "source": "ambience/012-ambience-540x808.jpg",
+        "tier": "deep"
+      },
+      "extreme": {
+        "sha256": "8d4a491fc70d3c3ab9eceda4a27a1db5cec29c7cd9f45455fa7dae7755a7fbc2",
+        "bytes": 138940,
+        "name": "012-ambience-540x808.jpg",
+        "source": "ambience/012-ambience-540x808.jpg",
+        "tier": "extreme"
+      }
+    },
+    "013": {
+      "std": {
+        "sha256": "e102df2ba105e99136299a61d23349b1120a3ce1c58128a9f56147dc408ff86c",
+        "bytes": 138791,
+        "name": "013-ambience-540x808.jpg",
+        "source": "ambience/013-ambience-540x808.jpg",
+        "tier": "std"
+      },
+      "deep": {
+        "sha256": "e102df2ba105e99136299a61d23349b1120a3ce1c58128a9f56147dc408ff86c",
+        "bytes": 138791,
+        "name": "013-ambience-540x808.jpg",
+        "source": "ambience/013-ambience-540x808.jpg",
+        "tier": "deep"
+      },
+      "extreme": {
+        "sha256": "e102df2ba105e99136299a61d23349b1120a3ce1c58128a9f56147dc408ff86c",
+        "bytes": 138791,
+        "name": "013-ambience-540x808.jpg",
+        "source": "ambience/013-ambience-540x808.jpg",
+        "tier": "extreme"
+      }
+    },
+    "014": {
+      "std": {
+        "sha256": "c5b4c5c91e26b9d2288769b64e4a661db0ee28d57897dc598825371713ebbc69",
+        "bytes": 93752,
+        "name": "014-ambience-540x808.jpg",
+        "source": "ambience/014-ambience-540x808.jpg",
+        "tier": "std"
+      },
+      "deep": {
+        "sha256": "c5b4c5c91e26b9d2288769b64e4a661db0ee28d57897dc598825371713ebbc69",
+        "bytes": 93752,
+        "name": "014-ambience-540x808.jpg",
+        "source": "ambience/014-ambience-540x808.jpg",
+        "tier": "deep"
+      },
+      "extreme": {
+        "sha256": "c5b4c5c91e26b9d2288769b64e4a661db0ee28d57897dc598825371713ebbc69",
+        "bytes": 93752,
+        "name": "014-ambience-540x808.jpg",
+        "source": "ambience/014-ambience-540x808.jpg",
+        "tier": "extreme"
+      }
+    },
+    "015": {
+      "std": {
+        "sha256": "ec62a92a54fec65b5bcba36be32685fd48c78457b9b1729ecea2316829542a24",
+        "bytes": 179835,
+        "name": "015-ambience-540x808.jpg",
+        "source": "ambience/015-ambience-540x808.jpg",
+        "tier": "std"
+      },
+      "deep": {
+        "sha256": "ec62a92a54fec65b5bcba36be32685fd48c78457b9b1729ecea2316829542a24",
+        "bytes": 179835,
+        "name": "015-ambience-540x808.jpg",
+        "source": "ambience/015-ambience-540x808.jpg",
+        "tier": "deep"
+      },
+      "extreme": {
+        "sha256": "ec62a92a54fec65b5bcba36be32685fd48c78457b9b1729ecea2316829542a24",
+        "bytes": 179835,
+        "name": "015-ambience-540x808.jpg",
+        "source": "ambience/015-ambience-540x808.jpg",
+        "tier": "extreme"
+      }
+    },
+    "016": {
+      "std": {
+        "sha256": "3d5215ee6996bd43e56c6983f3d74b0dfc6489103970c9e85dc4f38b3c63d4be",
+        "bytes": 105508,
+        "name": "016-ambience-540x808.jpg",
+        "source": "ambience/016-ambience-540x808.jpg",
+        "tier": "std"
+      },
+      "deep": {
+        "sha256": "3d5215ee6996bd43e56c6983f3d74b0dfc6489103970c9e85dc4f38b3c63d4be",
+        "bytes": 105508,
+        "name": "016-ambience-540x808.jpg",
+        "source": "ambience/016-ambience-540x808.jpg",
+        "tier": "deep"
+      },
+      "extreme": {
+        "sha256": "3d5215ee6996bd43e56c6983f3d74b0dfc6489103970c9e85dc4f38b3c63d4be",
+        "bytes": 105508,
+        "name": "016-ambience-540x808.jpg",
+        "source": "ambience/016-ambience-540x808.jpg",
+        "tier": "extreme"
+      }
+    },
+    "017": {
+      "std": {
+        "sha256": "670a6e6d93c8700b95c7efb3b7c328966c9dac4b6111277bfcbf1a692c6f1121",
+        "bytes": 108365,
+        "name": "017-ambience-540x808.jpg",
+        "source": "ambience/017-ambience-540x808.jpg",
+        "tier": "std"
+      },
+      "deep": {
+        "sha256": "670a6e6d93c8700b95c7efb3b7c328966c9dac4b6111277bfcbf1a692c6f1121",
+        "bytes": 108365,
+        "name": "017-ambience-540x808.jpg",
+        "source": "ambience/017-ambience-540x808.jpg",
+        "tier": "deep"
+      },
+      "extreme": {
+        "sha256": "670a6e6d93c8700b95c7efb3b7c328966c9dac4b6111277bfcbf1a692c6f1121",
+        "bytes": 108365,
+        "name": "017-ambience-540x808.jpg",
+        "source": "ambience/017-ambience-540x808.jpg",
+        "tier": "extreme"
+      }
+    },
+    "018": {
+      "std": {
+        "sha256": "c98a6a92a5ebbf62e65fc0653386a1f343f89ff22417fca04d283eac68543ef9",
+        "bytes": 122974,
+        "name": "018-ambience-540x808.jpg",
+        "source": "ambience/018-ambience-540x808.jpg",
+        "tier": "std"
+      },
+      "deep": {
+        "sha256": "c98a6a92a5ebbf62e65fc0653386a1f343f89ff22417fca04d283eac68543ef9",
+        "bytes": 122974,
+        "name": "018-ambience-540x808.jpg",
+        "source": "ambience/018-ambience-540x808.jpg",
+        "tier": "deep"
+      },
+      "extreme": {
+        "sha256": "c98a6a92a5ebbf62e65fc0653386a1f343f89ff22417fca04d283eac68543ef9",
+        "bytes": 122974,
+        "name": "018-ambience-540x808.jpg",
+        "source": "ambience/018-ambience-540x808.jpg",
+        "tier": "extreme"
+      }
+    },
+    "019": {
+      "std": {
+        "sha256": "cdf8424effbd52064f1c5116bffe53e2d3fbacd29398fcf71a1fcf5768f1b829",
+        "bytes": 137112,
+        "name": "019-ambience-540x808.jpg",
+        "source": "ambience/019-ambience-540x808.jpg",
+        "tier": "std"
+      },
+      "deep": {
+        "sha256": "cdf8424effbd52064f1c5116bffe53e2d3fbacd29398fcf71a1fcf5768f1b829",
+        "bytes": 137112,
+        "name": "019-ambience-540x808.jpg",
+        "source": "ambience/019-ambience-540x808.jpg",
+        "tier": "deep"
+      },
+      "extreme": {
+        "sha256": "cdf8424effbd52064f1c5116bffe53e2d3fbacd29398fcf71a1fcf5768f1b829",
+        "bytes": 137112,
+        "name": "019-ambience-540x808.jpg",
+        "source": "ambience/019-ambience-540x808.jpg",
+        "tier": "extreme"
+      }
+    },
+    "020": {
+      "std": {
+        "sha256": "a810312f59eb640bee72361b57a1fedcc54e990bae89ebedeab3a7a029dd22c0",
+        "bytes": 159566,
+        "name": "020-ambience-540x808.jpg",
+        "source": "ambience/020-ambience-540x808.jpg",
+        "tier": "std"
+      },
+      "deep": {
+        "sha256": "a810312f59eb640bee72361b57a1fedcc54e990bae89ebedeab3a7a029dd22c0",
+        "bytes": 159566,
+        "name": "020-ambience-540x808.jpg",
+        "source": "ambience/020-ambience-540x808.jpg",
+        "tier": "deep"
+      },
+      "extreme": {
+        "sha256": "a810312f59eb640bee72361b57a1fedcc54e990bae89ebedeab3a7a029dd22c0",
+        "bytes": 159566,
+        "name": "020-ambience-540x808.jpg",
+        "source": "ambience/020-ambience-540x808.jpg",
+        "tier": "extreme"
+      }
+    },
+    "021": {
+      "std": {
+        "sha256": "fb381275630ce0115495fffed25c552a130d191d303a8798dae24cd004d1fe56",
+        "bytes": 114283,
+        "name": "021-ambience-540x808.jpg",
+        "source": "ambience/021-ambience-540x808.jpg",
+        "tier": "std"
+      },
+      "deep": {
+        "sha256": "fb381275630ce0115495fffed25c552a130d191d303a8798dae24cd004d1fe56",
+        "bytes": 114283,
+        "name": "021-ambience-540x808.jpg",
+        "source": "ambience/021-ambience-540x808.jpg",
+        "tier": "deep"
+      },
+      "extreme": {
+        "sha256": "fb381275630ce0115495fffed25c552a130d191d303a8798dae24cd004d1fe56",
+        "bytes": 114283,
+        "name": "021-ambience-540x808.jpg",
+        "source": "ambience/021-ambience-540x808.jpg",
+        "tier": "extreme"
+      }
+    },
+    "022": {
+      "std": {
+        "sha256": "1b1a01774c51ce34caae03d43458d49fca33c2ad54beae1bd8f48ab196706d9d",
+        "bytes": 76681,
+        "name": "022-ambience-540x808.jpg",
+        "source": "ambience/022-ambience-540x808.jpg",
+        "tier": "std"
+      },
+      "deep": {
+        "sha256": "1b1a01774c51ce34caae03d43458d49fca33c2ad54beae1bd8f48ab196706d9d",
+        "bytes": 76681,
+        "name": "022-ambience-540x808.jpg",
+        "source": "ambience/022-ambience-540x808.jpg",
+        "tier": "deep"
+      },
+      "extreme": {
+        "sha256": "1b1a01774c51ce34caae03d43458d49fca33c2ad54beae1bd8f48ab196706d9d",
+        "bytes": 76681,
+        "name": "022-ambience-540x808.jpg",
+        "source": "ambience/022-ambience-540x808.jpg",
+        "tier": "extreme"
+      }
+    },
+    "023": {
+      "std": {
+        "sha256": "6004797ae8a56753def12672a3d740a4e1a7b5099772577b182e3493c2fdaa45",
+        "bytes": 123561,
+        "name": "023-ambience-540x808.jpg",
+        "source": "ambience/023-ambience-540x808.jpg",
+        "tier": "std"
+      },
+      "deep": {
+        "sha256": "6004797ae8a56753def12672a3d740a4e1a7b5099772577b182e3493c2fdaa45",
+        "bytes": 123561,
+        "name": "023-ambience-540x808.jpg",
+        "source": "ambience/023-ambience-540x808.jpg",
+        "tier": "deep"
+      },
+      "extreme": {
+        "sha256": "6004797ae8a56753def12672a3d740a4e1a7b5099772577b182e3493c2fdaa45",
+        "bytes": 123561,
+        "name": "023-ambience-540x808.jpg",
+        "source": "ambience/023-ambience-540x808.jpg",
+        "tier": "extreme"
+      }
+    }
+  },
   "forms": {
     "anthropic/haiku": {
       "figures": {
@@ -266,6 +790,32 @@
           "fit": "contain",
           "objectPosition": "center top",
           "form": "anthropic/haiku"
+        }
+      },
+      "ambience": {
+        "std": {
+          "sha256": "005000eb88e515d528337a03c351ffb504c86a91cfa184e5777a3e5690ff9032",
+          "bytes": 137349,
+          "name": "009-haiku-ambience-540x808.jpg",
+          "source": "ambience/009-haiku-ambience-540x808.jpg",
+          "form": "anthropic/haiku",
+          "tier": "std"
+        },
+        "deep": {
+          "sha256": "005000eb88e515d528337a03c351ffb504c86a91cfa184e5777a3e5690ff9032",
+          "bytes": 137349,
+          "name": "009-haiku-ambience-540x808.jpg",
+          "source": "ambience/009-haiku-ambience-540x808.jpg",
+          "form": "anthropic/haiku",
+          "tier": "deep"
+        },
+        "extreme": {
+          "sha256": "005000eb88e515d528337a03c351ffb504c86a91cfa184e5777a3e5690ff9032",
+          "bytes": 137349,
+          "name": "009-haiku-ambience-540x808.jpg",
+          "source": "ambience/009-haiku-ambience-540x808.jpg",
+          "form": "anthropic/haiku",
+          "tier": "extreme"
         }
       }
     },
@@ -313,6 +863,32 @@
           "objectPosition": "center top",
           "form": "anthropic/sonnet"
         }
+      },
+      "ambience": {
+        "std": {
+          "sha256": "0dcec99547e1e04afaa1f85389b1c7bf9327505424f232cb2368ecf5e6cca2a0",
+          "bytes": 139515,
+          "name": "009-sonnet-ambience-540x808.jpg",
+          "source": "ambience/009-sonnet-ambience-540x808.jpg",
+          "form": "anthropic/sonnet",
+          "tier": "std"
+        },
+        "deep": {
+          "sha256": "0dcec99547e1e04afaa1f85389b1c7bf9327505424f232cb2368ecf5e6cca2a0",
+          "bytes": 139515,
+          "name": "009-sonnet-ambience-540x808.jpg",
+          "source": "ambience/009-sonnet-ambience-540x808.jpg",
+          "form": "anthropic/sonnet",
+          "tier": "deep"
+        },
+        "extreme": {
+          "sha256": "0dcec99547e1e04afaa1f85389b1c7bf9327505424f232cb2368ecf5e6cca2a0",
+          "bytes": 139515,
+          "name": "009-sonnet-ambience-540x808.jpg",
+          "source": "ambience/009-sonnet-ambience-540x808.jpg",
+          "form": "anthropic/sonnet",
+          "tier": "extreme"
+        }
       }
     },
     "anthropic/fable": {
@@ -359,6 +935,32 @@
           "objectPosition": "center top",
           "form": "anthropic/fable"
         }
+      },
+      "ambience": {
+        "std": {
+          "sha256": "de309553a60736ebbbede6610048a0790abfd9ad0a9b64ae4978011ee9077b13",
+          "bytes": 149468,
+          "name": "009-fable-ambience-540x808.jpg",
+          "source": "ambience/009-fable-ambience-540x808.jpg",
+          "form": "anthropic/fable",
+          "tier": "std"
+        },
+        "deep": {
+          "sha256": "de309553a60736ebbbede6610048a0790abfd9ad0a9b64ae4978011ee9077b13",
+          "bytes": 149468,
+          "name": "009-fable-ambience-540x808.jpg",
+          "source": "ambience/009-fable-ambience-540x808.jpg",
+          "form": "anthropic/fable",
+          "tier": "deep"
+        },
+        "extreme": {
+          "sha256": "de309553a60736ebbbede6610048a0790abfd9ad0a9b64ae4978011ee9077b13",
+          "bytes": 149468,
+          "name": "009-fable-ambience-540x808.jpg",
+          "source": "ambience/009-fable-ambience-540x808.jpg",
+          "form": "anthropic/fable",
+          "tier": "extreme"
+        }
       }
     },
     "anthropic/opus": {
@@ -392,6 +994,32 @@
           "fit": "contain",
           "objectPosition": "center top",
           "form": "anthropic/opus"
+        }
+      },
+      "ambience": {
+        "std": {
+          "sha256": "afabc19f6e64c9d84df190c2b33f04c7b0e3b6445e87d41e7f32a1d7153f1e13",
+          "bytes": 164382,
+          "name": "009-opus-ambience-540x808.jpg",
+          "source": "ambience/009-opus-ambience-540x808.jpg",
+          "form": "anthropic/opus",
+          "tier": "std"
+        },
+        "deep": {
+          "sha256": "afabc19f6e64c9d84df190c2b33f04c7b0e3b6445e87d41e7f32a1d7153f1e13",
+          "bytes": 164382,
+          "name": "009-opus-ambience-540x808.jpg",
+          "source": "ambience/009-opus-ambience-540x808.jpg",
+          "form": "anthropic/opus",
+          "tier": "deep"
+        },
+        "extreme": {
+          "sha256": "afabc19f6e64c9d84df190c2b33f04c7b0e3b6445e87d41e7f32a1d7153f1e13",
+          "bytes": 164382,
+          "name": "009-opus-ambience-540x808.jpg",
+          "source": "ambience/009-opus-ambience-540x808.jpg",
+          "form": "anthropic/opus",
+          "tier": "extreme"
         }
       }
     },
@@ -439,6 +1067,32 @@
           "objectPosition": "center top",
           "form": "openai/astra"
         }
+      },
+      "ambience": {
+        "std": {
+          "sha256": "97b651503c7b975bd340aef10805f81baddabd32fe63cb57aec444701dc8cd2a",
+          "bytes": 120566,
+          "name": "010-astra-ambience-540x808.jpg",
+          "source": "ambience/010-astra-ambience-540x808.jpg",
+          "form": "openai/astra",
+          "tier": "std"
+        },
+        "deep": {
+          "sha256": "97b651503c7b975bd340aef10805f81baddabd32fe63cb57aec444701dc8cd2a",
+          "bytes": 120566,
+          "name": "010-astra-ambience-540x808.jpg",
+          "source": "ambience/010-astra-ambience-540x808.jpg",
+          "form": "openai/astra",
+          "tier": "deep"
+        },
+        "extreme": {
+          "sha256": "97b651503c7b975bd340aef10805f81baddabd32fe63cb57aec444701dc8cd2a",
+          "bytes": 120566,
+          "name": "010-astra-ambience-540x808.jpg",
+          "source": "ambience/010-astra-ambience-540x808.jpg",
+          "form": "openai/astra",
+          "tier": "extreme"
+        }
       }
     },
     "openai/luna": {
@@ -485,6 +1139,32 @@
           "objectPosition": "center top",
           "form": "openai/luna"
         }
+      },
+      "ambience": {
+        "std": {
+          "sha256": "8205c8fbf941f77b687e9218e1edac2c38918cf20e763485b639694aed67a894",
+          "bytes": 130333,
+          "name": "010-luna-ambience-540x808.jpg",
+          "source": "ambience/010-luna-ambience-540x808.jpg",
+          "form": "openai/luna",
+          "tier": "std"
+        },
+        "deep": {
+          "sha256": "8205c8fbf941f77b687e9218e1edac2c38918cf20e763485b639694aed67a894",
+          "bytes": 130333,
+          "name": "010-luna-ambience-540x808.jpg",
+          "source": "ambience/010-luna-ambience-540x808.jpg",
+          "form": "openai/luna",
+          "tier": "deep"
+        },
+        "extreme": {
+          "sha256": "8205c8fbf941f77b687e9218e1edac2c38918cf20e763485b639694aed67a894",
+          "bytes": 130333,
+          "name": "010-luna-ambience-540x808.jpg",
+          "source": "ambience/010-luna-ambience-540x808.jpg",
+          "form": "openai/luna",
+          "tier": "extreme"
+        }
       }
     },
     "openai/sol": {
@@ -518,6 +1198,32 @@
           "fit": "contain",
           "objectPosition": "center top",
           "form": "openai/sol"
+        }
+      },
+      "ambience": {
+        "std": {
+          "sha256": "9dba59e87ae419a1f8c10d906d0410f43bf51b0b62b4610fc5fc3a354891c566",
+          "bytes": 113314,
+          "name": "010-sol-ambience-540x808.jpg",
+          "source": "ambience/010-sol-ambience-540x808.jpg",
+          "form": "openai/sol",
+          "tier": "std"
+        },
+        "deep": {
+          "sha256": "9dba59e87ae419a1f8c10d906d0410f43bf51b0b62b4610fc5fc3a354891c566",
+          "bytes": 113314,
+          "name": "010-sol-ambience-540x808.jpg",
+          "source": "ambience/010-sol-ambience-540x808.jpg",
+          "form": "openai/sol",
+          "tier": "deep"
+        },
+        "extreme": {
+          "sha256": "9dba59e87ae419a1f8c10d906d0410f43bf51b0b62b4610fc5fc3a354891c566",
+          "bytes": 113314,
+          "name": "010-sol-ambience-540x808.jpg",
+          "source": "ambience/010-sol-ambience-540x808.jpg",
+          "form": "openai/sol",
+          "tier": "extreme"
         }
       }
     },
@@ -565,6 +1271,32 @@
           "objectPosition": "center top",
           "form": "openai/terra"
         }
+      },
+      "ambience": {
+        "std": {
+          "sha256": "e17354fd7e27bb4993e0a49fd5c1dc786f80103c0d3ce38e5f42e9a1314355a3",
+          "bytes": 147897,
+          "name": "010-terra-ambience-540x808.jpg",
+          "source": "ambience/010-terra-ambience-540x808.jpg",
+          "form": "openai/terra",
+          "tier": "std"
+        },
+        "deep": {
+          "sha256": "e17354fd7e27bb4993e0a49fd5c1dc786f80103c0d3ce38e5f42e9a1314355a3",
+          "bytes": 147897,
+          "name": "010-terra-ambience-540x808.jpg",
+          "source": "ambience/010-terra-ambience-540x808.jpg",
+          "form": "openai/terra",
+          "tier": "deep"
+        },
+        "extreme": {
+          "sha256": "e17354fd7e27bb4993e0a49fd5c1dc786f80103c0d3ce38e5f42e9a1314355a3",
+          "bytes": 147897,
+          "name": "010-terra-ambience-540x808.jpg",
+          "source": "ambience/010-terra-ambience-540x808.jpg",
+          "form": "openai/terra",
+          "tier": "extreme"
+        }
       }
     },
     "gemini/flash": {
@@ -598,6 +1330,32 @@
           "fit": "contain",
           "objectPosition": "center top",
           "form": "gemini/flash"
+        }
+      },
+      "ambience": {
+        "std": {
+          "sha256": "93a28563fa2b4cc6090d659af6dad80bd3ede5724faef8d22440868231401e0a",
+          "bytes": 164269,
+          "name": "001-flash-ambience-540x808.jpg",
+          "source": "ambience/001-flash-ambience-540x808.jpg",
+          "form": "gemini/flash",
+          "tier": "std"
+        },
+        "deep": {
+          "sha256": "93a28563fa2b4cc6090d659af6dad80bd3ede5724faef8d22440868231401e0a",
+          "bytes": 164269,
+          "name": "001-flash-ambience-540x808.jpg",
+          "source": "ambience/001-flash-ambience-540x808.jpg",
+          "form": "gemini/flash",
+          "tier": "deep"
+        },
+        "extreme": {
+          "sha256": "93a28563fa2b4cc6090d659af6dad80bd3ede5724faef8d22440868231401e0a",
+          "bytes": 164269,
+          "name": "001-flash-ambience-540x808.jpg",
+          "source": "ambience/001-flash-ambience-540x808.jpg",
+          "form": "gemini/flash",
+          "tier": "extreme"
         }
       }
     },
@@ -644,6 +1402,32 @@
           "fit": "contain",
           "objectPosition": "center top",
           "form": "gemini/argon"
+        }
+      },
+      "ambience": {
+        "std": {
+          "sha256": "58c312d68fe572d049ef5ea10c0b51934fe83b28721dc85ec454ed8d9c19ef24",
+          "bytes": 71132,
+          "name": "001-argon-ambience-540x808.jpg",
+          "source": "ambience/001-argon-ambience-540x808.jpg",
+          "form": "gemini/argon",
+          "tier": "std"
+        },
+        "deep": {
+          "sha256": "58c312d68fe572d049ef5ea10c0b51934fe83b28721dc85ec454ed8d9c19ef24",
+          "bytes": 71132,
+          "name": "001-argon-ambience-540x808.jpg",
+          "source": "ambience/001-argon-ambience-540x808.jpg",
+          "form": "gemini/argon",
+          "tier": "deep"
+        },
+        "extreme": {
+          "sha256": "58c312d68fe572d049ef5ea10c0b51934fe83b28721dc85ec454ed8d9c19ef24",
+          "bytes": 71132,
+          "name": "001-argon-ambience-540x808.jpg",
+          "source": "ambience/001-argon-ambience-540x808.jpg",
+          "form": "gemini/argon",
+          "tier": "extreme"
         }
       }
     },
@@ -695,6 +1479,32 @@
           "form": "gemini/hydrogen",
           "supersedesLegacy": true
         }
+      },
+      "ambience": {
+        "std": {
+          "sha256": "074e329e7b9ff1fd322a4149300a4c98e25c2c7176b6e4c9edfc29b9bf957632",
+          "bytes": 116829,
+          "name": "001-hydrogen-ambience-540x808.jpg",
+          "source": "ambience/001-hydrogen-ambience-540x808.jpg",
+          "form": "gemini/hydrogen",
+          "tier": "std"
+        },
+        "deep": {
+          "sha256": "074e329e7b9ff1fd322a4149300a4c98e25c2c7176b6e4c9edfc29b9bf957632",
+          "bytes": 116829,
+          "name": "001-hydrogen-ambience-540x808.jpg",
+          "source": "ambience/001-hydrogen-ambience-540x808.jpg",
+          "form": "gemini/hydrogen",
+          "tier": "deep"
+        },
+        "extreme": {
+          "sha256": "074e329e7b9ff1fd322a4149300a4c98e25c2c7176b6e4c9edfc29b9bf957632",
+          "bytes": 116829,
+          "name": "001-hydrogen-ambience-540x808.jpg",
+          "source": "ambience/001-hydrogen-ambience-540x808.jpg",
+          "form": "gemini/hydrogen",
+          "tier": "extreme"
+        }
       }
     },
     "gemini/carbon": {
@@ -745,6 +1555,108 @@
           "form": "gemini/carbon",
           "supersedesLegacy": true
         }
+      },
+      "ambience": {
+        "std": {
+          "sha256": "21a346ac32cf2443bca1af36bac9c44c5e0ff9d00648f222a93771cba67a6485",
+          "bytes": 115208,
+          "name": "001-carbon-ambience-540x808.jpg",
+          "source": "ambience/001-carbon-ambience-540x808.jpg",
+          "form": "gemini/carbon",
+          "tier": "std"
+        },
+        "deep": {
+          "sha256": "21a346ac32cf2443bca1af36bac9c44c5e0ff9d00648f222a93771cba67a6485",
+          "bytes": 115208,
+          "name": "001-carbon-ambience-540x808.jpg",
+          "source": "ambience/001-carbon-ambience-540x808.jpg",
+          "form": "gemini/carbon",
+          "tier": "deep"
+        },
+        "extreme": {
+          "sha256": "21a346ac32cf2443bca1af36bac9c44c5e0ff9d00648f222a93771cba67a6485",
+          "bytes": 115208,
+          "name": "001-carbon-ambience-540x808.jpg",
+          "source": "ambience/001-carbon-ambience-540x808.jpg",
+          "form": "gemini/carbon",
+          "tier": "extreme"
+        }
+      }
+    },
+    "gemini/neon": {
+      "figures": {
+        "deep": {
+          "sha256": "88417b072034759bdf50b70a52a834b56c7ec87e27aa5523c28733f8232f7e4b",
+          "bytes": 500171,
+          "name": "001-neon-alpha-768x1024.png",
+          "source": "r114/001-neon-alpha-768x1024.png",
+          "tier": "deep",
+          "effort": "high",
+          "fit": "contain",
+          "objectPosition": "center top",
+          "form": "gemini/neon",
+          "sourceModel": "gemini-4-neon",
+          "supersedesLegacy": true
+        },
+        "plain": {
+          "sha256": "88417b072034759bdf50b70a52a834b56c7ec87e27aa5523c28733f8232f7e4b",
+          "bytes": 500171,
+          "name": "001-neon-alpha-768x1024.png",
+          "source": "r114/001-neon-alpha-768x1024.png",
+          "tier": "plain",
+          "fit": "contain",
+          "objectPosition": "center top",
+          "form": "gemini/neon",
+          "supersedesLegacy": true
+        },
+        "std": {
+          "sha256": "88417b072034759bdf50b70a52a834b56c7ec87e27aa5523c28733f8232f7e4b",
+          "bytes": 500171,
+          "name": "001-neon-alpha-768x1024.png",
+          "source": "r114/001-neon-alpha-768x1024.png",
+          "tier": "std",
+          "fit": "contain",
+          "objectPosition": "center top",
+          "form": "gemini/neon",
+          "supersedesLegacy": true
+        },
+        "extreme": {
+          "sha256": "88417b072034759bdf50b70a52a834b56c7ec87e27aa5523c28733f8232f7e4b",
+          "bytes": 500171,
+          "name": "001-neon-alpha-768x1024.png",
+          "source": "r114/001-neon-alpha-768x1024.png",
+          "tier": "extreme",
+          "fit": "contain",
+          "objectPosition": "center top",
+          "form": "gemini/neon",
+          "supersedesLegacy": true
+        }
+      },
+      "ambience": {
+        "std": {
+          "sha256": "5a4583f632235a0ea2c28209c0fa1ff2715e68324e0ca42629fe0ebad242a9ce",
+          "bytes": 167337,
+          "name": "001-neon-ambience-540x808.jpg",
+          "source": "ambience/001-neon-ambience-540x808.jpg",
+          "form": "gemini/neon",
+          "tier": "std"
+        },
+        "deep": {
+          "sha256": "5a4583f632235a0ea2c28209c0fa1ff2715e68324e0ca42629fe0ebad242a9ce",
+          "bytes": 167337,
+          "name": "001-neon-ambience-540x808.jpg",
+          "source": "ambience/001-neon-ambience-540x808.jpg",
+          "form": "gemini/neon",
+          "tier": "deep"
+        },
+        "extreme": {
+          "sha256": "5a4583f632235a0ea2c28209c0fa1ff2715e68324e0ca42629fe0ebad242a9ce",
+          "bytes": 167337,
+          "name": "001-neon-ambience-540x808.jpg",
+          "source": "ambience/001-neon-ambience-540x808.jpg",
+          "form": "gemini/neon",
+          "tier": "extreme"
+        }
       }
     },
     "glm/flagship": {
@@ -791,6 +1703,32 @@
           "form": "glm/flagship",
           "sourceModel": "glm-5.3"
         }
+      },
+      "ambience": {
+        "std": {
+          "sha256": "2bf2090f8255c649320b4f17c8b1fbc662b9d8ec6cd12dbaab8dbd817ee78078",
+          "bytes": 158150,
+          "name": "003-flagship-ambience-540x808.jpg",
+          "source": "ambience/003-flagship-ambience-540x808.jpg",
+          "form": "glm/flagship",
+          "tier": "std"
+        },
+        "deep": {
+          "sha256": "2bf2090f8255c649320b4f17c8b1fbc662b9d8ec6cd12dbaab8dbd817ee78078",
+          "bytes": 158150,
+          "name": "003-flagship-ambience-540x808.jpg",
+          "source": "ambience/003-flagship-ambience-540x808.jpg",
+          "form": "glm/flagship",
+          "tier": "deep"
+        },
+        "extreme": {
+          "sha256": "2bf2090f8255c649320b4f17c8b1fbc662b9d8ec6cd12dbaab8dbd817ee78078",
+          "bytes": 158150,
+          "name": "003-flagship-ambience-540x808.jpg",
+          "source": "ambience/003-flagship-ambience-540x808.jpg",
+          "form": "glm/flagship",
+          "tier": "extreme"
+        }
       }
     },
     "glm/flash": {
@@ -824,6 +1762,32 @@
           "fit": "contain",
           "objectPosition": "center top",
           "form": "glm/flash"
+        }
+      },
+      "ambience": {
+        "std": {
+          "sha256": "09320903b6f776a5bab13558466c66eb9b818197bc57d7162fe1a0440c4ecff0",
+          "bytes": 151343,
+          "name": "003-flash-ambience-540x808.jpg",
+          "source": "ambience/003-flash-ambience-540x808.jpg",
+          "form": "glm/flash",
+          "tier": "std"
+        },
+        "deep": {
+          "sha256": "09320903b6f776a5bab13558466c66eb9b818197bc57d7162fe1a0440c4ecff0",
+          "bytes": 151343,
+          "name": "003-flash-ambience-540x808.jpg",
+          "source": "ambience/003-flash-ambience-540x808.jpg",
+          "form": "glm/flash",
+          "tier": "deep"
+        },
+        "extreme": {
+          "sha256": "09320903b6f776a5bab13558466c66eb9b818197bc57d7162fe1a0440c4ecff0",
+          "bytes": 151343,
+          "name": "003-flash-ambience-540x808.jpg",
+          "source": "ambience/003-flash-ambience-540x808.jpg",
+          "form": "glm/flash",
+          "tier": "extreme"
         }
       }
     },
@@ -871,6 +1835,32 @@
           "objectPosition": "center top",
           "form": "deepseek/pro"
         }
+      },
+      "ambience": {
+        "std": {
+          "sha256": "9513c96628b99715a0ad9fc71fec5ee846a3b305e5eecea3da4b3526ab668b2e",
+          "bytes": 117385,
+          "name": "007-pro-ambience-540x808.jpg",
+          "source": "ambience/007-pro-ambience-540x808.jpg",
+          "form": "deepseek/pro",
+          "tier": "std"
+        },
+        "deep": {
+          "sha256": "9513c96628b99715a0ad9fc71fec5ee846a3b305e5eecea3da4b3526ab668b2e",
+          "bytes": 117385,
+          "name": "007-pro-ambience-540x808.jpg",
+          "source": "ambience/007-pro-ambience-540x808.jpg",
+          "form": "deepseek/pro",
+          "tier": "deep"
+        },
+        "extreme": {
+          "sha256": "9513c96628b99715a0ad9fc71fec5ee846a3b305e5eecea3da4b3526ab668b2e",
+          "bytes": 117385,
+          "name": "007-pro-ambience-540x808.jpg",
+          "source": "ambience/007-pro-ambience-540x808.jpg",
+          "form": "deepseek/pro",
+          "tier": "extreme"
+        }
       }
     },
     "deepseek/flash": {
@@ -915,6 +1905,32 @@
           "objectPosition": "center top",
           "form": "deepseek/flash"
         }
+      },
+      "ambience": {
+        "std": {
+          "sha256": "88535e3352a131f13f77ed773933d034371ebc36cc350508327756a8f2f1f63c",
+          "bytes": 146114,
+          "name": "007-flash-ambience-540x808.jpg",
+          "source": "ambience/007-flash-ambience-540x808.jpg",
+          "form": "deepseek/flash",
+          "tier": "std"
+        },
+        "deep": {
+          "sha256": "88535e3352a131f13f77ed773933d034371ebc36cc350508327756a8f2f1f63c",
+          "bytes": 146114,
+          "name": "007-flash-ambience-540x808.jpg",
+          "source": "ambience/007-flash-ambience-540x808.jpg",
+          "form": "deepseek/flash",
+          "tier": "deep"
+        },
+        "extreme": {
+          "sha256": "88535e3352a131f13f77ed773933d034371ebc36cc350508327756a8f2f1f63c",
+          "bytes": 146114,
+          "name": "007-flash-ambience-540x808.jpg",
+          "source": "ambience/007-flash-ambience-540x808.jpg",
+          "form": "deepseek/flash",
+          "tier": "extreme"
+        }
       }
     },
     "qwen/flash": {
@@ -950,6 +1966,32 @@
           "fit": "contain",
           "objectPosition": "center top",
           "form": "qwen/flash"
+        }
+      },
+      "ambience": {
+        "std": {
+          "sha256": "9bfd7fa60e8c1b21ccfa4ec522ad56e252c069bb3c814c27feb990331fa3afda",
+          "bytes": 144278,
+          "name": "011-flash-ambience-540x808.jpg",
+          "source": "ambience/011-flash-ambience-540x808.jpg",
+          "form": "qwen/flash",
+          "tier": "std"
+        },
+        "deep": {
+          "sha256": "9bfd7fa60e8c1b21ccfa4ec522ad56e252c069bb3c814c27feb990331fa3afda",
+          "bytes": 144278,
+          "name": "011-flash-ambience-540x808.jpg",
+          "source": "ambience/011-flash-ambience-540x808.jpg",
+          "form": "qwen/flash",
+          "tier": "deep"
+        },
+        "extreme": {
+          "sha256": "9bfd7fa60e8c1b21ccfa4ec522ad56e252c069bb3c814c27feb990331fa3afda",
+          "bytes": 144278,
+          "name": "011-flash-ambience-540x808.jpg",
+          "source": "ambience/011-flash-ambience-540x808.jpg",
+          "form": "qwen/flash",
+          "tier": "extreme"
         }
       }
     },
@@ -994,6 +2036,32 @@
           "fit": "contain",
           "objectPosition": "center top",
           "form": "qwen/max"
+        }
+      },
+      "ambience": {
+        "std": {
+          "sha256": "c0c1c237ab60cfc961be6f1f9a9263cb0a638eab4990ed770778fdb6b5925501",
+          "bytes": 120477,
+          "name": "011-max-ambience-540x808.jpg",
+          "source": "ambience/011-max-ambience-540x808.jpg",
+          "form": "qwen/max",
+          "tier": "std"
+        },
+        "deep": {
+          "sha256": "c0c1c237ab60cfc961be6f1f9a9263cb0a638eab4990ed770778fdb6b5925501",
+          "bytes": 120477,
+          "name": "011-max-ambience-540x808.jpg",
+          "source": "ambience/011-max-ambience-540x808.jpg",
+          "form": "qwen/max",
+          "tier": "deep"
+        },
+        "extreme": {
+          "sha256": "c0c1c237ab60cfc961be6f1f9a9263cb0a638eab4990ed770778fdb6b5925501",
+          "bytes": 120477,
+          "name": "011-max-ambience-540x808.jpg",
+          "source": "ambience/011-max-ambience-540x808.jpg",
+          "form": "qwen/max",
+          "tier": "extreme"
         }
       }
     }

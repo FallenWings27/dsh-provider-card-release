@@ -194,6 +194,58 @@
               }
             }
           }
+        },
+        "neon": {
+          "alias": "氖光霓虹猫",
+          "theme": "neon",
+          "grade": 2,
+          "availability": "listed",
+          "persona": {
+            "name": "氖曜",
+            "latin": "NEON",
+            "title": "把整条街点亮的那盏灯",
+            "summon": "招牌全亮的那一瞬我才在。……要问哪盏？说个具体的。",
+            "effort": {
+              "low": "就这一盏？我顺手拧亮。",
+              "medium": "灯管热起来了，往下说。",
+              "high": "整条街的灯都给我亮着——这单，我通宵。"
+            },
+            "lowQuota": "灯管闪了一下……{lbl} 只剩 {left}%，{reset} 后我把电重新接上。",
+            "skills": [
+              [
+                "招牌直供",
+                "别绕变压器，把这单直接接到我这儿。",
+                "宿主 antigravity 连接器模型目录实读 gemini-4-neon；contextWindow 与 reasoningEfforts 未核实（该段无此键）"
+              ],
+              [
+                "通宵长明",
+                "灯一亮就到天亮，别指望我先暗下来。",
+                "同第一条出处；能力面未核实"
+              ]
+            ]
+          },
+          "dialogue": {
+            "effort": {
+              "low": {
+                "level": "form",
+                "lines": [
+                  "就这一盏？我顺手拧亮。"
+                ]
+              },
+              "medium": {
+                "level": "form",
+                "lines": [
+                  "灯管热起来了，往下说。"
+                ]
+              },
+              "high": {
+                "level": "form",
+                "lines": [
+                  "整条街的灯都给我亮着——这单，我通宵。"
+                ]
+              }
+            }
+          }
         }
       },
       "formRules": [
@@ -216,12 +268,18 @@
           "kind": "token",
           "token": "carbon",
           "form": "carbon"
+        },
+        {
+          "kind": "token",
+          "token": "neon",
+          "form": "neon"
         }
       ],
       "alsoCovers": [
         "gemini-4-argon",
         "gemini-4-carbon",
-        "gemini-4-hydrogen"
+        "gemini-4-hydrogen",
+        "gemini-4-neon"
       ],
       "ctx": "1M",
       "efforts": [
@@ -300,6 +358,7 @@
       "family": true,
       "members": [
         "LongCat-2.5-Preview",
+        "LongCat-2.5",
         "LongCat-2.0"
       ],
       "tiers": {
@@ -437,6 +496,12 @@
       ],
       "variants": [
         {
+          "model": "GLM-5.4"
+        },
+        {
+          "model": "GLM-X-Preview"
+        },
+        {
           "model": "GLM-5.3"
         }
       ],
@@ -527,12 +592,14 @@
       "members": [
         "MiniMax-M3.1-Flash-Preview",
         "MiniMax-M3.1-Flash",
-        "MiniMax-M3"
+        "MiniMax-M3",
+        "MiniMax-M4"
       ],
       "tiers": {
         "m3.1-flash-preview": 0,
         "m3.1-flash": 1,
-        "m3": 2
+        "m3": 2,
+        "m4": 0
       },
       "ctx": "200K",
       "efforts": [
@@ -827,6 +894,14 @@
           "form": "pro"
         }
       ],
+      "variants": [
+        {
+          "model": "DeepSeek-V4.1-Flash-1017"
+        },
+        {
+          "model": "DeepSeek-V4-Flash-1017"
+        }
+      ],
       "aliases": [
         {
           "provider": "wbhub-intl",
@@ -910,11 +985,15 @@
       "members": [
         "hy3",
         "hy4-preview",
-        "hy4"
+        "hy4",
+        "hy4flash",
+        "hy4-flash"
       ],
       "tiers": {
         "hy4-preview": 0,
         "hy4": 0,
+        "hy4flash": 0,
+        "hy4-flash": 0,
         "hy3": 1
       },
       "ctx": "192K",
@@ -1410,7 +1489,8 @@
       "family": true,
       "members": [
         "Qwen3.8-Max",
-        "Qwen3.8-Flash"
+        "Qwen3.8-Flash",
+        "Qwen4-Max"
       ],
       "tiers": {
         "max": 0,
@@ -1627,7 +1707,8 @@
       "family": true,
       "members": [
         "step-5-preview",
-        "stepfun/step-5-preview-free"
+        "stepfun/step-5-preview-free",
+        "step-5"
       ],
       "base": {
         "智力": null,

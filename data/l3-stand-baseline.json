@@ -1,0 +1,557 @@
+{
+ "version": 1,
+ "measured_at": "2026-12-03",
+ "tool": "pipeline/qc-stand.py",
+ "method": "进场 i2v 首帧（空镜）与末帧（站定）差分 → 逐列变化率 ≥30% 的列＝主体列 → 质量中心横向偏移。坐标口径＝成片口径（crop 720:1080:0:100 → 540:810 → 540:808），横向零裁切，偏移百分比与 720 宽原片逐位相同。样本＝R119 产线原始 i2v 片（每形态取最高版本；素材本身不在仓内，见 docs/l3-pipeline.md §8）。",
+ "limit_pct": 8.0,
+ "secondary_rule": "主口径（全画幅列剖面）判 inconclusive 时，用 python pipeline/qc-stand.py --band 跑二级口径：只看 0.55H–0.95H 行带。它系统性偏小 0–3 个点，只作旁证，**不升级为 verdict**；usable=false 表示连行带也整幅都在变（低置信）。",
+ "warn_pct": 4.0,
+ "known_bad_limit": 0,
+ "note": "**历史值，不是当前事实**。重产某形态某档后必须用 pipeline/qc-stand.py 重测并就地更新该行；verdict=fail 的行必须同时出现在下面 known_bad 里，修好后两处一起改。inconclusive＝整幅环境都在变，分不出主体，不得当成 PASS。 2026-12-03 R120 重产：6 个形态档按新提示词重出并复测（deepseek/flash 两档、anthropic/opus 两档、gemini/helium 满装、gemini/radon 满装）。gemini/helium 重产后仍整幅在变、无法用列剖面量测，verdict 记 inconclusive 并留二级旁证，旧 known_bad 条目转入该行 was_known_bad 留痕。",
+ "known_bad": {},
+ "rows": [
+  {
+   "form": "anthropic/fable",
+   "tier": "deep",
+   "sample": "anthropic-fable-entrance",
+   "verdict": "warn",
+   "mass_off_pct": 7.8,
+   "extent_off_pct": 8.2,
+   "left_margin_px": 90,
+   "right_margin_px": 0
+  },
+  {
+   "form": "anthropic/fable",
+   "tier": "plain",
+   "sample": "anthropic-fable-plain-entrance-v2",
+   "verdict": "warn",
+   "mass_off_pct": 5.3,
+   "extent_off_pct": 6.2,
+   "left_margin_px": 82,
+   "right_margin_px": 14
+  },
+  {
+   "form": "anthropic/haiku",
+   "tier": "deep",
+   "sample": "anthropic-haiku-entrance",
+   "verdict": "pass",
+   "mass_off_pct": 0.5,
+   "extent_off_pct": 0.4,
+   "left_margin_px": 182,
+   "right_margin_px": 177
+  },
+  {
+   "form": "anthropic/haiku",
+   "tier": "plain",
+   "sample": "anthropic-haiku-plain-entrance-v2",
+   "verdict": "pass",
+   "mass_off_pct": 0.5,
+   "extent_off_pct": 1.0,
+   "left_margin_px": 189,
+   "right_margin_px": 177
+  },
+  {
+   "form": "anthropic/opus",
+   "tier": "deep",
+   "sample": "anthropic-opus-deep-entrance",
+   "verdict": "warn",
+   "mass_off_pct": 4.1,
+   "extent_off_pct": 4.4,
+   "left_margin_px": 147,
+   "right_margin_px": 98,
+   "remeasured_at": "2026-12-03T19:58+0800",
+   "method": "R120 追补（进场段加 ENTRY_LOCK：不许从左右两侧走进来；空镜与站定图复用，只重出进场 i2v）",
+   "was_known_bad": "用户 2026-12-03 点名；实测右偏 14.9%（右缘 9px），**装库 webm 直测 15.3%**（右缘 5px）。同因。",
+   "visual_review": {
+    "at": "2026-12-03T18:36+0800",
+    "tool": "pipeline/frames-pair.py",
+    "seen": "脸与躯干中心落在中线上；长裙向左、长发向右的质量不对称把质量重心拉了 4.0%，属服装不对称而非站位偏移。",
+    "verdict": "centred-with-mass-bias"
+   },
+   "entry_lock": true
+  },
+  {
+   "form": "anthropic/opus",
+   "tier": "plain",
+   "sample": "anthropic-opus-plain-entrance",
+   "verdict": "pass",
+   "mass_off_pct": 2.8,
+   "extent_off_pct": 2.5,
+   "left_margin_px": 97,
+   "right_margin_px": 69,
+   "remeasured_at": "2026-12-03T19:58+0800",
+   "method": "R120 追补（进场段加 ENTRY_LOCK：不许从左右两侧走进来；空镜与站定图复用，只重出进场 i2v）",
+   "was_known_bad": "同 anthropic/opus|deep：用户 2026-12-03 点名；素装档实测右偏 14.1%，右缘只剩 23px。",
+   "entry_lock": true
+  },
+  {
+   "form": "anthropic/sonnet",
+   "tier": "deep",
+   "sample": "anthropic-sonnet-entrance",
+   "verdict": "pass",
+   "mass_off_pct": 3.3,
+   "extent_off_pct": 0.6,
+   "left_margin_px": 105,
+   "right_margin_px": 97
+  },
+  {
+   "form": "anthropic/sonnet",
+   "tier": "plain",
+   "sample": "anthropic-sonnet-plain-entrance-v2",
+   "verdict": "pass",
+   "mass_off_pct": 3.2,
+   "extent_off_pct": 4.0,
+   "left_margin_px": 143,
+   "right_margin_px": 99
+  },
+  {
+   "form": "deepseek/flash",
+   "tier": "deep",
+   "sample": "deepseek-flash-deep-entrance",
+   "verdict": "pass",
+   "mass_off_pct": 1.1,
+   "extent_off_pct": 1.0,
+   "left_margin_px": 168,
+   "right_margin_px": 156,
+   "remeasured_at": "2026-12-03T19:58+0800",
+   "method": "R120 追补（进场段加 ENTRY_LOCK：不许从左右两侧走进来；空镜与站定图复用，只重出进场 i2v）",
+   "was_known_bad": "用户 2026-12-03 点名（截图）；原始 i2v 实测右偏 21.9%（左留白 275px、右缘 37px），**已装库 webm 直测同为 21.9%**（右缘 16px）。旧 FRAMING 写的是 `centered slightly right`，i2v 段无任何构图约束。",
+   "visual_review": {
+    "at": "2026-12-03T18:36+0800",
+    "tool": "pipeline/frames-pair.py",
+    "seen": "躯干中心在中线上（脸偏左约 1%），与 +1.1% 的判据一致。",
+    "verdict": "centred"
+   },
+   "entry_lock": true
+  },
+  {
+   "form": "deepseek/flash",
+   "tier": "plain",
+   "sample": "deepseek-flash-plain-entrance",
+   "verdict": "pass",
+   "mass_off_pct": 0.5,
+   "extent_off_pct": 2.9,
+   "left_margin_px": 149,
+   "right_margin_px": 117,
+   "remeasured_at": "2026-12-03T19:58+0800",
+   "method": "R120 追补（进场段加 ENTRY_LOCK：不许从左右两侧走进来；空镜与站定图复用，只重出进场 i2v）",
+   "was_known_bad": "同 deepseek/flash|deep：用户 2026-12-03 点名（截图里就是这张卡）；素装档原始 i2v 实测右偏 21.7%，**装库 webm 直测 21.8%**。",
+   "entry_lock": true
+  },
+  {
+   "form": "deepseek/pro",
+   "tier": "deep",
+   "sample": "deepseek-pro-entrance",
+   "verdict": "pass",
+   "mass_off_pct": 0.6,
+   "extent_off_pct": 0.9,
+   "left_margin_px": 162,
+   "right_margin_px": 151
+  },
+  {
+   "form": "deepseek/pro",
+   "tier": "plain",
+   "sample": "deepseek-pro-plain-entrance-v2",
+   "verdict": "pass",
+   "mass_off_pct": -0.3,
+   "extent_off_pct": 0.4,
+   "left_margin_px": 153,
+   "right_margin_px": 148
+  },
+  {
+   "form": "gemini/argon",
+   "tier": "deep",
+   "sample": "argon-entrance",
+   "verdict": "pass",
+   "mass_off_pct": 3.6,
+   "extent_off_pct": 2.6,
+   "left_margin_px": 92,
+   "right_margin_px": 63
+  },
+  {
+   "form": "gemini/argon",
+   "tier": "plain",
+   "sample": "argon-plain-entrance",
+   "verdict": "pass",
+   "mass_off_pct": 2.6,
+   "extent_off_pct": 2.0,
+   "left_margin_px": 26,
+   "right_margin_px": 3
+  },
+  {
+   "form": "gemini/carbon",
+   "tier": "deep",
+   "sample": "carbon-entrance",
+   "verdict": "pass",
+   "mass_off_pct": 1.8,
+   "extent_off_pct": 1.9,
+   "left_margin_px": 171,
+   "right_margin_px": 149
+  },
+  {
+   "form": "gemini/carbon",
+   "tier": "plain",
+   "sample": "carbon-plain-entrance",
+   "verdict": "pass",
+   "mass_off_pct": 2.0,
+   "extent_off_pct": 2.4,
+   "left_margin_px": 171,
+   "right_margin_px": 144
+  },
+  {
+   "form": "gemini/flash",
+   "tier": "deep",
+   "sample": "flash-entrance",
+   "verdict": "pass",
+   "mass_off_pct": 3.3,
+   "extent_off_pct": 2.4,
+   "left_margin_px": 124,
+   "right_margin_px": 97
+  },
+  {
+   "form": "gemini/flash",
+   "tier": "plain",
+   "sample": "flash-plain-entrance",
+   "verdict": "pass",
+   "mass_off_pct": 2.8,
+   "extent_off_pct": 2.0,
+   "left_margin_px": 122,
+   "right_margin_px": 99
+  },
+  {
+   "form": "gemini/fluorine",
+   "tier": "deep",
+   "sample": "gemini-fluorine-entrance",
+   "verdict": "pass",
+   "mass_off_pct": 2.8,
+   "extent_off_pct": 5.4,
+   "left_margin_px": 168,
+   "right_margin_px": 109
+  },
+  {
+   "form": "gemini/helium",
+   "tier": "deep",
+   "sample": "gemini-helium-deep-entrance",
+   "verdict": "inconclusive",
+   "mass_off_pct": null,
+   "extent_off_pct": 12.6,
+   "left_margin_px": 187,
+   "right_margin_px": 50,
+   "remeasured_at": "2026-12-03T19:58+0800",
+   "method": "R120 追补（进场段加 ENTRY_LOCK：不许从左右两侧走进来；空镜与站定图复用，只重出进场 i2v）",
+   "why": "整幅都在变（540/540 列过阈值），分不出主体；进场段已加 ENTRY_LOCK，人物仍是居中显形",
+   "secondary": {
+    "method": "band",
+    "band": [
+     0.55,
+     0.95
+    ],
+    "cols": 425,
+    "mass_off_pct": 1.6,
+    "usable": true,
+    "confidence": "medium"
+   },
+   "was_known_bad": "机器判红（+10.8%），**未获用户目视确认**。末帧复核：人偏右且气球串占右上，偏移含载具，但仍属主体不在中线。",
+   "needs_review": "重产后仍无法用列剖面量测（整幅在变）；旧实测随旧片下架，待目视确认",
+   "visual_review": {
+    "at": "2026-12-03T18:36+0800",
+    "tool": "pipeline/frames-pair.py",
+    "seen": "人站在中线上：两脚对称、躯干中心压住画幅中线，猫耳与尾巴都在画内；气球串整幅升起把主体列涂满，故主口径不可判定。偏的是道具质量分布，不是站位。",
+    "verdict": "centred"
+   },
+   "entry_lock": true
+  },
+  {
+   "form": "gemini/hydrogen",
+   "tier": "deep",
+   "sample": "hydrogen-entrance",
+   "verdict": "warn",
+   "mass_off_pct": -4.5,
+   "extent_off_pct": -4.4,
+   "left_margin_px": 21,
+   "right_margin_px": 68
+  },
+  {
+   "form": "gemini/hydrogen",
+   "tier": "plain",
+   "sample": "hydrogen-plain-entrance",
+   "verdict": "warn",
+   "mass_off_pct": -5.5,
+   "extent_off_pct": -4.4,
+   "left_margin_px": 0,
+   "right_margin_px": 46
+  },
+  {
+   "form": "gemini/krypton",
+   "tier": "deep",
+   "sample": "gemini-krypton-entrance",
+   "verdict": "pass",
+   "mass_off_pct": -1.3,
+   "extent_off_pct": -2.0,
+   "left_margin_px": 0,
+   "right_margin_px": 21
+  },
+  {
+   "form": "gemini/neon",
+   "tier": "deep",
+   "sample": "neon-entrance-v3",
+   "verdict": "inconclusive",
+   "mass_off_pct": null,
+   "why": "整幅都在变（540/540 列过阈值），分不出主体",
+   "secondary": {
+    "method": "band",
+    "band": [
+     0.55,
+     0.95
+    ],
+    "cols": 540,
+    "mass_off_pct": -0.6,
+    "usable": false,
+    "confidence": "low"
+   }
+  },
+  {
+   "form": "gemini/neon",
+   "tier": "plain",
+   "sample": "neon-plain-entrance",
+   "verdict": "inconclusive",
+   "mass_off_pct": null,
+   "why": "整幅都在变（540/540 列过阈值），分不出主体",
+   "secondary": {
+    "method": "band",
+    "band": [
+     0.55,
+     0.95
+    ],
+    "cols": 540,
+    "mass_off_pct": -0.5,
+    "usable": false,
+    "confidence": "low"
+   }
+  },
+  {
+   "form": "gemini/nitrogen",
+   "tier": "deep",
+   "sample": "gemini-nitrogen-entrance",
+   "verdict": "pass",
+   "mass_off_pct": 2.2,
+   "extent_off_pct": 3.1,
+   "left_margin_px": 175,
+   "right_margin_px": 140
+  },
+  {
+   "form": "gemini/oxygen",
+   "tier": "deep",
+   "sample": "gemini-oxygen-entrance",
+   "verdict": "pass",
+   "mass_off_pct": 1.9,
+   "extent_off_pct": 2.8,
+   "left_margin_px": 58,
+   "right_margin_px": 27
+  },
+  {
+   "form": "gemini/radon",
+   "tier": "deep",
+   "sample": "gemini-radon-deep-entrance",
+   "verdict": "pass",
+   "mass_off_pct": 2.9,
+   "extent_off_pct": 6.9,
+   "left_margin_px": 229,
+   "right_margin_px": 153,
+   "remeasured_at": "2026-12-03T19:58+0800",
+   "method": "R120 追补（进场段加 ENTRY_LOCK：不许从左右两侧走进来；空镜与站定图复用，只重出进场 i2v）",
+   "was_known_bad": "机器判红（+9.4%），**未获用户目视确认**。末帧复核：人整体偏右、右肩与绿罐贴边，左下大片空景。",
+   "entry_lock": true
+  },
+  {
+   "form": "gemini/xenon",
+   "tier": "deep",
+   "sample": "gemini-xenon-entrance",
+   "verdict": "pass",
+   "mass_off_pct": 3.4,
+   "extent_off_pct": 3.6,
+   "left_margin_px": 189,
+   "right_margin_px": 149
+  },
+  {
+   "form": "glm/flagship",
+   "tier": "deep",
+   "sample": "glm-flagship-entrance",
+   "verdict": "pass",
+   "mass_off_pct": 2.3,
+   "extent_off_pct": 0.5,
+   "left_margin_px": 65,
+   "right_margin_px": 59
+  },
+  {
+   "form": "glm/flagship",
+   "tier": "plain",
+   "sample": "glm-flagship-plain-entrance-v2",
+   "verdict": "pass",
+   "mass_off_pct": 2.0,
+   "extent_off_pct": 3.0,
+   "left_margin_px": 49,
+   "right_margin_px": 16
+  },
+  {
+   "form": "glm/flash",
+   "tier": "deep",
+   "sample": "glm-flash-entrance",
+   "verdict": "warn",
+   "mass_off_pct": 4.9,
+   "extent_off_pct": 5.3,
+   "left_margin_px": 130,
+   "right_margin_px": 72
+  },
+  {
+   "form": "glm/flash",
+   "tier": "plain",
+   "sample": "glm-flash-plain-entrance-v2",
+   "verdict": "warn",
+   "mass_off_pct": 4.7,
+   "extent_off_pct": 5.1,
+   "left_margin_px": 129,
+   "right_margin_px": 73
+  },
+  {
+   "form": "openai/astra",
+   "tier": "deep",
+   "sample": "openai-astra-entrance",
+   "verdict": "inconclusive",
+   "mass_off_pct": null,
+   "why": "整幅都在变（540/540 列过阈值），分不出主体",
+   "secondary": {
+    "method": "band",
+    "band": [
+     0.55,
+     0.95
+    ],
+    "cols": 445,
+    "mass_off_pct": 3.4,
+    "usable": true,
+    "confidence": "medium"
+   }
+  },
+  {
+   "form": "openai/astra",
+   "tier": "plain",
+   "sample": "openai-astra-plain-entrance-v2",
+   "verdict": "pass",
+   "mass_off_pct": 1.9,
+   "extent_off_pct": 0.9,
+   "left_margin_px": 62,
+   "right_margin_px": 51
+  },
+  {
+   "form": "openai/luna",
+   "tier": "deep",
+   "sample": "openai-luna-entrance",
+   "verdict": "pass",
+   "mass_off_pct": 3.3,
+   "extent_off_pct": 3.1,
+   "left_margin_px": 152,
+   "right_margin_px": 118
+  },
+  {
+   "form": "openai/luna",
+   "tier": "plain",
+   "sample": "openai-luna-plain-entrance-v2",
+   "verdict": "pass",
+   "mass_off_pct": 3.3,
+   "extent_off_pct": 4.3,
+   "left_margin_px": 152,
+   "right_margin_px": 105
+  },
+  {
+   "form": "openai/sol",
+   "tier": "deep",
+   "sample": "openai-sol-entrance",
+   "verdict": "warn",
+   "mass_off_pct": 4.3,
+   "extent_off_pct": 4.9,
+   "left_margin_px": 104,
+   "right_margin_px": 50
+  },
+  {
+   "form": "openai/sol",
+   "tier": "plain",
+   "sample": "openai-sol-plain-entrance-v2",
+   "verdict": "pass",
+   "mass_off_pct": 3.4,
+   "extent_off_pct": 3.1,
+   "left_margin_px": 106,
+   "right_margin_px": 71
+  },
+  {
+   "form": "openai/terra",
+   "tier": "deep",
+   "sample": "openai-terra-entrance",
+   "verdict": "pass",
+   "mass_off_pct": 3.3,
+   "extent_off_pct": 0.8,
+   "left_margin_px": 90,
+   "right_margin_px": 80
+  },
+  {
+   "form": "openai/terra",
+   "tier": "plain",
+   "sample": "openai-terra-plain-entrance-v2",
+   "verdict": "warn",
+   "mass_off_pct": 4.1,
+   "extent_off_pct": 1.5,
+   "left_margin_px": 96,
+   "right_margin_px": 79
+  },
+  {
+   "form": "qwen/flash",
+   "tier": "deep",
+   "sample": "qwen-flash-entrance",
+   "verdict": "pass",
+   "mass_off_pct": 0.2,
+   "extent_off_pct": 1.7,
+   "left_margin_px": 164,
+   "right_margin_px": 145
+  },
+  {
+   "form": "qwen/flash",
+   "tier": "plain",
+   "sample": "qwen-flash-plain-entrance-v2",
+   "verdict": "pass",
+   "mass_off_pct": -0.8,
+   "extent_off_pct": -0.3,
+   "left_margin_px": 161,
+   "right_margin_px": 163
+  },
+  {
+   "form": "qwen/max",
+   "tier": "deep",
+   "sample": "qwen-max-entrance",
+   "verdict": "inconclusive",
+   "mass_off_pct": null,
+   "why": "整幅都在变（540/540 列过阈值），分不出主体",
+   "secondary": {
+    "method": "band",
+    "band": [
+     0.55,
+     0.95
+    ],
+    "cols": 540,
+    "mass_off_pct": 2.6,
+    "usable": false,
+    "confidence": "low"
+   }
+  },
+  {
+   "form": "qwen/max",
+   "tier": "plain",
+   "sample": "qwen-max-plain-entrance",
+   "verdict": "warn",
+   "mass_off_pct": 6.1,
+   "extent_off_pct": 5.7,
+   "left_margin_px": 89,
+   "right_margin_px": 26
+  }
+ ],
+ "visual_review_rule": "本表量的是「主体质量重心」，服装/道具的质量不对称（气球串、长裙、长发）会与「人没站中」混在一起。数值落在 4%–8% 预警带、或判 inconclusive 时，先用 pipeline/frames-pair.py 出首末帧对照图看一眼人是否在中线上；图与数值冲突时以图为准，并把结论写进该行 visual_review。不许只因为数字不够小就重产烧点。",
+ "entry_lock_note": "R120 追补（2026-12-03 19:5x）：6 个形态档只重出了**进场段** i2v（每段 15 点，共 90 点），空镜与站定图复用上一版；成片重拼后五条循环判据全部 PASS。ENTRY_LOCK 只锁位置不禁动作，「进场有运动」实测 10.36（阈值 0.3）。"
+}

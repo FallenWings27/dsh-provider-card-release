@@ -30,7 +30,9 @@
 | 数据卡 | 库里没有，但公开基准集里有分数 | 由 `data/benchmarks.json` 派生（编号恒为 `—`，不占精选编号） |
 | 通用卡 | 都没有 | 按 provider 名确定性哈希着色 |
 
-精选卡现在有 23 张（Gemini 星喵、Claude 花音、Codex 雪珑等 6 张卡带细分形态，共 18 个形态），落在 15 个 provider 上；基准集收了 43 个模型的条目（没有公开分的只登记身份，卡面显示「？」），生成时间写在 `data/benchmarks.json` 里。智力轴自 2026-10-31 起取 Artificial Analysis Intelligence Index **v5.0**（2026-10-27 换过题库，与旧版 v4.3.2 的分不可直接比较，旧值仍完整留在 `entries` 里，产物另有 `aa_index_v5` 段）。身份归一化有反例保护：只压点号不改数字（`v4` 不等于 `v4.1`），预览版不并入正式版（`hy4-preview` 不等于 `hy4`），参数量后缀（`32b`、`a3b`）原样保留。
+有的通道不按真实型号暴露模型，只给一串内部代号——例如 Qoder CN 的 `dfmodel` / `dmodel` / `gmodel` / `gmodel_latest` / `jmodel` / `kmodel_latest` / `qmodel_latest` 等 13 个。这类通道按「通道 + 代号 → 真实型号」的显式对照表认卡，表里的型号名照抄通道上游目录里写的那个（`DeepSeek-Flash`、`GLM-5.4`、`Step-5`、`Kimi-K3.1-Pro`、`Qwen4-Max`……）。两个细节：只差一个 `-latest` 的代号是两个不同型号，会分别认而不是归成一个；表里也区分「这条通道按那份成绩记账」与「这个代号就是这个型号」两种意思，前者分数仍各算各的、后者连卡面显示的型号都跟着走。
+
+精选卡现在有 23 张（Gemini 星喵、Claude 花音、Codex 雪珑等 6 张卡带细分形态，共 19 个形态），落在 15 个 provider 上；基准集收了 43 个模型的条目（没有公开分的只登记身份，卡面显示「？」），生成时间写在 `data/benchmarks.json` 里。智力轴自 2026-10-31 起取 Artificial Analysis Intelligence Index **v5.0**（2026-10-27 换过题库，与旧版 v4.3.2 的分不可直接比较，旧值仍完整留在 `entries` 里，产物另有 `aa_index_v5` 段）。身份归一化有反例保护：只压点号不改数字（`v4` 不等于 `v4.1`），预览版不并入正式版（`hy4-preview` 不等于 `hy4`），参数量后缀（`32b`、`a3b`）原样保留。
 
 六轴数值条满分 100，六个轴固定占满六行，没分数的轴写「？」，不写 0：
 - `智力`、`编码` 取自公开基准成绩（厂商自报分数带 caveat 标注，未裁决的冲突两个值都留着；Codeforces Elo 单独挂在卡面 `elo` 字段，不混进轴分）。
@@ -50,7 +52,7 @@
 取包有两条路，**包 id 相同，只选一条装**——两条路给的是同一个 bundle id，都装等于同一插件装两份，同一位置会弹两张卡：
 
 - **npm 包**（推荐）：只有代码，约 2 MB。`npm install @mirai27/dsh-provider-card --prefix <PLUGIN_PARENT>`（默认取 `latest`），装到 `<PLUGIN_PARENT>/node_modules/@mirai27/dsh-provider-card`（宿主每次启动都要读它，别放临时目录）。
-- **发布仓**（要内置素材时）：同一份代码外加 `seed/` 首装素材库（420 件立绘与视频），约 535 MiB，克隆前留足磁盘。`git clone git@github.com:FallenWings27/dsh-provider-card-release.git <PLUGIN_DIR>`。
+- **发布仓**（要内置素材时）：同一份代码外加 `seed/` 首装素材库（197 件立绘、场景图与视频），约 232 MiB，克隆前留足磁盘。`git clone git@github.com:FallenWings27/dsh-provider-card-release.git <PLUGIN_DIR>`。
 
 `@local/dsh-provider-card` 是 2026-10 之前的历史包名，现在两条路都用 `@mirai27/dsh-provider-card`。改 id 要五处一起改（`package.json` 的 `name`、`cordis.patch.yml` 的 `name:`、`index.js` 的 `TAG`、`src/client.js` 里的模块 id 与 locale 路径）。
 

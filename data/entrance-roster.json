@@ -1,0 +1,1006 @@
+{
+  "version": 1,
+  "rule": "元素形态出场演出正本（2026-12-01 R119）。**每个形态一套专属出场**，禁用一个共享母题（旧 lib/l3prompt.cjs 的 magic circle + starlight beam 已废止）。差异必须落在五件事上：① 动作动词 ② 进入方向 ③ 介质 ④ 环境反应 ⑤ neta 梗。元素形态的设计语言＝**元素物理特性 × 流行文化 neta × 角色性格**；未上架元素也照此先设计（status=unreleased），模型一上架即可直接进产线。提示词只许从本文件派生（lib/l3prompt.cjs 不再存任何母题常量）。",
+  "loopRule": "待机循环：循环段 ≥ loop.minSeconds 秒，且必须多频叠加（body/hair/ambient 三个不同周期 ⇒ 合成视觉周期取最小公倍数，肉眼看不出重复）。禁回文往返、禁 3 秒级短循环、禁冻结帧。判据见 scripts/qc-l3-loop.mjs。",
+  "elements": {
+    "gemini/hydrogen": {
+      "element": "H",
+      "physics": "lightest element, buoyant, burns with an almost invisible flame",
+      "neta": "飞艇 / 齐柏林（浮力）",
+      "motif": "weightless ascent / 浮空",
+      "verbs": [
+        "floats down",
+        "bobs",
+        "ignites a spark burst",
+        "hovers"
+      ],
+      "media": [
+        "pale cyan haze",
+        "small spark burst",
+        "soap bubbles"
+      ],
+      "direction": "from the upper sky",
+      "emptyPrompt": "Same scene as the reference image, but the character is completely absent. Keep the environment exactly: a dreamy night sky with soft aurora ribbons and glowing clouds, floating bubbles and pale cyan light. The aurora ribbons drift slowly and the bubbles rise, nobody in frame. WIDE SHOT, empty scene, no people, No text, no watermark.",
+      "entrancePrompt": "Camera locked, no zoom, no camera shake. Pale cyan haze pools from above and gathers into a soft humanoid silhouette that lowers slowly, feet never touching the ground until the very last moment; a small spark burst pops where her toes finally graze the air. The character enters at her ORIGINAL SCALE floating down on a cushion of pale cyan bubbles, and the aurora ribbons twist and the bubbles scatter outward The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. She settles into a composed pose. No text, no watermark.",
+      "idlePrompt": "Camera locked, no zoom, no camera shake. She hovers a hand-width above the ground, drifting up and down with an occasional tiny spin. Bubbles pop and reform at a slower tempo than her breathing. Motion stays minimal and always returns to the same pose. The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. No text, no watermark.",
+      "loop": {
+        "minSeconds": 8,
+        "frequencies": {
+          "body": 3.5,
+          "hair": 5.0,
+          "ambient": 7.0
+        }
+      },
+      "status": "ready",
+      "props": {
+        "full": [],
+        "plain": []
+      }
+    },
+    "gemini/helium": {
+      "element": "He",
+      "physics": "second-lightest, inert, makes voices squeaky",
+      "neta": "派对气球（氦气让声音变尖）",
+      "motif": "balloon party / 气球升空",
+      "verbs": [
+        "balloons rise",
+        "strings slip",
+        "giggles",
+        "spins once"
+      ],
+      "media": [
+        "party balloons",
+        "ribbon strings",
+        "confetti"
+      ],
+      "direction": "from a rising cluster of balloons",
+      "emptyPrompt": "Same scene as the reference image, but the character is completely absent. Keep the environment exactly: a dreamy night sky with soft aurora ribbons and glowing clouds, floating bubbles and pale cyan light. A bunch of pale party balloons rests on the ground, tethered by loose ribbons. WIDE SHOT, empty scene, no people, No text, no watermark.",
+      "entrancePrompt": "Camera locked, no zoom, no camera shake. A cluster of pale helium balloons surges up from the bottom of the frame and drags a ribbon-wrapped silhouette into view; the strings slip loose and she drops the last hand-width, landing light as a feather with confetti puffing out from under her boots. The character enters at her ORIGINAL SCALE lifted into frame by a bunch of party balloons, and the balloons bump against the aurora ribbons and drift off-screen The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. She settles into a composed pose. No text, no watermark.",
+      "idlePrompt": "Camera locked, no zoom, no camera shake. She keeps one hand on a floating balloon string, swaying with it. Loose ribbons and confetti drift on a slower cycle than her sway. Motion stays minimal and always returns to the same pose. The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. No text, no watermark.",
+      "loop": {
+        "minSeconds": 8,
+        "frequencies": {
+          "body": 3.5,
+          "hair": 5.0,
+          "ambient": 7.0
+        }
+      },
+      "status": "unreleased",
+      "props": {
+        "full": [
+          {
+            "name": "balloon string",
+            "state": "held in one hand, the balloon floating above her",
+            "hold": "steady"
+          }
+        ],
+        "plain": []
+      },
+      "entrancePromptPlain": "Camera locked, no zoom, no camera shake. A cluster of pale helium balloons surges up from the bottom of the frame and drags a ribbon-wrapped silhouette into view; the strings slip loose and she drops the last hand-width, landing light as a feather with confetti puffing out from under her boots. The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. She settles into a composed pose. No text, no watermark.",
+      "idlePromptPlain": "Camera locked, no zoom, no camera shake. She sways gently on her toes, hands loose at her sides, ribbons lifting around her. Loose ribbons and confetti drift on a slower cycle than her sway. Motion stays minimal and always returns to the same pose. The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. No text, no watermark."
+    },
+    "gemini/carbon": {
+      "element": "C",
+      "physics": "forms diamond and graphite, hardest natural crystal, rigid",
+      "neta": "钻石（晶体生长 / 高压）",
+      "motif": "crystal growth / 晶体碎裂中走出",
+      "verbs": [
+        "crystal shards rise",
+        "the floor cracks open",
+        "she steps out",
+        "shards settle"
+      ],
+      "media": [
+        "black diamond facets",
+        "prismatic rainbow light",
+        "graphite dust"
+      ],
+      "direction": "from the cracked floor, upward",
+      "emptyPrompt": "Same scene as the reference image, but the character is completely absent. Keep the environment exactly: a dark gothic cathedral hall with tall pointed arches, floating crystal shards and prismatic rainbow light. The floor is intact but faint crystal veins glow under the flagstones. WIDE SHOT, empty scene, no people, No text, no watermark.",
+      "entrancePrompt": "Camera locked, no zoom, no camera shake. The flagstones crack and black diamond crystals grow upward fast, splitting into facets that swing open like a door; she steps out of the crystal shell while graphite dust falls and the shards settle into a hovering ring behind her. The character enters at her ORIGINAL SCALE rising out of a crystal shell that grows from the cracked floor, and the cathedral arches catch prismatic light and the dust settles The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. She settles into a composed pose. No text, no watermark.",
+      "idlePrompt": "Camera locked, no zoom, no camera shake. She stands with her weight on one leg, one hand turning a small floating crystal shard. The shard ring behind her rotates slowly while the rainbow light breathes. Motion stays minimal and always returns to the same pose. The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. No text, no watermark.",
+      "loop": {
+        "minSeconds": 8,
+        "frequencies": {
+          "body": 3.5,
+          "hair": 5.0,
+          "ambient": 7.0
+        }
+      },
+      "status": "ready",
+      "props": {
+        "full": [
+          {
+            "name": "crystal shard",
+            "state": "hovering above her open hand, turning slowly",
+            "hold": "steady"
+          }
+        ],
+        "plain": []
+      },
+      "entrancePromptPlain": "Camera locked, no zoom, no camera shake. The flagstones crack and black diamond crystals grow upward fast, splitting into facets that swing open like a door; she steps out of the crystal shell while graphite dust falls and the shards settle into a hovering ring behind her. The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. She settles into a composed pose. No text, no watermark.",
+      "idlePromptPlain": "Camera locked, no zoom, no camera shake. She stands with her weight on one leg, hands at her sides, prismatic light crawling over the faceted hem. The shard ring behind her rotates slowly while the rainbow light breathes. Motion stays minimal and always returns to the same pose. The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. No text, no watermark."
+    },
+    "gemini/nitrogen": {
+      "element": "N",
+      "physics": "inert, liquid nitrogen boils into dense white fog at room temperature",
+      "neta": "液氮实验室 / 干冰舞台",
+      "motif": "cold fog spill / 液氮白雾",
+      "verbs": [
+        "white fog pours",
+        "the floor frosts over",
+        "she steps through",
+        "frost cracks"
+      ],
+      "media": [
+        "dense white fog",
+        "frost crystals",
+        "condensation"
+      ],
+      "direction": "out of rolling cold fog, from the floor",
+      "emptyPrompt": "Same scene as the reference image, but the character is completely absent. Keep the environment exactly: a night alley with wet asphalt, cold white street light and faint shop signs. A low bank of white fog rolls across the wet asphalt, nobody in frame. WIDE SHOT, empty scene, no people, No text, no watermark.",
+      "entrancePrompt": "Camera locked, no zoom, no camera shake. A wave of dense white fog pours across the floor and frosts the asphalt into feathers of ice; she walks out of the fog wall, each step cracking the frost under her boots while the fog curls around her knees and thins. The character enters at her ORIGINAL SCALE stepping out of a wall of rolling white fog, and the frost spreads into fern patterns and the fog thins The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. She settles into a composed pose. No text, no watermark.",
+      "idlePrompt": "Camera locked, no zoom, no camera shake. She stands in ankle-deep fog, breathing slowly, one hand brushing the cold air. The fog bank rolls on a long slow cycle and the frost crystals glitter. Motion stays minimal and always returns to the same pose. The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. No text, no watermark.",
+      "loop": {
+        "minSeconds": 8,
+        "frequencies": {
+          "body": 3.5,
+          "hair": 5.0,
+          "ambient": 7.0
+        }
+      },
+      "status": "unreleased",
+      "props": {
+        "full": [],
+        "plain": []
+      }
+    },
+    "gemini/oxygen": {
+      "element": "O",
+      "physics": "supports combustion, flames burn brighter and hotter around it",
+      "neta": "氧气焊枪 / 烟火",
+      "motif": "spiral flame / 火焰螺旋",
+      "verbs": [
+        "a flame spiral rises",
+        "embers orbit",
+        "she steps out of the fire",
+        "the flame collapses"
+      ],
+      "media": [
+        "orange sparks",
+        "ember orbits",
+        "heat shimmer"
+      ],
+      "direction": "from a rising spiral of flame",
+      "emptyPrompt": "Same scene as the reference image, but the character is completely absent. Keep the environment exactly: a starlit night garden terrace with sparkling constellations, golden shooting stars and a glowing marble balustrade. A thin line of embers traces a spiral on the terrace stones, nobody in frame. WIDE SHOT, empty scene, no people, No text, no watermark.",
+      "entrancePrompt": "Camera locked, no zoom, no camera shake. A spiral of orange flame whips up from a line of embers on the terrace and opens like a curtain; she steps out of the fire, embers orbiting her before the flame collapses into a ring of glowing coals at her feet. The character enters at her ORIGINAL SCALE walking out of a rising spiral of flame, and the shooting stars streak and the embers drift up The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. She settles into a composed pose. No text, no watermark.",
+      "idlePrompt": "Camera locked, no zoom, no camera shake. She stands with her chin up, hair lifted by heat, embers circling her slowly. The ember ring pulses on a slower cycle than her breathing. Motion stays minimal and always returns to the same pose. The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. No text, no watermark.",
+      "loop": {
+        "minSeconds": 8,
+        "frequencies": {
+          "body": 3.5,
+          "hair": 5.0,
+          "ambient": 7.0
+        }
+      },
+      "status": "unreleased",
+      "props": {
+        "full": [],
+        "plain": []
+      }
+    },
+    "gemini/fluorine": {
+      "element": "F",
+      "physics": "most reactive element, etches glass, pale yellow-green gas",
+      "neta": "异形酸液 / 腐蚀（科幻恐怖）",
+      "motif": "acid etch / 酸雾腐蚀",
+      "verbs": [
+        "acid mist hisses",
+        "the ground etches",
+        "she rises through it",
+        "the mist clears"
+      ],
+      "media": [
+        "pale yellow-green mist",
+        "etched glass patterns",
+        "bubbling corrosion"
+      ],
+      "direction": "upward through acid mist",
+      "emptyPrompt": "Same scene as the reference image, but the character is completely absent. Keep the environment exactly: an old-town street of glass-tube shop signs at night, wet asphalt and cold street light. Pale yellow-green mist pools on the asphalt and etches faint glass-like patterns into it, nobody in frame. WIDE SHOT, empty scene, no people, No text, no watermark.",
+      "entrancePrompt": "Camera locked, no zoom, no camera shake. Pale yellow-green mist hisses up through the cracked asphalt and etches glowing glass patterns across the ground; she rises through the mist as the corrosion bubbles stop an inch from her boots and the mist peels away. The character enters at her ORIGINAL SCALE rising up through a column of hissing acid mist, and the etched glass patterns flare and the mist peels back The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. She settles into a composed pose. No text, no watermark.",
+      "idlePrompt": "Camera locked, no zoom, no camera shake. She stands still, one hand raised, watching the etched patterns glow under her. The etched glass shimmer runs on a slower cycle than her breathing. Motion stays minimal and always returns to the same pose. The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. No text, no watermark.",
+      "loop": {
+        "minSeconds": 8,
+        "frequencies": {
+          "body": 3.5,
+          "hair": 5.0,
+          "ambient": 7.0
+        }
+      },
+      "status": "unreleased",
+      "props": {
+        "full": [],
+        "plain": []
+      }
+    },
+    "gemini/neon": {
+      "element": "Ne",
+      "physics": "noble gas, glows deep orange-red in a discharge tube, inert",
+      "neta": "霓虹招牌 / 老街灯箱（单色氖橙红）",
+      "motif": "sign wall power-on / 灯管逐段通电",
+      "verbs": [
+        "tubes flicker on",
+        "signs stutter to life",
+        "she lights up from the boots",
+        "the whole wall glows"
+      ],
+      "media": [
+        "bent neon tubes",
+        "deep orange-red glow",
+        "rain reflections"
+      ],
+      "direction": "lit up in place, from the ground upward",
+      "emptyPrompt": "Same scene as the reference image, but the character is completely absent. Keep the environment exactly: a rain-soaked old-town signboard street at night, stacked glass-tube signs switched off, wet asphalt mirroring the dim sky. Every sign is dark; only the wet street reflects the empty sky. WIDE SHOT, empty scene, no people, No text, no watermark.",
+      "entrancePrompt": "Camera locked, no zoom, no camera shake. One by one the glass-tube signs stutter on, a wave of deep orange-red light running up the stacked signboards; the glow reaches the pavement and climbs her silhouette from the boots to the hair tips, and she is simply THERE, lit from within, while the rain streaks turn orange. The character enters at her ORIGINAL SCALE lit into being as the sign wall powers on from the ground up, and the rain reflections turn deep orange-red and the signs hum The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. She settles into a composed pose. No text, no watermark.",
+      "idlePrompt": "Camera locked, no zoom, no camera shake. She stands under the humming signs, hands in her pockets, one boot tapping softly. The sign tubes flicker on a long slow cycle, out of step with her tapping. Motion stays minimal and always returns to the same pose. The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. No text, no watermark.",
+      "loop": {
+        "minSeconds": 8,
+        "frequencies": {
+          "body": 3.5,
+          "hair": 5.0,
+          "ambient": 7.0
+        }
+      },
+      "status": "ready",
+      "props": {
+        "full": [],
+        "plain": []
+      }
+    },
+    "gemini/argon": {
+      "element": "Ar",
+      "physics": "noble gas, inert, violet glow, used as a shielding gas",
+      "neta": "星云 / 惰性（懒得发光）",
+      "motif": "nebula condensation / 星云沉降",
+      "verbs": [
+        "nebula gas sinks",
+        "stars condense",
+        "she wakes up",
+        "gas settles"
+      ],
+      "media": [
+        "violet nebula gas",
+        "dim star cluster",
+        "shielding haze"
+      ],
+      "direction": "settling from above, very slowly",
+      "emptyPrompt": "Same scene as the reference image, but the character is completely absent. Keep the environment exactly: a deep space nebula void with slow-drifting violet gas and dim stars. Violet gas drifts in slow sheets, nobody in frame. WIDE SHOT, empty scene, no people, No text, no watermark.",
+      "entrancePrompt": "Camera locked, no zoom, no camera shake. Sheets of violet nebula gas sink from the top of the frame and fold inward, condensing into a human silhouette; the last of the gas snaps into her cloak and she opens her eyes half-lidded, as if she had been asleep for a century. The character enters at her ORIGINAL SCALE condensing out of sinking nebula gas, and the dim stars brighten a notch and the gas settles low The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. She settles into a composed pose. No text, no watermark.",
+      "idlePrompt": "Camera locked, no zoom, no camera shake. She stands with her arms loosely crossed, cloak drifting, eyes half closed. The nebula sheets drift on a much longer cycle than her slow breathing. Motion stays minimal and always returns to the same pose. The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. No text, no watermark.",
+      "loop": {
+        "minSeconds": 8,
+        "frequencies": {
+          "body": 5.0,
+          "hair": 7.0,
+          "ambient": 11.0
+        }
+      },
+      "status": "ready",
+      "props": {
+        "full": [],
+        "plain": []
+      }
+    },
+    "gemini/krypton": {
+      "element": "Kr",
+      "physics": "noble gas, dense, glows violet-white in discharge",
+      "neta": "超人 / 氪星人（三点落地 + 红色冲击波）",
+      "motif": "superhero landing / 高空落地",
+      "verbs": [
+        "descends fast",
+        "three-point landing",
+        "red shockwave",
+        "stands up"
+      ],
+      "media": [
+        "red shockwave ring",
+        "violet-white discharge",
+        "dust ring"
+      ],
+      "direction": "from high above, downward",
+      "emptyPrompt": "Same scene as the reference image, but the character is completely absent. Keep the environment exactly: a dark gothic cathedral hall with tall pointed arches, floating crystal shards and prismatic rainbow light. A single violet-white point of light hangs high under the arches, nobody on the floor. WIDE SHOT, empty scene, no people, No text, no watermark.",
+      "entrancePrompt": "Camera locked, no zoom, no camera shake. A violet-white streak drops from the top of the frame and slams into the floor: one knee down, one fist planted, a red shockwave ring blasting outward and dust jumping off the flagstones; she lifts her head and stands up as the ring fades. The character enters at her ORIGINAL SCALE landing from high above in a three-point superhero landing, and the red shockwave ring rolls out and the dust settles The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. She settles into a composed pose. No text, no watermark.",
+      "idlePrompt": "Camera locked, no zoom, no camera shake. She stands with her fists on her hips, cape lifting in a slow draft, chin up. The violet-white glow overhead pulses on a long slow cycle and the cape drifts. Motion stays minimal and always returns to the same pose. The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. No text, no watermark.",
+      "loop": {
+        "minSeconds": 8,
+        "frequencies": {
+          "body": 4.0,
+          "hair": 6.0,
+          "ambient": 9.0
+        }
+      },
+      "status": "unreleased",
+      "props": {
+        "full": [],
+        "plain": []
+      }
+    },
+    "gemini/xenon": {
+      "element": "Xe",
+      "physics": "noble gas, brilliant white flash lamp, ion thruster propellant",
+      "neta": "氙灯 / 离子推进器（航天）",
+      "motif": "flash ignition / 氙灯闪燃",
+      "verbs": [
+        "a white flash",
+        "ion trails streak",
+        "she appears in the afterimage",
+        "the glow stabilizes"
+      ],
+      "media": [
+        "white flash",
+        "blue ion trails",
+        "lens afterimage"
+      ],
+      "direction": "out of a blinding white flash",
+      "emptyPrompt": "Same scene as the reference image, but the character is completely absent. Keep the environment exactly: a starfield void with constellations, a deep indigo nebula and silver starlight. A cold white lamp hangs in the void, unlit, nobody in frame. WIDE SHOT, empty scene, no people, No text, no watermark.",
+      "entrancePrompt": "Camera locked, no zoom, no camera shake. A xenon lamp fires one blinding white flash; in the afterimage she is already standing, blue ion trails streaking past her shoulders as the glare dies down to a steady white halo. The character enters at her ORIGINAL SCALE appearing inside a blinding white xenon flash, and the ion trails curve away and the halo settles The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. She settles into a composed pose. No text, no watermark.",
+      "idlePrompt": "Camera locked, no zoom, no camera shake. She stands very still, one hand shielding her eyes from her own halo. The white halo pulses on a slower cycle than her breathing. Motion stays minimal and always returns to the same pose. The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. No text, no watermark.",
+      "loop": {
+        "minSeconds": 8,
+        "frequencies": {
+          "body": 3.5,
+          "hair": 5.0,
+          "ambient": 7.0
+        }
+      },
+      "status": "unreleased",
+      "props": {
+        "full": [],
+        "plain": []
+      }
+    },
+    "gemini/radon": {
+      "element": "Rn",
+      "physics": "radioactive noble gas, heavy, accumulates in basements",
+      "neta": "辐射尘 / 地下室幽灵（恐怖）",
+      "motif": "radiation mist / 辐射雾上浮",
+      "verbs": [
+        "green mist seeps",
+        "geiger clicks",
+        "she surfaces",
+        "the mist sinks back"
+      ],
+      "media": [
+        "radioactive green mist",
+        "flickering geiger glow",
+        "heavy dust"
+      ],
+      "direction": "upward from the floor",
+      "emptyPrompt": "Same scene as the reference image, but the character is completely absent. Keep the environment exactly: a dark gothic cathedral hall with tall pointed arches, floating crystal shards and prismatic rainbow light. A faint green mist seeps out of the floor cracks and sinks back, nobody in frame. WIDE SHOT, empty scene, no people, No text, no watermark.",
+      "entrancePrompt": "Camera locked, no zoom, no camera shake. Green radioactive mist seeps up out of the floor cracks and pools into a standing shape; she surfaces through it, the mist clinging to her like heavy dust before sinking back into the stones. The character enters at her ORIGINAL SCALE surfacing out of radioactive green mist, and the geiger glow flickers and the mist sinks back The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. She settles into a composed pose. No text, no watermark.",
+      "idlePrompt": "Camera locked, no zoom, no camera shake. She stands perfectly still, head tilted, listening to something underground. The green mist at her ankles pulses on a much slower cycle than her breathing. Motion stays minimal and always returns to the same pose. The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. No text, no watermark.",
+      "loop": {
+        "minSeconds": 8,
+        "frequencies": {
+          "body": 4.5,
+          "hair": 6.5,
+          "ambient": 10.0
+        }
+      },
+      "status": "unreleased",
+      "props": {
+        "full": [],
+        "plain": []
+      }
+    },
+    "gemini/flash": {
+      "element": null,
+      "physics": "not an element - the speed/form factor of the family",
+      "neta": "故障屏幕 / 闪电（信号闪断）",
+      "motif": "glitch teleport / 电弧瞬移",
+      "verbs": [
+        "frame tears",
+        "arcs snap",
+        "she blinks into place",
+        "static settles"
+      ],
+      "media": [
+        "electric-blue arcs",
+        "pixel fragments",
+        "static noise"
+      ],
+      "direction": "in place, with a hard glitch cut",
+      "emptyPrompt": "Same scene as the reference image, but the character is completely absent. Keep the environment exactly: a starlit night garden terrace with sparkling constellations, golden shooting stars and a glowing marble balustrade. The terrace is empty; a single electric-blue arc snaps between two balustrade posts. WIDE SHOT, empty scene, no people, No text, no watermark.",
+      "entrancePrompt": "Camera locked, no zoom, no camera shake. The frame tears into pixel fragments three times; on the third tear an electric-blue arc snaps down and she is simply there, static noise flickering off her hair and a spark jumping between two fingertips. The character enters at her ORIGINAL SCALE blinking into place through a hard glitch cut, and the static noise fades and the pixel fragments fall like dust The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. She settles into a composed pose. No text, no watermark.",
+      "idlePrompt": "Camera locked, no zoom, no camera shake. She stands with her weight cocked, one ear twitching, sparks popping at her fingertips. The pixel fragments orbiting her tail blink on a slower cycle than her ear twitch. Motion stays minimal and always returns to the same pose. The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. No text, no watermark.",
+      "loop": {
+        "minSeconds": 8,
+        "frequencies": {
+          "body": 3.5,
+          "hair": 5.0,
+          "ambient": 7.0
+        }
+      },
+      "status": "ready",
+      "props": {
+        "full": [],
+        "plain": []
+      }
+    },
+    "glm/flash": {
+      "element": null,
+      "physics": "drafting-fox: blueprints, charcoal, chaotic energy",
+      "neta": "手忙脚乱的绘图助手",
+      "motif": "blueprint spill / 图纸哗啦散开",
+      "verbs": [
+        "rolls of blueprint unroll",
+        "she tumbles out",
+        "the paper settles",
+        "she blinks"
+      ],
+      "media": [
+        "unrolled blueprints",
+        "charcoal dust",
+        "loose parchment"
+      ],
+      "direction": "out of a collapsing roll of blueprints",
+      "emptyPrompt": "Same scene as the reference image, but the character is completely absent. Keep the environment exactly: a grand library with towering bookshelves, floating open books, loose parchment and golden sparks. A tall roll of blueprint paper stands upright in the middle of the floor, nobody in frame. WIDE SHOT, empty scene, no people, No text, no watermark.",
+      "entrancePrompt": "Camera locked, no zoom, no camera shake. A tall roll of blueprint paper unrolls itself with a snap and she tumbles out of it, one stocking twisted, charcoal dust puffing off her cheek as the paper settles into a messy pile around her boots. The character enters at her ORIGINAL SCALE tumbling out of an unrolling blueprint, and the loose parchment flutters down and the golden sparks drift The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. She settles into a composed pose. No text, no watermark.",
+      "idlePrompt": "Camera locked, no zoom, no camera shake. She stands with a pencil behind one ear, blinking, one ear twitching at a paper that keeps sliding. Loose parchment drifts on a slower cycle than her blinking. Motion stays minimal and always returns to the same pose. The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. No text, no watermark.",
+      "loop": {
+        "minSeconds": 8,
+        "frequencies": {
+          "body": 3.5,
+          "hair": 5.0,
+          "ambient": 7.0
+        }
+      },
+      "status": "ready",
+      "props": {
+        "full": [
+          {
+            "name": "pencil",
+            "state": "tucked behind one ear",
+            "hold": "steady"
+          }
+        ],
+        "plain": [
+          {
+            "name": "pencil",
+            "state": "tucked behind one ear",
+            "hold": "steady"
+          }
+        ]
+      }
+    },
+    "glm/flagship": {
+      "element": null,
+      "physics": "the flagship: composure, gold trim, a Z-cover volume",
+      "neta": "翻书定稿（学者登场）",
+      "motif": "book closes / 合书定稿",
+      "verbs": [
+        "pages whirl",
+        "the book snaps shut",
+        "gold light settles"
+      ],
+      "media": [
+        "whirling pages",
+        "warm gold light",
+        "floating cards"
+      ],
+      "direction": "pages converge, she forms",
+      "emptyPrompt": "Same scene as the reference image, but the character is completely absent. Keep the environment exactly: a gothic library hall with tall bookshelves, floating golden cards and warm gold light. A thick book lies shut on the floor, its pages lifting at the corners, nobody in frame. WIDE SHOT, empty scene, no people, No text, no watermark.",
+      "entrancePrompt": "Camera locked, no zoom, no camera shake. Pages whirl up off the floor and spiral inward, converging into a silhouette; she forms where the pages meet, the last page settling flat and the book already open in her hands as warm gold light settles around her shoulders. The character enters at her ORIGINAL SCALE forming out of a whirl of pages, and the floating golden cards drift into place and the light settles The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. She settles into a composed pose. No text, no watermark.",
+      "idlePrompt": "Camera locked, no zoom, no camera shake. She stands reading, one hand on the open cover, glasses catching the gold light. The golden cards turn on a longer cycle than her page turns. Motion stays minimal and always returns to the same pose. The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. No text, no watermark.",
+      "loop": {
+        "minSeconds": 8,
+        "frequencies": {
+          "body": 3.5,
+          "hair": 5.0,
+          "ambient": 7.0
+        }
+      },
+      "status": "ready",
+      "props": {
+        "full": [
+          {
+            "name": "book",
+            "state": "open, held pages-up in her hands",
+            "hold": "steady"
+          }
+        ],
+        "plain": []
+      },
+      "entrancePromptPlain": "Camera locked, no zoom, no camera shake. Pages whirl up off the floor and spiral inward, converging into a silhouette; she forms where the pages meet, the loose pages settling flat around her shoulders as warm gold light settles. The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. She settles into a composed pose. No text, no watermark.",
+      "idlePromptPlain": "Camera locked, no zoom, no camera shake. She stands with her hands loose at her sides, eyes half closed, the gold trim of her coat catching a low warm light. The golden cards turn on a longer cycle than her breathing. Motion stays minimal and always returns to the same pose. The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. No text, no watermark."
+    },
+    "deepseek/flash": {
+      "element": null,
+      "physics": "whale-maid: a bowl of rice, dazed and round",
+      "neta": "端着饭碗小跑进来",
+      "motif": "bowl-first entrance / 端碗入场",
+      "verbs": [
+        "a bowl slides in",
+        "she scurries after it",
+        "rice grains scatter"
+      ],
+      "media": [
+        "blue enamel bowl",
+        "scattered rice",
+        "soft underwater light"
+      ],
+      "direction": "from the side, running",
+      "emptyPrompt": "Same scene as the reference image, but the character is completely absent. Keep the environment exactly: a cozy whale-themed diner with blue enamel bowls and soft underwater light. A blue enamel bowl sits alone on the counter, nobody in frame. WIDE SHOT, empty scene, no people, No text, no watermark.",
+      "entrancePrompt": "Camera locked, no zoom, no camera shake. A blue enamel bowl slides across the counter and she scurries in after it, catching it just before it falls, rice grains scattering in a small arc as she straightens up with a dazed stare. The character enters at her ORIGINAL SCALE scurrying in after a sliding rice bowl, and the rice grains settle and the underwater light ripples The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. She settles into a composed pose. No text, no watermark.",
+      "idlePrompt": "Camera locked, no zoom, no camera shake. She stands holding the bowl with both hands, chewing slowly, tail swaying. The underwater light ripples on a longer cycle than her chewing. Motion stays minimal and always returns to the same pose. The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. No text, no watermark.",
+      "loop": {
+        "minSeconds": 8,
+        "frequencies": {
+          "body": 3.5,
+          "hair": 5.0,
+          "ambient": 7.0
+        }
+      },
+      "status": "ready",
+      "props": {
+        "full": [
+          {
+            "name": "enamel bowl",
+            "state": "held level in both hands, no spill",
+            "hold": "steady"
+          }
+        ],
+        "plain": []
+      },
+      "entrancePromptPlain": "Camera locked, no zoom, no camera shake. The counter light ripples and she scurries in along it, one hand catching the counter edge to stop herself, straightening up with a dazed stare. The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. She settles into a composed pose. No text, no watermark.",
+      "idlePromptPlain": "Camera locked, no zoom, no camera shake. She stands with her hands loose at her sides, chewing slowly, tail swaying. The underwater light ripples on a longer cycle than her chewing. Motion stays minimal and always returns to the same pose. The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. No text, no watermark."
+    },
+    "deepseek/pro": {
+      "element": null,
+      "physics": "whale-scholar: armillary star-disk, deep-sea observatory",
+      "neta": "星盘定位（观测者登场）",
+      "motif": "armillary rise / 星盘校准",
+      "verbs": [
+        "bubbles rise",
+        "the star disk turns",
+        "she rises with it"
+      ],
+      "media": [
+        "rising bubbles",
+        "brass star disk",
+        "blue light shafts"
+      ],
+      "direction": "upward with rising bubbles",
+      "emptyPrompt": "Same scene as the reference image, but the character is completely absent. Keep the environment exactly: a deep-sea observatory flooded with blue light, drifting whale silhouettes and rising bubbles. A brass armillary disk rests on the floor, nobody in frame. WIDE SHOT, empty scene, no people, No text, no watermark.",
+      "entrancePrompt": "Camera locked, no zoom, no camera shake. A column of bubbles rises from the floor and the brass armillary disk lifts with it; she rises through the bubble column, one hand closing on the disk as it aligns, the whale silhouettes drifting past behind her. The character enters at her ORIGINAL SCALE rising on a column of bubbles with the armillary disk, and the bubbles break at the ceiling and the light shafts shift The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. She settles into a composed pose. No text, no watermark.",
+      "idlePrompt": "Camera locked, no zoom, no camera shake. She stands turning the armillary disk slowly, eyes tracking the rings. The whale silhouettes pass on a much longer cycle than the disk turns. Motion stays minimal and always returns to the same pose. The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. No text, no watermark.",
+      "loop": {
+        "minSeconds": 8,
+        "frequencies": {
+          "body": 3.5,
+          "hair": 5.0,
+          "ambient": 7.0
+        }
+      },
+      "status": "ready",
+      "props": {
+        "full": [
+          {
+            "name": "brass armillary disk",
+            "state": "held in one hand, rings aligned, turning slowly",
+            "hold": "steady"
+          }
+        ],
+        "plain": []
+      },
+      "entrancePromptPlain": "Camera locked, no zoom, no camera shake. A column of bubbles rises from the floor; she rises through the bubble column, robe and hair lifting, the whale silhouettes drifting past behind her. The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. She settles into a composed pose. No text, no watermark.",
+      "idlePromptPlain": "Camera locked, no zoom, no camera shake. She stands with her sleeves folded together at her waist, eyes tracking the ring of starlight above. The whale silhouettes pass on a much longer cycle than her breathing. Motion stays minimal and always returns to the same pose. The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. No text, no watermark."
+    },
+    "anthropic/haiku": {
+      "element": null,
+      "physics": "gentle, warm library, autumn leaves, soft-spoken",
+      "neta": "落叶里轻轻转身（安静的登场）",
+      "motif": "leaf turn / 落叶转身",
+      "verbs": [
+        "leaves swirl",
+        "she turns once",
+        "the leaves settle"
+      ],
+      "media": [
+        "autumn leaves",
+        "soft afternoon light",
+        "a small flower ornament"
+      ],
+      "direction": "in place, with a gentle turn",
+      "emptyPrompt": "Same scene as the reference image, but the character is completely absent. Keep the environment exactly: a warm cozy library with wooden shelves, orange autumn leaves and soft afternoon light. A small whirl of orange leaves turns slowly in the middle of the room, nobody in frame. WIDE SHOT, empty scene, no people, No text, no watermark.",
+      "entrancePrompt": "Camera locked, no zoom, no camera shake. A small whirl of autumn leaves turns in the middle of the room and she is standing inside it, turning once with the leaves before they settle around her boots; she tucks a strand of hair behind one ear and smiles. The character enters at her ORIGINAL SCALE turning once inside a whirl of autumn leaves, and the leaves settle on the floorboards and the light softens The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. She settles into a composed pose. No text, no watermark.",
+      "idlePrompt": "Camera locked, no zoom, no camera shake. She stands with her hands folded, breathing quietly, one leaf turning near her shoulder. The single leaf turns on a longer cycle than her breathing. Motion stays minimal and always returns to the same pose. The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. No text, no watermark.",
+      "loop": {
+        "minSeconds": 8,
+        "frequencies": {
+          "body": 3.5,
+          "hair": 5.0,
+          "ambient": 7.0
+        }
+      },
+      "status": "ready",
+      "props": {
+        "full": [],
+        "plain": []
+      }
+    },
+    "anthropic/sonnet": {
+      "element": null,
+      "physics": "academy, fountain pen, precise and poised",
+      "neta": "钢笔划出光轨（书写登场）",
+      "motif": "pen stroke / 笔迹成形",
+      "verbs": [
+        "the pen draws a line",
+        "the line becomes an outline",
+        "she steps into it"
+      ],
+      "media": [
+        "silver pen trail",
+        "drifting parchment",
+        "warm sunlight"
+      ],
+      "direction": "drawn in place, line by line",
+      "emptyPrompt": "Same scene as the reference image, but the character is completely absent. Keep the environment exactly: a classic academy library with tall bookshelves, drifting parchment and warm sunlight. A silver fountain pen lies on the floor with its cap off, nobody in frame. WIDE SHOT, empty scene, no people, No text, no watermark.",
+      "entrancePrompt": "Camera locked, no zoom, no camera shake. The silver pen lifts and draws a single bright line in the air, then another, tracing an outline; she steps into the outline and the lines snap into her silhouette as the pen drops into her hand. The character enters at her ORIGINAL SCALE stepping into an outline drawn by a silver pen, and the drifting parchment settles and the sunlight steadies The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. She settles into a composed pose. No text, no watermark.",
+      "idlePrompt": "Camera locked, no zoom, no camera shake. She stands with the pen still raised, tapping it once against her lip, thinking. The parchment drifts on a slower cycle than her tap. Motion stays minimal and always returns to the same pose. The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. No text, no watermark.",
+      "loop": {
+        "minSeconds": 8,
+        "frequencies": {
+          "body": 3.5,
+          "hair": 5.0,
+          "ambient": 7.0
+        }
+      },
+      "status": "ready",
+      "props": {
+        "full": [
+          {
+            "name": "silver pen",
+            "state": "held in one hand, raised",
+            "hold": "steady"
+          }
+        ],
+        "plain": []
+      },
+      "entrancePromptPlain": "Camera locked, no zoom, no camera shake. A single bright line draws itself in the air, then another, tracing an outline; she steps into the outline and the lines snap into her silhouette. The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. She settles into a composed pose. No text, no watermark.",
+      "idlePromptPlain": "Camera locked, no zoom, no camera shake. She stands with her hands loosely clasped in front of her, thinking. The parchment drifts on a slower cycle than her breathing. Motion stays minimal and always returns to the same pose. The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. No text, no watermark."
+    },
+    "anthropic/opus": {
+      "element": null,
+      "physics": "ornate gothic, gold trim, weighted and regal",
+      "neta": "金线编织（贵气登场）",
+      "motif": "gold thread weave / 金线成形",
+      "verbs": [
+        "gold threads unspool",
+        "they weave a figure",
+        "the threads snap taut"
+      ],
+      "media": [
+        "gold thread",
+        "amber aura",
+        "leather-bound volumes"
+      ],
+      "direction": "woven in place, thread by thread",
+      "emptyPrompt": "Same scene as the reference image, but the character is completely absent. Keep the environment exactly: an ornate gothic library with gold trim, tall windows and warm amber light. Loose gold threads hang in the air, nobody in frame. WIDE SHOT, empty scene, no people, No text, no watermark.",
+      "entrancePrompt": "Camera locked, no zoom, no camera shake. Gold threads unspool from nowhere and weave a standing figure in the air; the weave tightens and she is inside it, the last threads snapping taut into her dress trim as two leather-bound volumes settle under her arm. The character enters at her ORIGINAL SCALE woven into being by gold threads, and the amber aura blooms and the threads vanish into her trim The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. She settles into a composed pose. No text, no watermark.",
+      "idlePrompt": "Camera locked, no zoom, no camera shake. She stands with one hand on a closed volume, the other adjusting a circlet, chin high. The amber aura breathes on a longer cycle than her breathing. Motion stays minimal and always returns to the same pose. The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. No text, no watermark.",
+      "loop": {
+        "minSeconds": 8,
+        "frequencies": {
+          "body": 3.5,
+          "hair": 5.0,
+          "ambient": 7.0
+        }
+      },
+      "status": "ready",
+      "props": {
+        "full": [
+          {
+            "name": "leather-bound volume",
+            "state": "closed, one hand resting flat on it",
+            "hold": "steady"
+          },
+          {
+            "name": "gold circlet",
+            "state": "worn on her head",
+            "hold": "steady"
+          }
+        ],
+        "plain": []
+      },
+      "entrancePromptPlain": "Camera locked, no zoom, no camera shake. Gold threads unspool from nowhere and weave a standing figure in the air; the weave tightens and she is inside it, the last threads snapping taut into her dress trim. The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. She settles into a composed pose. No text, no watermark.",
+      "idlePromptPlain": "Camera locked, no zoom, no camera shake. She stands with her hands folded in front of her, chin high. The amber aura breathes on a longer cycle than her breathing. Motion stays minimal and always returns to the same pose. The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. No text, no watermark."
+    },
+    "anthropic/fable": {
+      "element": null,
+      "physics": "coronation, black-and-gold mantle, a throne hall",
+      "neta": "起身加冕（王者登场）",
+      "motif": "rise from the throne / 王座起身",
+      "verbs": [
+        "the throne room darkens",
+        "she rises",
+        "the mantle spreads",
+        "the crown settles"
+      ],
+      "media": [
+        "black-and-gold curtains",
+        "coronation mantle",
+        "gold scepter"
+      ],
+      "direction": "rising from the throne, downward step",
+      "emptyPrompt": "Same scene as the reference image, but the character is completely absent. Keep the environment exactly: a grand golden throne hall with heavy black-and-gold curtains and warm ornate light. The throne stands empty under a shaft of light, nobody in frame. WIDE SHOT, empty scene, no people, No text, no watermark.",
+      "entrancePrompt": "Camera locked, no zoom, no camera shake. The curtains swing and a shaft of light strikes the empty throne; she rises from it and steps down, the heavy black-and-gold mantle spreading behind her as the crown-shaped headpiece settles and the scepter comes to rest against the floor. The character enters at her ORIGINAL SCALE rising from the throne and stepping down into the light, and the curtains settle and the gold dust drifts down The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. She settles into a composed pose. No text, no watermark.",
+      "idlePrompt": "Camera locked, no zoom, no camera shake. She stands with the scepter planted, mantle pooled behind her, absolutely still. The gold dust drifts on a much longer cycle than her breathing. Motion stays minimal and always returns to the same pose. The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. No text, no watermark.",
+      "loop": {
+        "minSeconds": 8,
+        "frequencies": {
+          "body": 5.0,
+          "hair": 7.0,
+          "ambient": 11.0
+        }
+      },
+      "status": "ready",
+      "props": {
+        "full": [
+          {
+            "name": "gold scepter",
+            "state": "planted on the ground, held upright in one hand",
+            "hold": "steady"
+          }
+        ],
+        "plain": []
+      },
+      "entrancePromptPlain": "Camera locked, no zoom, no camera shake. The curtains swing and a shaft of light strikes the empty throne; she rises from it and steps down, the heavy black-and-gold mantle spreading behind her. The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. She settles into a composed pose. No text, no watermark.",
+      "idlePromptPlain": "Camera locked, no zoom, no camera shake. She stands with her hands at her sides, mantle pooled behind her, absolutely still. The gold dust drifts on a much longer cycle than her breathing. Motion stays minimal and always returns to the same pose. The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. No text, no watermark."
+    },
+    "openai/sol": {
+      "element": null,
+      "physics": "dragon, solar disc, bright marble hall",
+      "neta": "日光耀斑（太阳登场）",
+      "motif": "solar flare / 日光降下",
+      "verbs": [
+        "a corona ring widens",
+        "light pours down",
+        "she descends through it"
+      ],
+      "media": [
+        "golden corona",
+        "silver-white sunlight",
+        "floating dust motes"
+      ],
+      "direction": "downward out of a widening corona",
+      "emptyPrompt": "Same scene as the reference image, but the character is completely absent. Keep the environment exactly: a bright marble hall with tall windows, silver-white sunlight and floating dust motes. A thin golden corona ring hangs in the air, unlit, nobody in frame. WIDE SHOT, empty scene, no people, No text, no watermark.",
+      "entrancePrompt": "Camera locked, no zoom, no camera shake. A thin golden corona ring widens into a halo and light pours down through it; she descends through the light and touches down as the halo closes behind her head and the dust motes flare. The character enters at her ORIGINAL SCALE descending through a widening solar corona, and the dust motes flare and the sunlight steadies The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. She settles into a composed pose. No text, no watermark.",
+      "idlePrompt": "Camera locked, no zoom, no camera shake. She stands with a silver notebook against her chest, corona ring turning slowly behind her. The corona ring turns on a longer cycle than her breathing. Motion stays minimal and always returns to the same pose. The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. No text, no watermark.",
+      "loop": {
+        "minSeconds": 8,
+        "frequencies": {
+          "body": 3.5,
+          "hair": 5.0,
+          "ambient": 7.0
+        }
+      },
+      "status": "ready",
+      "props": {
+        "full": [
+          {
+            "name": "silver notebook",
+            "state": "held against her chest",
+            "hold": "steady"
+          }
+        ],
+        "plain": []
+      },
+      "entrancePromptPlain": "Camera locked, no zoom, no camera shake. A thin golden corona ring widens into a halo and light pours down through it; she descends through the light and touches down as the halo closes behind her head and the dust motes flare. The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. She settles into a composed pose. No text, no watermark.",
+      "idlePromptPlain": "Camera locked, no zoom, no camera shake. She stands with her hands loose at her sides, the corona ring turning slowly behind her. The corona ring turns on a longer cycle than her breathing. Motion stays minimal and always returns to the same pose. The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. No text, no watermark."
+    },
+    "openai/astra": {
+      "element": null,
+      "physics": "dragon, constellation, multiple wings, starfield",
+      "neta": "星图展开（星野登场）",
+      "motif": "constellation unfold / 星图展开",
+      "verbs": [
+        "a star chart unfolds",
+        "wings open one pair at a time",
+        "the chart folds away"
+      ],
+      "media": [
+        "glowing constellation points",
+        "pale violet wings",
+        "indigo nebula"
+      ],
+      "direction": "unfolding outward from a star chart",
+      "emptyPrompt": "Same scene as the reference image, but the character is completely absent. Keep the environment exactly: a starfield void with constellations, a deep indigo nebula and silver starlight. A star chart floats open in the void, nobody in frame. WIDE SHOT, empty scene, no people, No text, no watermark.",
+      "entrancePrompt": "Camera locked, no zoom, no camera shake. A star chart unfolds across the frame and the constellation points light up one by one; her wings spread through the chart, then the chart folds away behind her as the last star settles on her horns. The character enters at her ORIGINAL SCALE unfolding outward from a floating star chart, and the constellation points settle and the nebula drifts The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. She settles into a composed pose. No text, no watermark.",
+      "idlePrompt": "Camera locked, no zoom, no camera shake. She stands with her wings folded, one horn catching a star point, mantle lifting. The star points blink on a much longer cycle than her breathing. Motion stays minimal and always returns to the same pose. The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. No text, no watermark.",
+      "loop": {
+        "minSeconds": 8,
+        "frequencies": {
+          "body": 5.0,
+          "hair": 7.5,
+          "ambient": 12.0
+        }
+      },
+      "status": "ready",
+      "props": {
+        "full": [],
+        "plain": []
+      }
+    },
+    "openai/terra": {
+      "element": null,
+      "physics": "dragon, workshop, hard hat, goggles, practical",
+      "neta": "焊接火花中摘下护目镜（工坊登场）",
+      "motif": "sparks and goggles / 火花摘镜",
+      "verbs": [
+        "a welding arc flares",
+        "sparks rain",
+        "she pushes the goggles up"
+      ],
+      "media": [
+        "welding sparks",
+        "steel beams",
+        "blueprints"
+      ],
+      "direction": "out of a shower of welding sparks",
+      "emptyPrompt": "Same scene as the reference image, but the character is completely absent. Keep the environment exactly: an industrial workshop hall with steel beams, hanging blueprints and cool daylight. A welding arc flickers behind a steel beam, sparks falling, nobody in frame. WIDE SHOT, empty scene, no people, No text, no watermark.",
+      "entrancePrompt": "Camera locked, no zoom, no camera shake. A welding arc flares behind a steel beam and a shower of sparks rains down; she walks out of the spark fall, pushing the safety goggles up onto her forehead and brushing a spark off her sleeve. The character enters at her ORIGINAL SCALE walking out of a shower of welding sparks, and the sparks die on the concrete and the blueprints sway The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. She settles into a composed pose. No text, no watermark.",
+      "idlePrompt": "Camera locked, no zoom, no camera shake. She stands with her hands on her hips, hard hat pushed back, tail flicking once. The hanging blueprints sway on a slower cycle than her tail flick. Motion stays minimal and always returns to the same pose. The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. No text, no watermark.",
+      "loop": {
+        "minSeconds": 8,
+        "frequencies": {
+          "body": 3.5,
+          "hair": 5.0,
+          "ambient": 7.0
+        }
+      },
+      "status": "ready",
+      "props": {
+        "full": [
+          {
+            "name": "hard hat",
+            "state": "pushed back on her head",
+            "hold": "steady"
+          }
+        ],
+        "plain": []
+      },
+      "entrancePromptPlain": "Camera locked, no zoom, no camera shake. A welding arc flares behind a steel beam and a shower of sparks rains down; she walks out of the spark fall, brushing a spark off her sleeve. The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. She settles into a composed pose. No text, no watermark.",
+      "idlePromptPlain": "Camera locked, no zoom, no camera shake. She stands with her hands on her hips, boots planted, tail flicking once. The hanging blueprints sway on a slower cycle than her tail flick. Motion stays minimal and always returns to the same pose. The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. No text, no watermark."
+    },
+    "openai/luna": {
+      "element": null,
+      "physics": "dragon, crescent moon, small and round, floating steps",
+      "neta": "月牙滑梯（月夜登场）",
+      "motif": "moon slide / 月牙滑下",
+      "verbs": [
+        "the crescent moon tilts",
+        "she slides down it",
+        "lands soft"
+      ],
+      "media": [
+        "crescent moon",
+        "violet night light",
+        "floating steps"
+      ],
+      "direction": "sliding down the crescent moon",
+      "emptyPrompt": "Same scene as the reference image, but the character is completely absent. Keep the environment exactly: a moonlit white hall with a huge crescent moon, floating steps and soft violet night light. The crescent moon hangs empty, nobody in frame. WIDE SHOT, empty scene, no people, No text, no watermark.",
+      "entrancePrompt": "Camera locked, no zoom, no camera shake. The huge crescent moon tilts and she slides down its inner curve, landing soft on the lowest floating step with her skirt still settling, one hand still on the moon edge. The character enters at her ORIGINAL SCALE sliding down the inner curve of the crescent moon, and the floating steps bob and the violet light softens The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. She settles into a composed pose. No text, no watermark.",
+      "idlePrompt": "Camera locked, no zoom, no camera shake. She stands hugging the moon pendant, rocking slightly on the floating step. The floating steps bob on a longer cycle than her rocking. Motion stays minimal and always returns to the same pose. The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. No text, no watermark.",
+      "loop": {
+        "minSeconds": 8,
+        "frequencies": {
+          "body": 3.5,
+          "hair": 5.0,
+          "ambient": 7.0
+        }
+      },
+      "status": "ready",
+      "props": {
+        "full": [
+          {
+            "name": "moon pendant",
+            "state": "hugged against her chest",
+            "hold": "steady"
+          }
+        ],
+        "plain": []
+      },
+      "entrancePromptPlain": "Camera locked, no zoom, no camera shake. The huge crescent moon tilts and she slides down its inner curve, landing soft on the lowest floating step with her skirt still settling. The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. She settles into a composed pose. No text, no watermark.",
+      "idlePromptPlain": "Camera locked, no zoom, no camera shake. She stands on the floating step, arms loosely wrapped around herself, rocking slightly. The floating steps bob on a longer cycle than her rocking. Motion stays minimal and always returns to the same pose. The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. No text, no watermark."
+    },
+    "qwen/flash": {
+      "element": null,
+      "physics": "playful scholar, folding fan, plum petals, ink on nose",
+      "neta": "花瓣旋风 + 扇子一展（俏皮登场）",
+      "motif": "petal spin / 花瓣旋风",
+      "verbs": [
+        "petals whirl",
+        "a fan snaps open",
+        "she grins"
+      ],
+      "media": [
+        "plum petals",
+        "blue folding fan",
+        "stone lanterns"
+      ],
+      "direction": "out of a petal whirl",
+      "emptyPrompt": "Same scene as the reference image, but the character is completely absent. Keep the environment exactly: a moonlit Chinese garden courtyard with blooming plum branches, stone lanterns and drifting petals. A whirl of plum petals spins in the courtyard, nobody in frame. WIDE SHOT, empty scene, no people, No text, no watermark.",
+      "entrancePrompt": "Camera locked, no zoom, no camera shake. A whirl of plum petals spins up from the flagstones and a blue folding fan snaps open inside it; the petals burst apart and she is standing there, the fan fully open in her hand, one petal stuck to her nose. The character enters at her ORIGINAL SCALE bursting out of a whirl of plum petals, and the petals scatter across the courtyard and settle on the pond The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. She settles into a composed pose. No text, no watermark.",
+      "idlePrompt": "Camera locked, no zoom, no camera shake. She stands twirling the folding fan, weight on one leg, petals drifting past. The petals drift on a slower cycle than her fan twirl. Motion stays minimal and always returns to the same pose. The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. No text, no watermark.",
+      "loop": {
+        "minSeconds": 8,
+        "frequencies": {
+          "body": 3.5,
+          "hair": 5.0,
+          "ambient": 7.0
+        }
+      },
+      "status": "ready",
+      "props": {
+        "full": [
+          {
+            "name": "folding fan",
+            "state": "fully open, in one hand",
+            "hold": "transition",
+            "motion": "closed → fully open, once, finishing before she is fully formed"
+          }
+        ],
+        "plain": []
+      },
+      "entrancePromptPlain": "Camera locked, no zoom, no camera shake. A whirl of plum petals spins up from the flagstones and bursts apart; she is standing there, one petal stuck to her nose. The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. She settles into a composed pose. No text, no watermark.",
+      "idlePromptPlain": "Camera locked, no zoom, no camera shake. She stands with her hands hidden in her sleeves, weight on one leg, petals drifting past. The petals drift on a slower cycle than her breathing. Motion stays minimal and always returns to the same pose. The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. No text, no watermark."
+    },
+    "qwen/max": {
+      "element": null,
+      "physics": "upright scholar, jade seal, corridor, ink",
+      "neta": "墨迹凝形（书法登场）",
+      "motif": "ink condense / 墨迹成形",
+      "verbs": [
+        "ink drops fall",
+        "they spread into a figure",
+        "the seal stamps down"
+      ],
+      "media": [
+        "black ink",
+        "jade seal",
+        "hanging scrolls"
+      ],
+      "direction": "ink spreading into a standing figure",
+      "emptyPrompt": "Same scene as the reference image, but the character is completely absent. Keep the environment exactly: a traditional wooden scholar corridor with lattice windows, hanging scrolls and warm lantern light. A pool of black ink sits on the floor, nobody in frame. WIDE SHOT, empty scene, no people, No text, no watermark.",
+      "entrancePrompt": "Camera locked, no zoom, no camera shake. Black ink lifts off the floor and spreads upward into a standing figure; she forms as the ink snaps into her gown, the jade seal stamping down into one hand with a soft click, the fan already fully open in the other. The character enters at her ORIGINAL SCALE condensing out of black ink, and the ink residue fades and the lantern light steadies The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. She settles into a composed pose. No text, no watermark.",
+      "idlePrompt": "Camera locked, no zoom, no camera shake. She stands holding the jade seal, fan fully open in the other hand, perfectly upright. The hanging scrolls sway on a longer cycle than her breathing. Motion stays minimal and always returns to the same pose. The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. No text, no watermark.",
+      "loop": {
+        "minSeconds": 8,
+        "frequencies": {
+          "body": 3.5,
+          "hair": 5.0,
+          "ambient": 7.0
+        }
+      },
+      "status": "ready",
+      "props": {
+        "full": [
+          {
+            "name": "jade seal",
+            "state": "held in one hand",
+            "hold": "steady"
+          },
+          {
+            "name": "painted fan",
+            "state": "fully open in the other hand",
+            "hold": "steady"
+          }
+        ],
+        "plain": []
+      },
+      "entrancePromptPlain": "Camera locked, no zoom, no camera shake. Black ink lifts off the floor and spreads upward into a standing figure; she forms as the ink snaps into her gown. The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. She settles into a composed pose. No text, no watermark.",
+      "idlePromptPlain": "Camera locked, no zoom, no camera shake. She stands perfectly upright, hands folded into her wide sleeves. The hanging scrolls sway on a longer cycle than her breathing. Motion stays minimal and always returns to the same pose. The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. No text, no watermark."
+    }
+  }
+}

@@ -8,6 +8,21 @@ import { Readable } from 'node:stream';
 import { fileURLToPath } from 'node:url';
 
 const require = createRequire(import.meta.url);
+
+
+
+
+const CARD_ROOT = fileURLToPath(new URL('.', import.meta.url));
+
+
+
+if (!process.env.NODE_TEST_CONTEXT) {
+  try {
+    require('./lib/freshrequire.cjs').purgeSubtree(CARD_ROOT, { keep: [CARD_ROOT + 'index.js'] });
+  } catch (_error) {
+    
+  }
+}
 const media = require('./lib/media.cjs');
 const binding = require('./lib/binding.cjs');
 const pkg = require('./lib/package.cjs');
@@ -1085,7 +1100,7 @@ function packageHandler(store) {
         }
         if (parsed.variant) row.variant = parsed.variant;
         if (b.posterAssetId && packedIds.has(b.posterAssetId)) row.posterAssetId = b.posterAssetId;
-        for (const k of ['fit', 'objectPosition', 'loop', 'muted', 'credit']) {
+        for (const k of pkg.PACKAGE_BINDING_OPTIONS) {
           if (b[k] !== undefined && b[k] !== null) row[k] = b[k];
         }
         bindings.push(row);

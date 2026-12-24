@@ -1077,6 +1077,286 @@
           "loopStart": 5.0833
         }
       }
+    },
+    "gemini/helium": {
+      "scenes": {
+        "plain": {
+          "sha256": "e3d523b6201842c745bf0adac60aa339f068efeba8519a43929829a9c64bb270",
+          "bytes": 1026432,
+          "name": "r139-001-gemini-helium-plain-540x808.webm",
+          "source": "r139/r139-001-gemini-helium-A-540x808.webm",
+          "effort": "low",
+          "artTier": "plain",
+          "bindTier": "plain",
+          "form": "gemini/helium",
+          "sourceModel": "gflow/omni-1.2-flash",
+          "loopStart": 5.0833
+        },
+        "std": {
+          "sha256": "e3d523b6201842c745bf0adac60aa339f068efeba8519a43929829a9c64bb270",
+          "bytes": 1026432,
+          "name": "r139-001-gemini-helium-plain-540x808.webm",
+          "source": "r139/r139-001-gemini-helium-A-540x808.webm",
+          "effort": "low",
+          "artTier": "std",
+          "bindTier": "std",
+          "form": "gemini/helium",
+          "sourceModel": "gflow/omni-1.2-flash",
+          "loopStart": 5.0833
+        },
+        "deep": {
+          "sha256": "47a98c08c03664972815d1acb19a71fbc422444602f1796b62d02611ed31fb87",
+          "bytes": 911290,
+          "name": "r120-001-gemini-helium-deep-540x808.webm",
+          "source": "r120/r120-001-gemini-helium-deep-540x808.webm",
+          "effort": "high",
+          "artTier": "deep",
+          "bindTier": "deep",
+          "form": "gemini/helium",
+          "sourceModel": "gflow/omni-1.2-flash",
+          "loopStart": 5.0833
+        }
+      }
+    },
+    "kimi/pro": {
+      "scenes": {
+        "plain": {
+          "sha256": "898970b3ec8fec4f73a7ac48f8215a80e8045914b22f5100ff10592c558e2d60",
+          "bytes": 898958,
+          "name": "r139-012-kimi-pro-plain-540x808.webm",
+          "source": "r139/r139-012-kimi-pro-plain-540x808.webm",
+          "effort": "low",
+          "artTier": "plain",
+          "bindTier": "plain",
+          "form": "kimi/pro",
+          "sourceModel": "kimi-k3.1-pro",
+          "loopStart": 5.0833
+        },
+        "std": {
+          "sha256": "898970b3ec8fec4f73a7ac48f8215a80e8045914b22f5100ff10592c558e2d60",
+          "bytes": 898958,
+          "name": "r139-012-kimi-pro-plain-540x808.webm",
+          "source": "r139/r139-012-kimi-pro-plain-540x808.webm",
+          "effort": "low",
+          "artTier": "std",
+          "bindTier": "std",
+          "form": "kimi/pro",
+          "sourceModel": "kimi-k3.1-pro",
+          "loopStart": 5.0833
+        },
+        "deep": {
+          "sha256": "1f1a425d0853d3cd58a811519615bb86999b9a8ecfab5e85c21d38a5a77faacb",
+          "bytes": 903935,
+          "name": "r139-012-kimi-pro-deep-540x808.webm",
+          "source": "r139/r139-012-kimi-pro-deep-540x808.webm",
+          "effort": "high",
+          "artTier": "deep",
+          "bindTier": "deep",
+          "form": "kimi/pro",
+          "sourceModel": "kimi-k3.1-pro",
+          "loopStart": 5.0833
+        }
+      }
+    },
+    "kimi/flash": {
+      "scenes": {
+        "plain": {
+          "sha256": "9510b2cc89adbde9894d579f4dc919320335d074408c8e99da6fb8a4fe5e5503",
+          "bytes": 836677,
+          "name": "r139-012-kimi-flash-plain-540x808.webm",
+          "source": "r139/r139-012-kimi-flash-plain-540x808.webm",
+          "effort": "low",
+          "artTier": "plain",
+          "bindTier": "plain",
+          "form": "kimi/flash",
+          "sourceModel": "kimi-k3.2-flash",
+          "loopStart": 5.0833
+        },
+        "std": {
+          "sha256": "9510b2cc89adbde9894d579f4dc919320335d074408c8e99da6fb8a4fe5e5503",
+          "bytes": 836677,
+          "name": "r139-012-kimi-flash-plain-540x808.webm",
+          "source": "r139/r139-012-kimi-flash-plain-540x808.webm",
+          "effort": "low",
+          "artTier": "std",
+          "bindTier": "std",
+          "form": "kimi/flash",
+          "sourceModel": "kimi-k3.2-flash",
+          "loopStart": 5.0833
+        },
+        "deep": {
+          "sha256": "e82b2848008afa8b626a35b044bff577ed9087664469c617609d02f0aee446f2",
+          "bytes": 689895,
+          "name": "r139-012-kimi-flash-deep-540x808.webm",
+          "source": "r139/r139-012-kimi-flash-deep-540x808.webm",
+          "effort": "high",
+          "artTier": "deep",
+          "bindTier": "deep",
+          "form": "kimi/flash",
+          "sourceModel": "kimi-k3.2-flash",
+          "loopStart": 5.0833
+        }
+      }
+    },
+    "mistral/large": {
+      "scenes": {
+        "plain": {
+          "sha256": "7ee1617156978db5856952e42469a514ce8c5ce80239b9b75512b9c844f12881",
+          "bytes": 838878,
+          "name": "r139-019-mistral-large-plain-540x808.webm",
+          "source": "r139/r139-019-mistral-large-plain-540x808.webm",
+          "effort": "low",
+          "artTier": "plain",
+          "bindTier": "plain",
+          "form": "mistral/large",
+          "sourceModel": "mistral-large-4-0",
+          "loopStart": 5.0833
+        },
+        "std": {
+          "sha256": "7ee1617156978db5856952e42469a514ce8c5ce80239b9b75512b9c844f12881",
+          "bytes": 838878,
+          "name": "r139-019-mistral-large-plain-540x808.webm",
+          "source": "r139/r139-019-mistral-large-plain-540x808.webm",
+          "effort": "low",
+          "artTier": "std",
+          "bindTier": "std",
+          "form": "mistral/large",
+          "sourceModel": "mistral-large-4-0",
+          "loopStart": 5.0833
+        },
+        "deep": {
+          "sha256": "346deaae19b402f4766c556a3d8b33888f37ecd6cd559d30d6e0ca8b0fa92526",
+          "bytes": 1146578,
+          "name": "r139-019-mistral-large-deep-540x808.webm",
+          "source": "r139/r139-019-mistral-large-deep-540x808.webm",
+          "effort": "high",
+          "artTier": "deep",
+          "bindTier": "deep",
+          "form": "mistral/large",
+          "sourceModel": "mistral-large-4-0",
+          "loopStart": 5.0833
+        }
+      }
+    },
+    "mistral/flash": {
+      "scenes": {
+        "plain": {
+          "sha256": "bb40c37cf3d3515393f562448f6162585b1fad32ab9124fcbcf9a4eb8bde697b",
+          "bytes": 986240,
+          "name": "r139-019-mistral-flash-plain-540x808.webm",
+          "source": "r139/r139-019-mistral-flash-plain-540x808.webm",
+          "effort": "low",
+          "artTier": "plain",
+          "bindTier": "plain",
+          "form": "mistral/flash",
+          "sourceModel": "mistral-5-flash",
+          "loopStart": 5.0833
+        },
+        "std": {
+          "sha256": "bb40c37cf3d3515393f562448f6162585b1fad32ab9124fcbcf9a4eb8bde697b",
+          "bytes": 986240,
+          "name": "r139-019-mistral-flash-plain-540x808.webm",
+          "source": "r139/r139-019-mistral-flash-plain-540x808.webm",
+          "effort": "low",
+          "artTier": "std",
+          "bindTier": "std",
+          "form": "mistral/flash",
+          "sourceModel": "mistral-5-flash",
+          "loopStart": 5.0833
+        },
+        "deep": {
+          "sha256": "a225c0a008307a11583b49adcc8b79a61843a6b50609edca4992e2570427be50",
+          "bytes": 1101689,
+          "name": "r139-019-mistral-flash-deep-540x808.webm",
+          "source": "r139/r139-019-mistral-flash-deep-540x808.webm",
+          "effort": "high",
+          "artTier": "deep",
+          "bindTier": "deep",
+          "form": "mistral/flash",
+          "sourceModel": "mistral-5-flash",
+          "loopStart": 5.0833
+        }
+      }
+    },
+    "mistral/small": {
+      "scenes": {
+        "plain": {
+          "sha256": "41eb6034129054c8adaec1b7895aec8cc8ebeb0e7c05aaa23a23acf97c3dfae5",
+          "bytes": 792267,
+          "name": "r139-019-mistral-small-plain-540x808.webm",
+          "source": "r139/r139-019-mistral-small-plain-540x808.webm",
+          "effort": "low",
+          "artTier": "plain",
+          "bindTier": "plain",
+          "form": "mistral/small",
+          "sourceModel": "mistral-small-4",
+          "loopStart": 5.0833
+        },
+        "std": {
+          "sha256": "41eb6034129054c8adaec1b7895aec8cc8ebeb0e7c05aaa23a23acf97c3dfae5",
+          "bytes": 792267,
+          "name": "r139-019-mistral-small-plain-540x808.webm",
+          "source": "r139/r139-019-mistral-small-plain-540x808.webm",
+          "effort": "low",
+          "artTier": "std",
+          "bindTier": "std",
+          "form": "mistral/small",
+          "sourceModel": "mistral-small-4",
+          "loopStart": 5.0833
+        },
+        "deep": {
+          "sha256": "a517bbb296d3332384ea4295aabccb1ef4f7f4c55ee881e61a32ba6b09439cc7",
+          "bytes": 1041197,
+          "name": "r139-019-mistral-small-full-540x808.webm",
+          "source": "r139/r139-019-mistral-small-full-540x808.webm",
+          "effort": "high",
+          "artTier": "deep",
+          "bindTier": "deep",
+          "form": "mistral/small",
+          "sourceModel": "mistral-small-4",
+          "loopStart": 5.0833
+        }
+      }
+    },
+    "mistral/nano": {
+      "scenes": {
+        "plain": {
+          "sha256": "da7706711f7df78b1d318616f7f1d86d8a027a0ac99d209c760ff0bbae4346cd",
+          "bytes": 956661,
+          "name": "r139-019-mistral-nano-plain-540x808.webm",
+          "source": "r139/r139-019-mistral-nano-plain-540x808.webm",
+          "effort": "low",
+          "artTier": "plain",
+          "bindTier": "plain",
+          "form": "mistral/nano",
+          "sourceModel": "mistral-5-nano",
+          "loopStart": 5.0833
+        },
+        "std": {
+          "sha256": "da7706711f7df78b1d318616f7f1d86d8a027a0ac99d209c760ff0bbae4346cd",
+          "bytes": 956661,
+          "name": "r139-019-mistral-nano-plain-540x808.webm",
+          "source": "r139/r139-019-mistral-nano-plain-540x808.webm",
+          "effort": "low",
+          "artTier": "std",
+          "bindTier": "std",
+          "form": "mistral/nano",
+          "sourceModel": "mistral-5-nano",
+          "loopStart": 5.0833
+        },
+        "deep": {
+          "sha256": "b67d5b608d0bd0e8eb9baca43112d24ceaa0aeb079b9612a1c794a6d9c85dee6",
+          "bytes": 1146162,
+          "name": "r139-019-mistral-nano-deep-540x808.webm",
+          "source": "r139/r139-019-mistral-nano-deep-540x808.webm",
+          "effort": "high",
+          "artTier": "deep",
+          "bindTier": "deep",
+          "form": "mistral/nano",
+          "sourceModel": "mistral-5-nano",
+          "loopStart": 5.0833
+        }
+      }
     }
   }
 }

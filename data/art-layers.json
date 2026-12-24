@@ -1659,6 +1659,80 @@
         }
       }
     },
+    "gemini/helium": {
+      "figures": {
+        "plain": {
+          "sha256": "b30d8c1b48ab3342c747578ae4151e9a2ebe957b5ed3cf15152599569746afd0",
+          "bytes": 431371,
+          "name": "001-helium-alpha-768x1024.png",
+          "source": "r139/001-helium-alpha-768x1024.png",
+          "tier": "plain",
+          "fit": "contain",
+          "objectPosition": "center top",
+          "form": "gemini/helium",
+          "supersedesLegacy": true
+        },
+        "std": {
+          "sha256": "b30d8c1b48ab3342c747578ae4151e9a2ebe957b5ed3cf15152599569746afd0",
+          "bytes": 431371,
+          "name": "001-helium-alpha-768x1024.png",
+          "source": "r139/001-helium-alpha-768x1024.png",
+          "tier": "std",
+          "fit": "contain",
+          "objectPosition": "center top",
+          "form": "gemini/helium",
+          "supersedesLegacy": true
+        },
+        "deep": {
+          "sha256": "b30d8c1b48ab3342c747578ae4151e9a2ebe957b5ed3cf15152599569746afd0",
+          "bytes": 431371,
+          "name": "001-helium-alpha-768x1024.png",
+          "source": "r139/001-helium-alpha-768x1024.png",
+          "tier": "deep",
+          "fit": "contain",
+          "objectPosition": "center top",
+          "form": "gemini/helium",
+          "supersedesLegacy": true
+        },
+        "extreme": {
+          "sha256": "b30d8c1b48ab3342c747578ae4151e9a2ebe957b5ed3cf15152599569746afd0",
+          "bytes": 431371,
+          "name": "001-helium-alpha-768x1024.png",
+          "source": "r139/001-helium-alpha-768x1024.png",
+          "tier": "extreme",
+          "fit": "contain",
+          "objectPosition": "center top",
+          "form": "gemini/helium",
+          "supersedesLegacy": true
+        }
+      },
+      "ambience": {
+        "std": {
+          "sha256": "28b6cced5148c2d9abe4c9510745f148e22feaf95662ce1d5b3f91126069d3b9",
+          "bytes": 165969,
+          "name": "001-helium-ambience-540x808.jpg",
+          "source": "r139/001-helium-ambience-540x808.jpg",
+          "form": "gemini/helium",
+          "tier": "std"
+        },
+        "deep": {
+          "sha256": "28b6cced5148c2d9abe4c9510745f148e22feaf95662ce1d5b3f91126069d3b9",
+          "bytes": 165969,
+          "name": "001-helium-ambience-540x808.jpg",
+          "source": "r139/001-helium-ambience-540x808.jpg",
+          "form": "gemini/helium",
+          "tier": "deep"
+        },
+        "extreme": {
+          "sha256": "28b6cced5148c2d9abe4c9510745f148e22feaf95662ce1d5b3f91126069d3b9",
+          "bytes": 165969,
+          "name": "001-helium-ambience-540x808.jpg",
+          "source": "r139/001-helium-ambience-540x808.jpg",
+          "form": "gemini/helium",
+          "tier": "extreme"
+        }
+      }
+    },
     "glm/flagship": {
       "figures": {
         "plain": {
@@ -2062,6 +2136,270 @@
           "source": "ambience/011-max-ambience-540x808.jpg",
           "form": "qwen/max",
           "tier": "extreme"
+        }
+      }
+    },
+    "kimi/pro": {
+      "figures": {
+        "plain": {
+          "sha256": "eb3002fd5f5c728119af10195606ffbcb1e15b6eb74dde4c0ec790168493c05a",
+          "bytes": 2208686,
+          "name": "012-kimi-idle-original.png",
+          "source": "r139/012-kimi-idle-original.png",
+          "tier": "plain",
+          "fit": "contain",
+          "objectPosition": "center top",
+          "form": "kimi/pro"
+        },
+        "std": {
+          "sha256": "eb3002fd5f5c728119af10195606ffbcb1e15b6eb74dde4c0ec790168493c05a",
+          "bytes": 2208686,
+          "name": "012-kimi-idle-original.png",
+          "source": "r139/012-kimi-idle-original.png",
+          "tier": "std",
+          "fit": "contain",
+          "objectPosition": "center top",
+          "form": "kimi/pro"
+        },
+        "deep": {
+          "sha256": "eb3002fd5f5c728119af10195606ffbcb1e15b6eb74dde4c0ec790168493c05a",
+          "bytes": 2208686,
+          "name": "012-kimi-idle-original.png",
+          "source": "r139/012-kimi-idle-original.png",
+          "tier": "deep",
+          "fit": "contain",
+          "objectPosition": "center top",
+          "form": "kimi/pro"
+        },
+        "extreme": {
+          "sha256": "eb3002fd5f5c728119af10195606ffbcb1e15b6eb74dde4c0ec790168493c05a",
+          "bytes": 2208686,
+          "name": "012-kimi-idle-original.png",
+          "source": "r139/012-kimi-idle-original.png",
+          "tier": "extreme",
+          "fit": "contain",
+          "objectPosition": "center top",
+          "form": "kimi/pro"
+        }
+      }
+    },
+    "kimi/flash": {
+      "figures": {
+        "plain": {
+          "sha256": "d2099261f077c814b38c4e595e64700b4dcc7071c5bb20ae677826631249486a",
+          "bytes": 424405,
+          "name": "012-flash-alpha-768x1024.png",
+          "source": "r139/012-flash-alpha-768x1024.png",
+          "tier": "plain",
+          "fit": "contain",
+          "objectPosition": "center top",
+          "form": "kimi/flash"
+        },
+        "std": {
+          "sha256": "d2099261f077c814b38c4e595e64700b4dcc7071c5bb20ae677826631249486a",
+          "bytes": 424405,
+          "name": "012-flash-alpha-768x1024.png",
+          "source": "r139/012-flash-alpha-768x1024.png",
+          "tier": "std",
+          "fit": "contain",
+          "objectPosition": "center top",
+          "form": "kimi/flash"
+        },
+        "deep": {
+          "sha256": "d2099261f077c814b38c4e595e64700b4dcc7071c5bb20ae677826631249486a",
+          "bytes": 424405,
+          "name": "012-flash-alpha-768x1024.png",
+          "source": "r139/012-flash-alpha-768x1024.png",
+          "tier": "deep",
+          "fit": "contain",
+          "objectPosition": "center top",
+          "form": "kimi/flash"
+        },
+        "extreme": {
+          "sha256": "d2099261f077c814b38c4e595e64700b4dcc7071c5bb20ae677826631249486a",
+          "bytes": 424405,
+          "name": "012-flash-alpha-768x1024.png",
+          "source": "r139/012-flash-alpha-768x1024.png",
+          "tier": "extreme",
+          "fit": "contain",
+          "objectPosition": "center top",
+          "form": "kimi/flash"
+        }
+      }
+    },
+    "mistral/large": {
+      "figures": {
+        "plain": {
+          "sha256": "91750ca3abb20f90e2f6990686238457d2a528a913430c1fbad4de16c2af6933",
+          "bytes": 2450791,
+          "name": "019-mistral-idle-existing.png",
+          "source": "r139/019-mistral-idle-existing.png",
+          "tier": "plain",
+          "fit": "contain",
+          "objectPosition": "center top",
+          "form": "mistral/large"
+        },
+        "std": {
+          "sha256": "91750ca3abb20f90e2f6990686238457d2a528a913430c1fbad4de16c2af6933",
+          "bytes": 2450791,
+          "name": "019-mistral-idle-existing.png",
+          "source": "r139/019-mistral-idle-existing.png",
+          "tier": "std",
+          "fit": "contain",
+          "objectPosition": "center top",
+          "form": "mistral/large"
+        },
+        "deep": {
+          "sha256": "91750ca3abb20f90e2f6990686238457d2a528a913430c1fbad4de16c2af6933",
+          "bytes": 2450791,
+          "name": "019-mistral-idle-existing.png",
+          "source": "r139/019-mistral-idle-existing.png",
+          "tier": "deep",
+          "fit": "contain",
+          "objectPosition": "center top",
+          "form": "mistral/large"
+        },
+        "extreme": {
+          "sha256": "91750ca3abb20f90e2f6990686238457d2a528a913430c1fbad4de16c2af6933",
+          "bytes": 2450791,
+          "name": "019-mistral-idle-existing.png",
+          "source": "r139/019-mistral-idle-existing.png",
+          "tier": "extreme",
+          "fit": "contain",
+          "objectPosition": "center top",
+          "form": "mistral/large"
+        }
+      }
+    },
+    "mistral/flash": {
+      "figures": {
+        "plain": {
+          "sha256": "4db84df2f44be2bff6c7b23ba5b85ce319d72dabd4702b49e6b62a80db4345d3",
+          "bytes": 434429,
+          "name": "019-flash-alpha-768x1024.png",
+          "source": "r139/019-flash-alpha-768x1024.png",
+          "tier": "plain",
+          "fit": "contain",
+          "objectPosition": "center top",
+          "form": "mistral/flash"
+        },
+        "std": {
+          "sha256": "4db84df2f44be2bff6c7b23ba5b85ce319d72dabd4702b49e6b62a80db4345d3",
+          "bytes": 434429,
+          "name": "019-flash-alpha-768x1024.png",
+          "source": "r139/019-flash-alpha-768x1024.png",
+          "tier": "std",
+          "fit": "contain",
+          "objectPosition": "center top",
+          "form": "mistral/flash"
+        },
+        "deep": {
+          "sha256": "4db84df2f44be2bff6c7b23ba5b85ce319d72dabd4702b49e6b62a80db4345d3",
+          "bytes": 434429,
+          "name": "019-flash-alpha-768x1024.png",
+          "source": "r139/019-flash-alpha-768x1024.png",
+          "tier": "deep",
+          "fit": "contain",
+          "objectPosition": "center top",
+          "form": "mistral/flash"
+        },
+        "extreme": {
+          "sha256": "4db84df2f44be2bff6c7b23ba5b85ce319d72dabd4702b49e6b62a80db4345d3",
+          "bytes": 434429,
+          "name": "019-flash-alpha-768x1024.png",
+          "source": "r139/019-flash-alpha-768x1024.png",
+          "tier": "extreme",
+          "fit": "contain",
+          "objectPosition": "center top",
+          "form": "mistral/flash"
+        }
+      }
+    },
+    "mistral/small": {
+      "figures": {
+        "plain": {
+          "sha256": "dee4a6677820e78747d0997bc8ad4382e1df3595cbb4f9c5da0e3ebc304b72c4",
+          "bytes": 439365,
+          "name": "019-small-alpha-768x1024.png",
+          "source": "r139/019-small-alpha-768x1024.png",
+          "tier": "plain",
+          "fit": "contain",
+          "objectPosition": "center top",
+          "form": "mistral/small"
+        },
+        "std": {
+          "sha256": "dee4a6677820e78747d0997bc8ad4382e1df3595cbb4f9c5da0e3ebc304b72c4",
+          "bytes": 439365,
+          "name": "019-small-alpha-768x1024.png",
+          "source": "r139/019-small-alpha-768x1024.png",
+          "tier": "std",
+          "fit": "contain",
+          "objectPosition": "center top",
+          "form": "mistral/small"
+        },
+        "deep": {
+          "sha256": "dee4a6677820e78747d0997bc8ad4382e1df3595cbb4f9c5da0e3ebc304b72c4",
+          "bytes": 439365,
+          "name": "019-small-alpha-768x1024.png",
+          "source": "r139/019-small-alpha-768x1024.png",
+          "tier": "deep",
+          "fit": "contain",
+          "objectPosition": "center top",
+          "form": "mistral/small"
+        },
+        "extreme": {
+          "sha256": "dee4a6677820e78747d0997bc8ad4382e1df3595cbb4f9c5da0e3ebc304b72c4",
+          "bytes": 439365,
+          "name": "019-small-alpha-768x1024.png",
+          "source": "r139/019-small-alpha-768x1024.png",
+          "tier": "extreme",
+          "fit": "contain",
+          "objectPosition": "center top",
+          "form": "mistral/small"
+        }
+      }
+    },
+    "mistral/nano": {
+      "figures": {
+        "plain": {
+          "sha256": "08b22123d98183efeaef748a70f42fb12726b88220250ce68ca516927c495969",
+          "bytes": 761496,
+          "name": "019-nano-alpha-768x1024.png",
+          "source": "r139/019-nano-alpha-768x1024.png",
+          "tier": "plain",
+          "fit": "contain",
+          "objectPosition": "center top",
+          "form": "mistral/nano"
+        },
+        "std": {
+          "sha256": "08b22123d98183efeaef748a70f42fb12726b88220250ce68ca516927c495969",
+          "bytes": 761496,
+          "name": "019-nano-alpha-768x1024.png",
+          "source": "r139/019-nano-alpha-768x1024.png",
+          "tier": "std",
+          "fit": "contain",
+          "objectPosition": "center top",
+          "form": "mistral/nano"
+        },
+        "deep": {
+          "sha256": "08b22123d98183efeaef748a70f42fb12726b88220250ce68ca516927c495969",
+          "bytes": 761496,
+          "name": "019-nano-alpha-768x1024.png",
+          "source": "r139/019-nano-alpha-768x1024.png",
+          "tier": "deep",
+          "fit": "contain",
+          "objectPosition": "center top",
+          "form": "mistral/nano"
+        },
+        "extreme": {
+          "sha256": "08b22123d98183efeaef748a70f42fb12726b88220250ce68ca516927c495969",
+          "bytes": 761496,
+          "name": "019-nano-alpha-768x1024.png",
+          "source": "r139/019-nano-alpha-768x1024.png",
+          "tier": "extreme",
+          "fit": "contain",
+          "objectPosition": "center top",
+          "form": "mistral/nano"
         }
       }
     }

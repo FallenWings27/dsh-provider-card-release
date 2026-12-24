@@ -246,6 +246,58 @@
               }
             }
           }
+        },
+        "helium": {
+          "alias": "氦声飘音猫",
+          "theme": "helium",
+          "grade": 2,
+          "availability": "listed",
+          "persona": {
+            "name": "氦吟",
+            "latin": "HELIUM",
+            "title": "把嗓子吊到云上的气球猫",
+            "summon": "别拽绳子，我自己会飘过来。……说吧，今天想听高的还是低的？",
+            "effort": {
+              "low": "就一句话的事，我提个调就完。",
+              "medium": "气罐拧开了，声儿开始往上走。",
+              "high": "整串气球全放出去——这单我飘到天亮。"
+            },
+            "lowQuota": "气球瘪下去了……{lbl} 只剩 {left}%，{reset} 后我再把气补满。",
+            "skills": [
+              [
+                "升空不燃",
+                "点不着，也压不沉——把整串问题吊起来带走。",
+                "宿主连接器模型目录实读 google/models/gemini-helium（contextWindow 1000000、maxTokens 128000）与 agy-tui/gemini-helium（contextWindow 512000、maxTokens 128000），2026-12-24 实读"
+              ],
+              [
+                "高音提速",
+                "声音一高，答案就跟着往上飘。",
+                "同第一条出处；两处 reasoningEfforts 均实读 low/medium/high/xhigh（google 段另含 minimal），卡面按 V1.4 口径仍只声明 low/medium/high，不为第四档改卡"
+              ]
+            ]
+          },
+          "dialogue": {
+            "effort": {
+              "low": {
+                "level": "form",
+                "lines": [
+                  "就一句话的事，我提个调就完。"
+                ]
+              },
+              "medium": {
+                "level": "form",
+                "lines": [
+                  "气罐拧开了，声儿开始往上走。"
+                ]
+              },
+              "high": {
+                "level": "form",
+                "lines": [
+                  "整串气球全放出去——这单我飘到天亮。"
+                ]
+              }
+            }
+          }
         }
       },
       "formRules": [
@@ -273,13 +325,19 @@
           "kind": "token",
           "token": "neon",
           "form": "neon"
+        },
+        {
+          "kind": "token",
+          "token": "helium",
+          "form": "helium"
         }
       ],
       "alsoCovers": [
         "gemini-4-argon",
         "gemini-4-carbon",
         "gemini-4-hydrogen",
-        "gemini-4-neon"
+        "gemini-4-neon",
+        "gemini-helium"
       ],
       "ctx": "1M",
       "efforts": [
@@ -1627,8 +1685,12 @@
       ],
       "no": "012",
       "ctx": "—",
-      "efforts": [],
-      "def": null,
+      "efforts": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "def": "low",
       "family": true,
       "members": [
         "k3",
@@ -1637,7 +1699,79 @@
         "kimi-k3-1",
         "kimi-for-coding",
         "kimi-for-coding-highspeed",
-        "kimi-k3.1-pro"
+        "kimi-k3.1-pro",
+        "kimi-k3.2-flash"
+      ],
+      "visualFamily": "kimi",
+      "forms": {
+        "pro": {
+          "alias": "星图卷轴月读侍女",
+          "theme": "moonchart",
+          "grade": 0,
+          "availability": "listed",
+          "dialogue": {
+            "effort": {
+              "low": {
+                "level": "form",
+                "lines": [
+                  "月牙一指，主星就在这儿。"
+                ]
+              },
+              "medium": {
+                "level": "form",
+                "lines": [
+                  "卷轴再展一寸，暗礁与岔路都亮了。"
+                ]
+              },
+              "high": {
+                "level": "form",
+                "lines": [
+                  "今夜我不阖眼，把周天星宿校到天明。"
+                ]
+              }
+            }
+          }
+        },
+        "flash": {
+          "alias": "流星传信星使",
+          "theme": "meteor",
+          "grade": 2,
+          "availability": "listed",
+          "dialogue": {
+            "effort": {
+              "low": {
+                "level": "form",
+                "lines": [
+                  "星图一夹，脚下生风！"
+                ]
+              },
+              "medium": {
+                "level": "form",
+                "lines": [
+                  "顺路捎带：三条消息一口气送到。"
+                ]
+              },
+              "high": {
+                "level": "form",
+                "lines": [
+                  "流星划过之前——你的事我先送到！"
+                ]
+              }
+            }
+          }
+        }
+      },
+      "formRules": [
+        {
+          "kind": "token",
+          "token": "pro",
+          "form": "pro"
+        },
+        {
+          "kind": "token",
+          "token": "flash",
+          "form": "flash"
+        }
       ],
       "base": {
         "智力": null,
@@ -2080,14 +2214,155 @@
       ],
       "no": "019",
       "ctx": "—",
-      "efforts": [],
-      "def": null,
+      "efforts": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "def": "low",
       "family": true,
       "members": [
         "mistral-large-2411",
         "codestral-latest"
       ],
       "modelPattern": "mistral|codestral|magistral",
+      "visualFamily": "mistral",
+      "forms": {
+        "large": {
+          "alias": "风涡魔女",
+          "theme": "whirlwind",
+          "grade": 0,
+          "availability": "listed",
+          "dialogue": {
+            "effort": {
+              "low": {
+                "level": "form",
+                "lines": [
+                  "指尖一勾，小旋风把纸页吹到那一行。"
+                ]
+              },
+              "medium": {
+                "level": "form",
+                "lines": [
+                  "长杖横握，三股杂风合成一支曲子。"
+                ]
+              },
+              "high": {
+                "level": "form",
+                "lines": [
+                  "帽檐压低，整座风暴眼都听我调遣！"
+                ]
+              }
+            }
+          }
+        },
+        "flash": {
+          "alias": "疾风信使",
+          "theme": "gale",
+          "grade": 1,
+          "availability": "listed",
+          "dialogue": {
+            "effort": {
+              "low": {
+                "level": "form",
+                "lines": [
+                  "短杖一顿，风先替你探路。"
+                ]
+              },
+              "medium": {
+                "level": "form",
+                "lines": [
+                  "三支风羽一扬，急件先走一程。"
+                ]
+              },
+              "high": {
+                "level": "form",
+                "lines": [
+                  "帽檐不要了——这一程我贴着风跑完！"
+                ]
+              }
+            }
+          }
+        },
+        "small": {
+          "alias": "微风账房",
+          "theme": "draft",
+          "grade": 2,
+          "availability": "listed",
+          "dialogue": {
+            "effort": {
+              "low": {
+                "level": "form",
+                "lines": [
+                  "账本翻开，先把这阵风记一笔。"
+                ]
+              },
+              "medium": {
+                "level": "form",
+                "lines": [
+                  "一笔一笔核过，风账对得上。"
+                ]
+              },
+              "high": {
+                "level": "form",
+                "lines": [
+                  "大风拆成十二笔，每一笔都落得下去。"
+                ]
+              }
+            }
+          }
+        },
+        "nano": {
+          "alias": "口袋微风精灵",
+          "theme": "breeze",
+          "grade": 3,
+          "availability": "listed",
+          "dialogue": {
+            "effort": {
+              "low": {
+                "level": "form",
+                "lines": [
+                  "呼——一口刚好的小风。"
+                ]
+              },
+              "medium": {
+                "level": "form",
+                "lines": [
+                  "风袋抱稳，够你把汗吹干。"
+                ]
+              },
+              "high": {
+                "level": "form",
+                "lines": [
+                  "别嫌我小，这口气能顶一整面帆！"
+                ]
+              }
+            }
+          }
+        }
+      },
+      "formRules": [
+        {
+          "kind": "token",
+          "token": "large",
+          "form": "large"
+        },
+        {
+          "kind": "token",
+          "token": "flash",
+          "form": "flash"
+        },
+        {
+          "kind": "token",
+          "token": "small",
+          "form": "small"
+        },
+        {
+          "kind": "token",
+          "token": "nano",
+          "form": "nano"
+        }
+      ],
       "base": {
         "智力": null,
         "编码": null,

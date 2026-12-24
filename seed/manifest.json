@@ -2158,6 +2158,16 @@
       "createdAt": "2026-12-03T12:23:52.159Z",
       "loopStart": 5.0833
     },
+    "e76a025c-d766-435f-b295-da7812e544db": {
+      "id": "e76a025c-d766-435f-b295-da7812e544db",
+      "ext": "webm",
+      "mime": "video/webm",
+      "bytes": 911290,
+      "sha256": "47a98c08c03664972815d1acb19a71fbc422444602f1796b62d02611ed31fb87",
+      "name": "r120-001-gemini-helium-deep-540x808.webm",
+      "createdAt": "2026-12-03T12:23:52.162Z",
+      "loopStart": 5.0833
+    },
     "def0e013-8bac-4a4b-a98f-09246518dbf1": {
       "id": "def0e013-8bac-4a4b-a98f-09246518dbf1",
       "ext": "webm",
@@ -2506,6 +2516,243 @@
       "name": "m78-m4-summon-hud-loop-v2.webm",
       "createdAt": "2026-12-05T10:16:28.701Z",
       "loopStart": 8.8333
+    },
+    "84726d8d-9f56-45be-be92-3946d04d54ec": {
+      "id": "84726d8d-9f56-45be-be92-3946d04d54ec",
+      "ext": "webm",
+      "mime": "video/webm",
+      "bytes": 1026432,
+      "sha256": "e3d523b6201842c745bf0adac60aa339f068efeba8519a43929829a9c64bb270",
+      "name": "r139-001-gemini-helium-plain-540x808.webm",
+      "createdAt": "2026-12-24T01:10:40.993Z"
+    },
+    "42780291-06ad-4a97-9bc4-b025ce0d4f71": {
+      "id": "42780291-06ad-4a97-9bc4-b025ce0d4f71",
+      "ext": "webm",
+      "mime": "video/webm",
+      "bytes": 898958,
+      "sha256": "898970b3ec8fec4f73a7ac48f8215a80e8045914b22f5100ff10592c558e2d60",
+      "name": "r139-012-kimi-pro-plain-540x808.webm",
+      "createdAt": "2026-12-24T01:10:40.996Z"
+    },
+    "ca07ed23-004e-4d7a-9564-d0331e2c1853": {
+      "id": "ca07ed23-004e-4d7a-9564-d0331e2c1853",
+      "ext": "webm",
+      "mime": "video/webm",
+      "bytes": 903935,
+      "sha256": "1f1a425d0853d3cd58a811519615bb86999b9a8ecfab5e85c21d38a5a77faacb",
+      "name": "r139-012-kimi-pro-deep-540x808.webm",
+      "createdAt": "2026-12-24T01:10:40.998Z"
+    },
+    "0210bc3c-bdaa-4594-ab0f-f5cb33285c81": {
+      "id": "0210bc3c-bdaa-4594-ab0f-f5cb33285c81",
+      "ext": "webm",
+      "mime": "video/webm",
+      "bytes": 836677,
+      "sha256": "9510b2cc89adbde9894d579f4dc919320335d074408c8e99da6fb8a4fe5e5503",
+      "name": "r139-012-kimi-flash-plain-540x808.webm",
+      "createdAt": "2026-12-24T01:10:41.000Z"
+    },
+    "6ea98bfc-46eb-4690-9354-07f64e05c538": {
+      "id": "6ea98bfc-46eb-4690-9354-07f64e05c538",
+      "ext": "webm",
+      "mime": "video/webm",
+      "bytes": 689895,
+      "sha256": "e82b2848008afa8b626a35b044bff577ed9087664469c617609d02f0aee446f2",
+      "name": "r139-012-kimi-flash-deep-540x808.webm",
+      "createdAt": "2026-12-24T01:10:41.002Z"
+    },
+    "c265ac59-57db-4605-9036-3e9b127a6527": {
+      "id": "c265ac59-57db-4605-9036-3e9b127a6527",
+      "ext": "webm",
+      "mime": "video/webm",
+      "bytes": 838878,
+      "sha256": "7ee1617156978db5856952e42469a514ce8c5ce80239b9b75512b9c844f12881",
+      "name": "r139-019-mistral-large-plain-540x808.webm",
+      "createdAt": "2026-12-24T01:10:41.004Z"
+    },
+    "4f018364-caa5-4e0e-8cd2-2e2cd55f9b89": {
+      "id": "4f018364-caa5-4e0e-8cd2-2e2cd55f9b89",
+      "ext": "webm",
+      "mime": "video/webm",
+      "bytes": 1146578,
+      "sha256": "346deaae19b402f4766c556a3d8b33888f37ecd6cd559d30d6e0ca8b0fa92526",
+      "name": "r139-019-mistral-large-deep-540x808.webm",
+      "createdAt": "2026-12-24T01:10:41.007Z"
+    },
+    "2c4e0226-8948-408d-a4cc-7fa0780739b5": {
+      "id": "2c4e0226-8948-408d-a4cc-7fa0780739b5",
+      "ext": "webm",
+      "mime": "video/webm",
+      "bytes": 986240,
+      "sha256": "bb40c37cf3d3515393f562448f6162585b1fad32ab9124fcbcf9a4eb8bde697b",
+      "name": "r139-019-mistral-flash-plain-540x808.webm",
+      "createdAt": "2026-12-24T01:10:41.009Z"
+    },
+    "7cc81f5d-fe0a-46da-85a3-1c0e50a94441": {
+      "id": "7cc81f5d-fe0a-46da-85a3-1c0e50a94441",
+      "ext": "webm",
+      "mime": "video/webm",
+      "bytes": 1101689,
+      "sha256": "a225c0a008307a11583b49adcc8b79a61843a6b50609edca4992e2570427be50",
+      "name": "r139-019-mistral-flash-deep-540x808.webm",
+      "createdAt": "2026-12-24T01:10:41.012Z"
+    },
+    "b2f65db2-4395-4636-ac81-9918295d07f6": {
+      "id": "b2f65db2-4395-4636-ac81-9918295d07f6",
+      "ext": "webm",
+      "mime": "video/webm",
+      "bytes": 792267,
+      "sha256": "41eb6034129054c8adaec1b7895aec8cc8ebeb0e7c05aaa23a23acf97c3dfae5",
+      "name": "r139-019-mistral-small-plain-540x808.webm",
+      "createdAt": "2026-12-24T01:10:41.014Z"
+    },
+    "b7f34acd-086e-4951-999c-49cca983e8a8": {
+      "id": "b7f34acd-086e-4951-999c-49cca983e8a8",
+      "ext": "webm",
+      "mime": "video/webm",
+      "bytes": 1041197,
+      "sha256": "a517bbb296d3332384ea4295aabccb1ef4f7f4c55ee881e61a32ba6b09439cc7",
+      "name": "r139-019-mistral-small-full-540x808.webm",
+      "createdAt": "2026-12-24T01:10:41.016Z"
+    },
+    "a70cd094-a79b-41f0-9dfc-4f41087f697a": {
+      "id": "a70cd094-a79b-41f0-9dfc-4f41087f697a",
+      "ext": "webm",
+      "mime": "video/webm",
+      "bytes": 956661,
+      "sha256": "da7706711f7df78b1d318616f7f1d86d8a027a0ac99d209c760ff0bbae4346cd",
+      "name": "r139-019-mistral-nano-plain-540x808.webm",
+      "createdAt": "2026-12-24T01:10:41.019Z"
+    },
+    "352f595d-12c0-4c15-a1f0-6d0dba87b1ad": {
+      "id": "352f595d-12c0-4c15-a1f0-6d0dba87b1ad",
+      "ext": "webm",
+      "mime": "video/webm",
+      "bytes": 1146162,
+      "sha256": "b67d5b608d0bd0e8eb9baca43112d24ceaa0aeb079b9612a1c794a6d9c85dee6",
+      "name": "r139-019-mistral-nano-deep-540x808.webm",
+      "createdAt": "2026-12-24T01:10:41.022Z"
+    },
+    "de29f824-b5cd-4b29-a40c-68d55f61f9da": {
+      "id": "de29f824-b5cd-4b29-a40c-68d55f61f9da",
+      "ext": "webm",
+      "mime": "video/webm",
+      "bytes": 593051,
+      "sha256": "6ac2b7d6db606b934c18683dcf646bc4cf60db4d69a1e6c6b6ddc5b47b405643",
+      "name": "r139-001-gemini-helium-summon-hud-loop.webm",
+      "createdAt": "2026-12-24T02:36:36.000Z",
+      "loopStart": 3.5833
+    },
+    "eead788c-c291-4ac6-8151-fbd996c9dee4": {
+      "id": "eead788c-c291-4ac6-8151-fbd996c9dee4",
+      "ext": "webm",
+      "mime": "video/webm",
+      "bytes": 773064,
+      "sha256": "c3d7c4842b74a36968d8a5fade8a56e4f45c2f39043a856c132277ea5942d03b",
+      "name": "r139-012-kimi-pro-summon-hud-loop.webm",
+      "createdAt": "2026-12-24T02:36:36.000Z",
+      "loopStart": 3.5833
+    },
+    "5378b124-9a10-41f0-a90e-36f6bd56fa91": {
+      "id": "5378b124-9a10-41f0-a90e-36f6bd56fa91",
+      "ext": "webm",
+      "mime": "video/webm",
+      "bytes": 850807,
+      "sha256": "8fbba96969e3d528cd5dd9a5ee48f5b4e12fb8dbd8a44831113aa32e6e65f9ea",
+      "name": "r139-012-kimi-flash-summon-hud-loop.webm",
+      "createdAt": "2026-12-24T02:36:36.000Z",
+      "loopStart": 3.5833
+    },
+    "e5770774-6480-4be3-ae3b-c9aaa3c76323": {
+      "id": "e5770774-6480-4be3-ae3b-c9aaa3c76323",
+      "ext": "webm",
+      "mime": "video/webm",
+      "bytes": 974765,
+      "sha256": "8b1080cec7f073ec588cc458b0fb2bae7905975cb0298f5ad6a44510907e907a",
+      "name": "r139-019-mistral-large-summon-hud-loop.webm",
+      "createdAt": "2026-12-24T02:36:36.000Z",
+      "loopStart": 3.5833
+    },
+    "ce7e02ab-ef47-4ebf-9aae-2ade84b3e096": {
+      "id": "ce7e02ab-ef47-4ebf-9aae-2ade84b3e096",
+      "ext": "webm",
+      "mime": "video/webm",
+      "bytes": 749848,
+      "sha256": "9d38896f12baa5cf23817381407e963171ef158a938d21f7404cd059cfe4fed6",
+      "name": "r139-019-mistral-flash-summon-hud-loop.webm",
+      "createdAt": "2026-12-24T02:36:36.000Z",
+      "loopStart": 3.5833
+    },
+    "726b893e-4753-40fd-90be-8647aa205912": {
+      "id": "726b893e-4753-40fd-90be-8647aa205912",
+      "ext": "webm",
+      "mime": "video/webm",
+      "bytes": 625920,
+      "sha256": "6dad8dc8b48311365dd3138bbea797ccd1242ebc668550ab1e3919915464f8c6",
+      "name": "r139-019-mistral-small-summon-hud-loop.webm",
+      "createdAt": "2026-12-24T02:36:36.000Z",
+      "loopStart": 3.5833
+    },
+    "7d7403bc-4a8d-42f8-8e81-6da127c50920": {
+      "id": "7d7403bc-4a8d-42f8-8e81-6da127c50920",
+      "ext": "webm",
+      "mime": "video/webm",
+      "bytes": 1144907,
+      "sha256": "c10a1691d1d759cfae801e0026de84b58f3e0af6782a2b09f3a27baafbfede67",
+      "name": "r139-019-mistral-nano-summon-hud-loop.webm",
+      "createdAt": "2026-12-24T02:36:36.000Z",
+      "loopStart": 3.5833
+    },
+    "3e8fc830-841e-4d91-84b9-caf00b8b4481": {
+      "id": "3e8fc830-841e-4d91-84b9-caf00b8b4481",
+      "ext": "png",
+      "mime": "image/png",
+      "bytes": 431371,
+      "sha256": "b30d8c1b48ab3342c747578ae4151e9a2ebe957b5ed3cf15152599569746afd0",
+      "name": "001-helium-alpha-768x1024.png",
+      "createdAt": "2026-12-24T02:36:36.000Z",
+      "cutout": false
+    },
+    "033233b7-dba9-4432-b6ec-32c1b63d5edd": {
+      "id": "033233b7-dba9-4432-b6ec-32c1b63d5edd",
+      "ext": "png",
+      "mime": "image/png",
+      "bytes": 424405,
+      "sha256": "d2099261f077c814b38c4e595e64700b4dcc7071c5bb20ae677826631249486a",
+      "name": "012-flash-alpha-768x1024.png",
+      "createdAt": "2026-12-24T02:36:36.000Z",
+      "cutout": false
+    },
+    "547ccd69-a779-4905-b0a7-36e534c1ddb9": {
+      "id": "547ccd69-a779-4905-b0a7-36e534c1ddb9",
+      "ext": "png",
+      "mime": "image/png",
+      "bytes": 434429,
+      "sha256": "4db84df2f44be2bff6c7b23ba5b85ce319d72dabd4702b49e6b62a80db4345d3",
+      "name": "019-flash-alpha-768x1024.png",
+      "createdAt": "2026-12-24T02:36:36.000Z",
+      "cutout": false
+    },
+    "a41bb5bc-5f7b-4c98-a67e-24c42e320385": {
+      "id": "a41bb5bc-5f7b-4c98-a67e-24c42e320385",
+      "ext": "png",
+      "mime": "image/png",
+      "bytes": 439365,
+      "sha256": "dee4a6677820e78747d0997bc8ad4382e1df3595cbb4f9c5da0e3ebc304b72c4",
+      "name": "019-small-alpha-768x1024.png",
+      "createdAt": "2026-12-24T02:36:36.000Z",
+      "cutout": false
+    },
+    "71c5ceed-7081-489e-a8cf-a2d07e6f457b": {
+      "id": "71c5ceed-7081-489e-a8cf-a2d07e6f457b",
+      "ext": "png",
+      "mime": "image/png",
+      "bytes": 761496,
+      "sha256": "08b22123d98183efeaef748a70f42fb12726b88220250ce68ca516927c495969",
+      "name": "019-nano-alpha-768x1024.png",
+      "createdAt": "2026-12-24T02:36:36.000Z",
+      "cutout": false
     }
   }
 }

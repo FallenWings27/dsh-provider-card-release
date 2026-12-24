@@ -1409,6 +1409,160 @@
       "loopStart": 8.8333,
       "supersedesLegacy": true,
       "updatedAt": "2026-12-05T10:16:28.706Z"
+    },
+    "form:gemini/helium#summon#hud": {
+      "assetId": "de29f824-b5cd-4b29-a40c-68d55f61f9da",
+      "posterAssetId": "3e8fc830-841e-4d91-84b9-caf00b8b4481",
+      "mediaType": "video",
+      "fit": "cover",
+      "objectPosition": "center 20%",
+      "loop": true,
+      "muted": true,
+      "loopStart": 3.5833,
+      "updatedAt": "2026-12-24T02:36:36.000Z"
+    },
+    "form:gemini/helium#idle#hud": {
+      "assetId": "de29f824-b5cd-4b29-a40c-68d55f61f9da",
+      "posterAssetId": "3e8fc830-841e-4d91-84b9-caf00b8b4481",
+      "mediaType": "video",
+      "fit": "cover",
+      "objectPosition": "center 20%",
+      "loop": true,
+      "muted": true,
+      "loopStart": 3.5833,
+      "updatedAt": "2026-12-24T02:36:36.000Z"
+    },
+    "form:kimi/pro#summon#hud": {
+      "assetId": "eead788c-c291-4ac6-8151-fbd996c9dee4",
+      "posterAssetId": "333b2ca9-ccc1-4e02-ad2d-4256b8cfae0a",
+      "mediaType": "video",
+      "fit": "cover",
+      "objectPosition": "center 20%",
+      "loop": true,
+      "muted": true,
+      "loopStart": 3.5833,
+      "updatedAt": "2026-12-24T02:36:36.000Z"
+    },
+    "form:kimi/pro#idle#hud": {
+      "assetId": "eead788c-c291-4ac6-8151-fbd996c9dee4",
+      "posterAssetId": "333b2ca9-ccc1-4e02-ad2d-4256b8cfae0a",
+      "mediaType": "video",
+      "fit": "cover",
+      "objectPosition": "center 20%",
+      "loop": true,
+      "muted": true,
+      "loopStart": 3.5833,
+      "updatedAt": "2026-12-24T02:36:36.000Z"
+    },
+    "form:kimi/flash#summon#hud": {
+      "assetId": "5378b124-9a10-41f0-a90e-36f6bd56fa91",
+      "posterAssetId": "033233b7-dba9-4432-b6ec-32c1b63d5edd",
+      "mediaType": "video",
+      "fit": "cover",
+      "objectPosition": "center 20%",
+      "loop": true,
+      "muted": true,
+      "loopStart": 3.5833,
+      "updatedAt": "2026-12-24T02:36:36.000Z"
+    },
+    "form:kimi/flash#idle#hud": {
+      "assetId": "5378b124-9a10-41f0-a90e-36f6bd56fa91",
+      "posterAssetId": "033233b7-dba9-4432-b6ec-32c1b63d5edd",
+      "mediaType": "video",
+      "fit": "cover",
+      "objectPosition": "center 20%",
+      "loop": true,
+      "muted": true,
+      "loopStart": 3.5833,
+      "updatedAt": "2026-12-24T02:36:36.000Z"
+    },
+    "form:mistral/large#summon#hud": {
+      "assetId": "e5770774-6480-4be3-ae3b-c9aaa3c76323",
+      "posterAssetId": "5ff3f857-1f42-45bb-a467-d21cb054df8f",
+      "mediaType": "video",
+      "fit": "cover",
+      "objectPosition": "center 20%",
+      "loop": true,
+      "muted": true,
+      "loopStart": 3.5833,
+      "updatedAt": "2026-12-24T02:36:36.000Z"
+    },
+    "form:mistral/large#idle#hud": {
+      "assetId": "e5770774-6480-4be3-ae3b-c9aaa3c76323",
+      "posterAssetId": "5ff3f857-1f42-45bb-a467-d21cb054df8f",
+      "mediaType": "video",
+      "fit": "cover",
+      "objectPosition": "center 20%",
+      "loop": true,
+      "muted": true,
+      "loopStart": 3.5833,
+      "updatedAt": "2026-12-24T02:36:36.000Z"
+    },
+    "form:mistral/flash#summon#hud": {
+      "assetId": "ce7e02ab-ef47-4ebf-9aae-2ade84b3e096",
+      "posterAssetId": "547ccd69-a779-4905-b0a7-36e534c1ddb9",
+      "mediaType": "video",
+      "fit": "cover",
+      "objectPosition": "center 20%",
+      "loop": true,
+      "muted": true,
+      "loopStart": 3.5833,
+      "updatedAt": "2026-12-24T02:36:36.000Z"
+    },
+    "form:mistral/flash#idle#hud": {
+      "assetId": "ce7e02ab-ef47-4ebf-9aae-2ade84b3e096",
+      "posterAssetId": "547ccd69-a779-4905-b0a7-36e534c1ddb9",
+      "mediaType": "video",
+      "fit": "cover",
+      "objectPosition": "center 20%",
+      "loop": true,
+      "muted": true,
+      "loopStart": 3.5833,
+      "updatedAt": "2026-12-24T02:36:36.000Z"
+    },
+    "form:mistral/small#summon#hud": {
+      "assetId": "726b893e-4753-40fd-90be-8647aa205912",
+      "posterAssetId": "a41bb5bc-5f7b-4c98-a67e-24c42e320385",
+      "mediaType": "video",
+      "fit": "cover",
+      "objectPosition": "center 20%",
+      "loop": true,
+      "muted": true,
+      "loopStart": 3.5833,
+      "updatedAt": "2026-12-24T02:36:36.000Z"
+    },
+    "form:mistral/small#idle#hud": {
+      "assetId": "726b893e-4753-40fd-90be-8647aa205912",
+      "posterAssetId": "a41bb5bc-5f7b-4c98-a67e-24c42e320385",
+      "mediaType": "video",
+      "fit": "cover",
+      "objectPosition": "center 20%",
+      "loop": true,
+      "muted": true,
+      "loopStart": 3.5833,
+      "updatedAt": "2026-12-24T02:36:36.000Z"
+    },
+    "form:mistral/nano#summon#hud": {
+      "assetId": "7d7403bc-4a8d-42f8-8e81-6da127c50920",
+      "posterAssetId": "71c5ceed-7081-489e-a8cf-a2d07e6f457b",
+      "mediaType": "video",
+      "fit": "cover",
+      "objectPosition": "center 20%",
+      "loop": true,
+      "muted": true,
+      "loopStart": 3.5833,
+      "updatedAt": "2026-12-24T02:36:36.000Z"
+    },
+    "form:mistral/nano#idle#hud": {
+      "assetId": "7d7403bc-4a8d-42f8-8e81-6da127c50920",
+      "posterAssetId": "71c5ceed-7081-489e-a8cf-a2d07e6f457b",
+      "mediaType": "video",
+      "fit": "cover",
+      "objectPosition": "center 20%",
+      "loop": true,
+      "muted": true,
+      "loopStart": 3.5833,
+      "updatedAt": "2026-12-24T02:36:36.000Z"
     }
   }
 }

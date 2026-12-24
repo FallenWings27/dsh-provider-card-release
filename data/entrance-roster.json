@@ -54,8 +54,8 @@
         "confetti"
       ],
       "direction": "from a rising cluster of balloons",
-      "emptyPrompt": "Same scene as the reference image, but the character is completely absent. Keep the environment exactly: a dreamy night sky with soft aurora ribbons and glowing clouds, floating bubbles and pale cyan light. A bunch of pale party balloons rests on the ground, tethered by loose ribbons. WIDE SHOT, empty scene, no people, No text, no watermark.",
-      "entrancePrompt": "Camera locked, no zoom, no camera shake. A cluster of pale helium balloons surges up from the bottom of the frame and drags a ribbon-wrapped silhouette into view; the strings slip loose and she drops the last hand-width, landing light as a feather with confetti puffing out from under her boots. The character enters at her ORIGINAL SCALE lifted into frame by a bunch of party balloons, and the balloons bump against the aurora ribbons and drift off-screen The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. She settles into a composed pose. No text, no watermark.",
+      "emptyPrompt": "Same scene as the reference image, but the character is completely absent. Keep the environment exactly: a rooftop birthday party at golden hour, low warm sunlight raking across the concrete, hundreds of helium balloons rising into a clear amber sky, confetti drifting and paper streamers strung between the railings. A bunch of pale party balloons rests on the ground beside the folding table, tethered by loose curling ribbons that lift and settle. WIDE SHOT, empty scene, no people, No text, no watermark.",
+      "entrancePrompt": "Camera locked, no zoom, no camera shake. A cluster of pale helium balloons surges up from the bottom of the frame and drags a ribbon-wrapped silhouette into view; the strings slip loose and she drops the last hand-width, landing light as a feather with confetti puffing out from under her boots. The character enters at her ORIGINAL SCALE lifted into frame by a bunch of party balloons, and the low golden sunlight flares through the balloon cluster and the paper streamers swing on the railings The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. She settles into a composed pose. No text, no watermark.",
       "idlePrompt": "Camera locked, no zoom, no camera shake. She keeps one hand on a floating balloon string, swaying with it. Loose ribbons and confetti drift on a slower cycle than her sway. Motion stays minimal and always returns to the same pose. The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. No text, no watermark.",
       "loop": {
         "minSeconds": 8,
@@ -65,7 +65,7 @@
           "ambient": 7.0
         }
       },
-      "status": "unreleased",
+      "status": "released",
       "props": {
         "full": [
           {
@@ -76,7 +76,7 @@
         ],
         "plain": []
       },
-      "entrancePromptPlain": "Camera locked, no zoom, no camera shake. A cluster of pale helium balloons surges up from the bottom of the frame and drags a ribbon-wrapped silhouette into view; the strings slip loose and she drops the last hand-width, landing light as a feather with confetti puffing out from under her boots. The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. She settles into a composed pose. No text, no watermark.",
+      "entrancePromptPlain": "Camera locked, no zoom, no camera shake. A cluster of pale helium balloons surges up from the bottom of the frame and drags a ribbon-wrapped silhouette into view; the strings slip loose and she drops the last hand-width, landing light as a feather with confetti puffing out from under her boots. She enters at her ORIGINAL SCALE lifted into frame by a bunch of party balloons while the low golden sunlight flares through the balloon cluster and the paper streamers swing on the railings; the balloons drift off-screen. The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. She settles into a composed pose. No text, no watermark.",
       "idlePromptPlain": "Camera locked, no zoom, no camera shake. She sways gently on her toes, hands loose at her sides, ribbons lifting around her. Loose ribbons and confetti drift on a slower cycle than her sway. Motion stays minimal and always returns to the same pose. The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. No text, no watermark."
     },
     "gemini/carbon": {
@@ -1001,6 +1001,268 @@
       },
       "entrancePromptPlain": "Camera locked, no zoom, no camera shake. Black ink lifts off the floor and spreads upward into a standing figure; she forms as the ink snaps into her gown. The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. She settles into a composed pose. No text, no watermark.",
       "idlePromptPlain": "Camera locked, no zoom, no camera shake. She stands perfectly upright, hands folded into her wide sleeves. The hanging scrolls sway on a longer cycle than her breathing. Motion stays minimal and always returns to the same pose. The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. No text, no watermark."
+    },
+    "kimi/pro": {
+      "element": null,
+      "physics": "moonlit star-chart librarian: unrolled star-chart scroll, brass astrolabe, cool blue night light",
+      "neta": "月读司书展开星图卷轴（月下展卷）",
+      "motif": "moonlit scroll unfurl / 月下展卷",
+      "verbs": [
+        "moonlight pools",
+        "the star scroll unfurls",
+        "brass rings align",
+        "she lifts her gaze"
+      ],
+      "media": [
+        "pale moonlight",
+        "unrolled star-chart scroll",
+        "brass astrolabe rings"
+      ],
+      "direction": "in place, as moonlight gathers over the open scroll",
+      "emptyPrompt": "Same scene as the reference image, but the character is completely absent. Keep the environment exactly: a moonlit observation library with towering star-chart scrolls, brass astronomical instruments and cool blue night light through tall round windows. An unrolled star-chart scroll lies open on a lectern while the brass rings turn slowly, nobody in frame. WIDE SHOT, empty scene, no people, No text, no watermark.",
+      "entrancePrompt": "Camera locked, no zoom, no camera shake. Pale moonlight pools over the lectern and the unrolled star-chart scroll lifts open; the brass astrolabe rings align overhead and she is already standing at the centre of the light, one hand resting on the open scroll. The character enters at her ORIGINAL SCALE lit by gathered moonlight over the star chart, and the golden star and moon ornaments settle around her. The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. She settles into a composed pose. No text, no watermark.",
+      "idlePrompt": "Camera locked, no zoom, no camera shake. She stands beside the lectern with one hand resting on the open star-chart scroll, eyes tracing the constellations. The golden star and moon ornaments drift on a slower cycle than her breathing. Motion stays minimal and always returns to the same pose. The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. No text, no watermark.",
+      "loop": {
+        "minSeconds": 8,
+        "frequencies": {
+          "body": 4.0,
+          "hair": 6.0,
+          "ambient": 9.0
+        }
+      },
+      "status": "ready",
+      "props": {
+        "full": [
+          {
+            "name": "star-chart scroll",
+            "state": "unrolled and held open on the lectern under one hand",
+            "hold": "steady"
+          }
+        ],
+        "plain": []
+      },
+      "entrancePromptPlain": "Camera locked, no zoom, no camera shake. Pale moonlight pools over the lectern and the brass astrolabe rings align overhead; she is already standing at the centre of the light, hands folded, the empty lectern beside her. The character enters at her ORIGINAL SCALE lit by gathered moonlight, and the drifting golden ornaments settle around her. The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. She settles into a composed pose. No text, no watermark.",
+      "idlePromptPlain": "Camera locked, no zoom, no camera shake. She stands with her hands folded at her waist, eyes fixed on the star chart above. The drifting golden ornaments move on a slower cycle than her breathing. Motion stays minimal and always returns to the same pose. The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. No text, no watermark."
+    },
+    "kimi/flash": {
+      "element": null,
+      "physics": "swift comet courier: rolled star-chart baton, messenger satchel, rooftop wind",
+      "neta": "彗星掠过屋顶观象台（流星快递）",
+      "motif": "comet rooftop pass / 彗星过顶",
+      "verbs": [
+        "a comet streaks past",
+        "rooftop lamps blink on",
+        "she taps the star scroll",
+        "the comet tail fades"
+      ],
+      "media": [
+        "a streaking comet",
+        "star-shaped rooftop lamps",
+        "rolled star-chart scroll"
+      ],
+      "direction": "in place on the rooftop walkway, comet passing overhead",
+      "emptyPrompt": "Same scene as the reference image, but the character is completely absent. Keep the environment exactly: the rooftop observatory walkway at night, a bright comet streaking across the deep blue sky, strings of star-shaped lamps, a round observatory dome behind her and a brisk wind. The star-shaped lamps sway in the wind, nobody in frame. WIDE SHOT, empty scene, no people, No text, no watermark.",
+      "entrancePrompt": "Camera locked, no zoom, no camera shake. A comet streaks across the deep blue sky and the rooftop lamps blink on one by one; she is already standing at the rail as the comet tail fades, tapping a rolled star-chart scroll against her palm. The character enters at her ORIGINAL SCALE under the passing comet, and the star-shaped lamps sway and the wind lifts her ribbons. The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. She settles into a composed pose. No text, no watermark.",
+      "idlePrompt": "Camera locked, no zoom, no camera shake. She stands at the rail with the rolled star-chart scroll in one hand, other hand on her hip, watching the sky. The star-shaped lamps sway on a slower cycle than her breathing. Motion stays minimal and always returns to the same pose. The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. No text, no watermark.",
+      "loop": {
+        "minSeconds": 8,
+        "frequencies": {
+          "body": 3.5,
+          "hair": 5.5,
+          "ambient": 8.0
+        }
+      },
+      "status": "ready",
+      "props": {
+        "full": [
+          {
+            "name": "messenger satchel",
+            "state": "slung at her hip, full of rolled star maps",
+            "hold": "steady"
+          },
+          {
+            "name": "star-chart scroll",
+            "state": "rolled and held like a baton in one hand",
+            "hold": "steady"
+          }
+        ],
+        "plain": []
+      },
+      "entrancePromptPlain": "Camera locked, no zoom, no camera shake. A comet streaks across the deep blue sky and the rooftop lamps blink on one by one; she is already standing at the rail as the comet tail fades, hands empty at her sides. The character enters at her ORIGINAL SCALE under the passing comet, and the star-shaped lamps sway and the wind lifts her ribbons. The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. She settles into a composed pose. No text, no watermark.",
+      "idlePromptPlain": "Camera locked, no zoom, no camera shake. She stands at the rail with her hands behind her back, watching the sky. The star-shaped lamps sway on a slower cycle than her breathing. Motion stays minimal and always returns to the same pose. The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. No text, no watermark."
+    },
+    "mistral/large": {
+      "element": null,
+      "physics": "senior wind-witch: wide-brimmed red-and-white witch hat, wooden staff, blue wind vortex",
+      "neta": "风涡魔女把木杖点地成风（控风登场）",
+      "motif": "wind vortex summon / 风涡定场",
+      "verbs": [
+        "wind ribbons coil",
+        "the pennants snap",
+        "she plants the wooden staff",
+        "the vortex steadies"
+      ],
+      "media": [
+        "blue wind vortex",
+        "orange-yellow ribbons",
+        "tall bending grass"
+      ],
+      "direction": "in place on the hilltop, wind gathering around the staff",
+      "emptyPrompt": "Same scene as the reference image, but the character is completely absent. Keep the environment exactly: a windy hilltop meadow with tall grass bending inside a blue wind vortex, orange-and-yellow pennants and a distant windmill. A thin wooden staff stands planted in the grass with wind ribbons circling it, nobody in frame. WIDE SHOT, empty scene, no people, No text, no watermark.",
+      "entrancePrompt": "Camera locked, no zoom, no camera shake. Wind ribbons coil across the meadow and the orange-and-yellow pennants snap; she plants the wooden staff once and the blue vortex steadies around its tip as she stands at the centre of the hilltop. The character enters at her ORIGINAL SCALE inside a settling blue wind vortex, and the tall grass bends outward and the ribbons stream. The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. She settles into a composed pose. No text, no watermark.",
+      "idlePrompt": "Camera locked, no zoom, no camera shake. She stands with the wooden staff held upright in one hand, the blue vortex turning slowly around its tip. The orange-yellow ribbons stream on a slower cycle than the vortex. Motion stays minimal and always returns to the same pose. The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. No text, no watermark.",
+      "loop": {
+        "minSeconds": 8,
+        "frequencies": {
+          "body": 4.5,
+          "hair": 6.5,
+          "ambient": 10.0
+        }
+      },
+      "status": "ready",
+      "props": {
+        "full": [
+          {
+            "name": "wooden staff",
+            "state": "held upright in her right hand, a glowing blue wind vortex wrapped around its tip",
+            "hold": "steady"
+          }
+        ],
+        "plain": []
+      },
+      "entrancePromptPlain": "Camera locked, no zoom, no camera shake. Wind ribbons coil across the meadow and the pennants snap; she is already standing at the centre of the hilltop, hands empty as the blue vortex swirls around her. The character enters at her ORIGINAL SCALE inside a settling blue wind vortex, and the tall grass bends outward and the ribbons stream. The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. She settles into a composed pose. No text, no watermark.",
+      "idlePromptPlain": "Camera locked, no zoom, no camera shake. She stands at the centre of the hill with her hands relaxed at her sides, hair and skirt lifted by the breeze. The orange-yellow ribbons stream on a slower cycle than her breathing. Motion stays minimal and always returns to the same pose. The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. No text, no watermark."
+    },
+    "mistral/flash": {
+      "element": null,
+      "physics": "swift wind-courier: twin ponytails, red beret with white feather, slim ivory-and-gold wind flute",
+      "neta": "信使掠过山口摇响风笛（疾风邮驿）",
+      "motif": "courier gust dash / 疾风邮驿",
+      "verbs": [
+        "orange ribbons stream",
+        "a blue-white gust curls",
+        "she touches down",
+        "the courier pennants flap"
+      ],
+      "media": [
+        "blue-white gust",
+        "orange courier pennants",
+        "ivory-and-gold wind flute"
+      ],
+      "direction": "in place on the stone relay path, gust curling round her",
+      "emptyPrompt": "Same scene as the reference image, but the character is completely absent. Keep the environment exactly: a high mountain courier pass at noon, a stone relay path with tall grass and orange-yellow courier pennants snapping in a bright blue gust, a small stone beacon tower and a distant ridge under fast clouds. A thin blue-white gust curls over the empty path, nobody in frame. WIDE SHOT, empty scene, no people, No text, no watermark.",
+      "entrancePrompt": "Camera locked, no zoom, no camera shake. Orange ribbons stream across the stone path as a blue-white gust curls and she touches down already in place, the slim ivory-and-gold wind flute raised in one hand while the courier pennants flap behind her. The character enters at her ORIGINAL SCALE at the centre of the relay path, and the tall grass bows and the gust spirals off her boots. The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. She settles into a composed pose. No text, no watermark.",
+      "idlePrompt": "Camera locked, no zoom, no camera shake. She stands at the relay path with the wind flute held at her side, orange ribbons and twin ponytails lifting. The courier pennants flap on a slower cycle than her breathing. Motion stays minimal and always returns to the same pose. The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. No text, no watermark.",
+      "loop": {
+        "minSeconds": 8,
+        "frequencies": {
+          "body": 3.5,
+          "hair": 4.5,
+          "ambient": 6.5
+        }
+      },
+      "status": "ready",
+      "props": {
+        "full": [
+          {
+            "name": "ivory-and-gold wind flute",
+            "state": "held in one raised hand, a blue-white gust curling off its tip",
+            "hold": "steady"
+          }
+        ],
+        "plain": []
+      },
+      "entrancePromptPlain": "Camera locked, no zoom, no camera shake. Orange ribbons stream across the stone path as a blue-white gust curls and she touches down already in place, hands empty while the courier pennants flap behind her. The character enters at her ORIGINAL SCALE at the centre of the relay path, and the tall grass bows and the gust spirals off her boots. The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. She settles into a composed pose. No text, no watermark.",
+      "idlePromptPlain": "Camera locked, no zoom, no camera shake. She stands at the relay path with her hands loose at her sides, twin ponytails lifting in the wind. The courier pennants flap on a slower cycle than her breathing. Motion stays minimal and always returns to the same pose. The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. No text, no watermark."
+    },
+    "mistral/small": {
+      "element": null,
+      "physics": "petite wind-ledger keeper: low bun, thin gold monocle, crimson short capelet, open navy-blue ledger",
+      "neta": "账房翻簿记风（会计登场）",
+      "motif": "ledger wind entry / 账房记风",
+      "verbs": [
+        "a ledger page turns",
+        "the quill scratches",
+        "she stamps the book",
+        "dandelion seeds lift"
+      ],
+      "media": [
+        "open navy-blue ledger",
+        "white feather quill",
+        "drifting dandelion seeds"
+      ],
+      "direction": "in place at the counting-room desk, pages turning in the breeze",
+      "emptyPrompt": "Same scene as the reference image, but the character is completely absent. Keep the environment exactly: the open counting-room attic of an old wooden windmill, tall open windows showing a bright windy meadow and distant orange pennants, shelves of ledger books and hanging paper wind-catchers, brass anemometers and abacuses on a wooden desk, drifting dandelion seeds and pale blue wind ribbons. An open navy-blue ledger lies on the desk with its pages riffling, nobody in frame. WIDE SHOT, empty scene, no people, No text, no watermark.",
+      "entrancePrompt": "Camera locked, no zoom, no camera shake. A ledger page turns in the breeze and a white quill scratches once; she is already standing at the desk, the thin gold monocle catching the window light. The character enters at her ORIGINAL SCALE in the counting-room attic, while the dandelion seeds lift and the paper wind-catchers spin. The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. She settles into a composed pose. No text, no watermark.",
+      "idlePrompt": "Camera locked, no zoom, no camera shake. She stands at the desk with the open navy-blue ledger in one hand, the white feather quill poised in the other, one eyebrow arched. The dandelion seeds lift and drift on a slower cycle than her breathing. Motion stays minimal and always returns to the same pose. The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. No text, no watermark.",
+      "loop": {
+        "minSeconds": 8,
+        "frequencies": {
+          "body": 4.0,
+          "hair": 6.5,
+          "ambient": 10.0
+        }
+      },
+      "status": "ready",
+      "props": {
+        "full": [
+          {
+            "name": "navy-blue ledger book",
+            "state": "held open in her left hand, gold compass emblem on the cover",
+            "hold": "steady"
+          },
+          {
+            "name": "white feather quill",
+            "state": "held in her right hand, poised over the page",
+            "hold": "steady"
+          }
+        ],
+        "plain": []
+      },
+      "entrancePromptPlain": "Camera locked, no zoom, no camera shake. A ledger page turns in the breeze on the desk; she is already standing beside it, hands empty and relaxed, the thin gold monocle catching the window light. The character enters at her ORIGINAL SCALE in the counting-room attic, and the dandelion seeds lift and the paper wind-catchers spin. The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. She settles into a composed pose. No text, no watermark.",
+      "idlePromptPlain": "Camera locked, no zoom, no camera shake. She stands at the desk with her hands folded behind her back, eyes running over the open ledger. The dandelion seeds lift and drift on a slower cycle than her breathing. Motion stays minimal and always returns to the same pose. The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. No text, no watermark."
+    },
+    "mistral/nano": {
+      "element": null,
+      "physics": "pocket wind-sprite apprentice: oversized witch hat, tiny capelet, round wind-sprite companion, clay ocarina",
+      "neta": "口袋风精灵吹响陶笛（小魔女与风灵）",
+      "motif": "clover breeze puff / 草地风团",
+      "verbs": [
+        "the wind-sprite bounces",
+        "a breeze puff spins",
+        "she blows the ocarina",
+        "seeds drift around her boots"
+      ],
+      "media": [
+        "little blue-white breeze puff",
+        "round cream-white wind sprite",
+        "dandelion seeds"
+      ],
+      "direction": "in place on the clover meadow, the breeze puff circling her boots",
+      "emptyPrompt": "Same scene as the reference image, but the character is completely absent. Keep the environment exactly: a quiet clover meadow in soft afternoon light, a checkered picnic blanket and a wicker basket, a giant dandelion puff seeding in a gentle breeze, tiny petals and seeds drifting. A little blue-white breeze puff circles over the grass, nobody in frame. WIDE SHOT, empty scene, no people, No text, no watermark.",
+      "entrancePrompt": "Camera locked, no zoom, no camera shake. The wind-sprite bounces out from behind the picnic basket and a breeze puff spins across the clover; she blows one bright note on the clay ocarina and is already standing in the grass with the sprite hugging her side. The character enters at her ORIGINAL SCALE in the meadow, and seeds drift around her boots as the dandelion fluff scatters. The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. She settles into a composed pose. No text, no watermark.",
+      "idlePrompt": "Camera locked, no zoom, no camera shake. She stands in the clover with the clay ocarina in both hands, her round wind sprite bobbing at her side. Seeds drift around her boots on a slower cycle than her breathing. Motion stays minimal and always returns to the same pose. The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. No text, no watermark.",
+      "loop": {
+        "minSeconds": 8,
+        "frequencies": {
+          "body": 3.5,
+          "hair": 5.0,
+          "ambient": 8.0
+        }
+      },
+      "status": "ready",
+      "props": {
+        "full": [
+          {
+            "name": "clay ocarina",
+            "state": "held to her lips in both hands",
+            "hold": "steady"
+          }
+        ],
+        "plain": []
+      },
+      "entrancePromptPlain": "Camera locked, no zoom, no camera shake. The wind-sprite bounces out from behind the picnic basket and a breeze puff spins across the clover; she is already standing in the grass with the sprite hugging her side, her hands empty. The character enters at her ORIGINAL SCALE in the meadow, and seeds drift around her boots as the dandelion fluff scatters. The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. She settles into a composed pose. No text, no watermark.",
+      "idlePromptPlain": "Camera locked, no zoom, no camera shake. She stands in the clover with her hands clasped behind her back, her round wind sprite bobbing at her side. Seeds drift around her boots on a slower cycle than her breathing. Motion stays minimal and always returns to the same pose. The character must NOT scale up or grow; she keeps her ORIGINAL SCALE. No text, no watermark."
     }
   }
 }

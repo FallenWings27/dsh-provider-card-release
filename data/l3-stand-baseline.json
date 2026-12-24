@@ -262,6 +262,29 @@
    "entry_lock": true
   },
   {
+   "form": "gemini/helium",
+   "tier": "plain",
+   "sample": "r139-001-gemini-helium-A-540x808",
+   "verdict": "pass",
+   "mass_off_pct": 0.6,
+   "extent_off_pct": 0.4,
+   "left_margin_px": 187,
+   "right_margin_px": 182,
+   "measured_at": "2026-12-24T07:41+0800",
+   "method": "python pipeline/qc-stand.py --band 实测（R139 Helium A 段素装/满装共用片，原始输出见 var/tmp/r139/l3-stand-helium/REPORT.md）",
+   "secondary": {
+    "method": "band",
+    "band": [
+     0.55,
+     0.95
+    ],
+    "cols": 275,
+    "mass_off_pct": 1.6,
+    "usable": true,
+    "confidence": "medium"
+   }
+  },
+  {
    "form": "gemini/hydrogen",
    "tier": "deep",
    "sample": "hydrogen-entrance",
@@ -412,6 +435,282 @@
    "extent_off_pct": 5.1,
    "left_margin_px": 129,
    "right_margin_px": 73
+  },
+  {
+   "form": "kimi/flash",
+   "tier": "deep",
+   "sample": "r139-012-kimi-flash-deep-540x808",
+   "verdict": "pass",
+   "mass_off_pct": 2.7,
+   "extent_off_pct": 3.1,
+   "left_margin_px": 193,
+   "right_margin_px": 158,
+   "measured_at": "2026-12-24T07:22+0800",
+   "method": "python pipeline/qc-stand.py --band 实测（R139 012/019 交付片，原始输出见 var/tmp/r139/l3-stand/REPORT.md）",
+   "secondary": {
+    "method": "band",
+    "band": [
+     0.55,
+     0.95
+    ],
+    "cols": 186,
+    "mass_off_pct": 4.8,
+    "usable": true,
+    "confidence": "medium"
+   }
+  },
+  {
+   "form": "kimi/flash",
+   "tier": "plain",
+   "sample": "r139-012-kimi-flash-plain-540x808",
+   "verdict": "pass",
+   "mass_off_pct": 2.5,
+   "extent_off_pct": 3.0,
+   "left_margin_px": 196,
+   "right_margin_px": 163,
+   "measured_at": "2026-12-24T07:22+0800",
+   "method": "python pipeline/qc-stand.py --band 实测（R139 012/019 交付片，原始输出见 var/tmp/r139/l3-stand/REPORT.md）",
+   "secondary": {
+    "method": "band",
+    "band": [
+     0.55,
+     0.95
+    ],
+    "cols": 148,
+    "mass_off_pct": 3.6,
+    "usable": true,
+    "confidence": "medium"
+   }
+  },
+  {
+   "form": "kimi/pro",
+   "tier": "deep",
+   "sample": "r139-012-kimi-pro-deep-540x808",
+   "verdict": "pass",
+   "mass_off_pct": 1.6,
+   "extent_off_pct": 5.1,
+   "left_margin_px": 84,
+   "right_margin_px": 28,
+   "measured_at": "2026-12-24T07:22+0800",
+   "method": "python pipeline/qc-stand.py --band 实测（R139 012/019 交付片，原始输出见 var/tmp/r139/l3-stand/REPORT.md）",
+   "secondary": {
+    "method": "band",
+    "band": [
+     0.55,
+     0.95
+    ],
+    "cols": 408,
+    "mass_off_pct": 1.4,
+    "usable": true,
+    "confidence": "medium"
+   }
+  },
+  {
+   "form": "kimi/pro",
+   "tier": "plain",
+   "sample": "r139-012-kimi-pro-plain-540x808",
+   "verdict": "pass",
+   "mass_off_pct": 1.7,
+   "extent_off_pct": 1.1,
+   "left_margin_px": 69,
+   "right_margin_px": 56,
+   "measured_at": "2026-12-24T07:22+0800",
+   "method": "python pipeline/qc-stand.py --band 实测（R139 012/019 交付片，原始输出见 var/tmp/r139/l3-stand/REPORT.md）",
+   "secondary": {
+    "method": "band",
+    "band": [
+     0.55,
+     0.95
+    ],
+    "cols": 388,
+    "mass_off_pct": 0.5,
+    "usable": true,
+    "confidence": "medium"
+   }
+  },
+  {
+   "form": "mistral/flash",
+   "tier": "deep",
+   "sample": "r139-019-mistral-flash-deep-540x808",
+   "verdict": "pass",
+   "mass_off_pct": 0.3,
+   "extent_off_pct": 0.4,
+   "left_margin_px": 210,
+   "right_margin_px": 205,
+   "measured_at": "2026-12-24T07:22+0800",
+   "method": "python pipeline/qc-stand.py --band 实测（R139 012/019 交付片，原始输出见 var/tmp/r139/l3-stand/REPORT.md）",
+   "secondary": {
+    "method": "band",
+    "band": [
+     0.55,
+     0.95
+    ],
+    "cols": 120,
+    "mass_off_pct": 3.5,
+    "usable": true,
+    "confidence": "medium"
+   }
+  },
+  {
+   "form": "mistral/flash",
+   "tier": "plain",
+   "sample": "r139-019-mistral-flash-plain-540x808",
+   "verdict": "pass",
+   "mass_off_pct": 2.3,
+   "extent_off_pct": 2.5,
+   "left_margin_px": 210,
+   "right_margin_px": 182,
+   "measured_at": "2026-12-24T07:22+0800",
+   "method": "python pipeline/qc-stand.py --band 实测（R139 012/019 交付片，原始输出见 var/tmp/r139/l3-stand/REPORT.md）",
+   "secondary": {
+    "method": "band",
+    "band": [
+     0.55,
+     0.95
+    ],
+    "cols": 100,
+    "mass_off_pct": 2.3,
+    "usable": true,
+    "confidence": "medium"
+   }
+  },
+  {
+   "form": "mistral/large",
+   "tier": "deep",
+   "sample": "r139-019-mistral-large-deep-540x808",
+   "verdict": "pass",
+   "mass_off_pct": 3.1,
+   "extent_off_pct": 4.2,
+   "left_margin_px": 86,
+   "right_margin_px": 40,
+   "measured_at": "2026-12-24T07:22+0800",
+   "method": "python pipeline/qc-stand.py --band 实测（R139 012/019 交付片，原始输出见 var/tmp/r139/l3-stand/REPORT.md）",
+   "secondary": {
+    "method": "band",
+    "band": [
+     0.55,
+     0.95
+    ],
+    "cols": 380,
+    "mass_off_pct": 1.5,
+    "usable": true,
+    "confidence": "medium"
+   }
+  },
+  {
+   "form": "mistral/large",
+   "tier": "plain",
+   "sample": "r139-019-mistral-large-plain-540x808",
+   "verdict": "pass",
+   "mass_off_pct": 2.1,
+   "extent_off_pct": 2.5,
+   "left_margin_px": 102,
+   "right_margin_px": 74,
+   "measured_at": "2026-12-24T07:22+0800",
+   "method": "python pipeline/qc-stand.py --band 实测（R139 012/019 交付片，原始输出见 var/tmp/r139/l3-stand/REPORT.md）",
+   "secondary": {
+    "method": "band",
+    "band": [
+     0.55,
+     0.95
+    ],
+    "cols": 379,
+    "mass_off_pct": 1.5,
+    "usable": true,
+    "confidence": "medium"
+   }
+  },
+  {
+   "form": "mistral/nano",
+   "tier": "deep",
+   "sample": "r139-019-mistral-nano-deep-540x808",
+   "verdict": "warn",
+   "mass_off_pct": -5.7,
+   "extent_off_pct": -9.7,
+   "left_margin_px": 0,
+   "right_margin_px": 104,
+   "measured_at": "2026-12-24T07:22+0800",
+   "method": "python pipeline/qc-stand.py --band 实测（R139 012/019 交付片，原始输出见 var/tmp/r139/l3-stand/REPORT.md）",
+   "secondary": {
+    "method": "band",
+    "band": [
+     0.55,
+     0.95
+    ],
+    "cols": 493,
+    "mass_off_pct": -5.4,
+    "usable": true,
+    "confidence": "medium"
+   }
+  },
+  {
+   "form": "mistral/nano",
+   "tier": "plain",
+   "sample": "r139-019-mistral-nano-plain-540x808",
+   "verdict": "pass",
+   "mass_off_pct": 1.5,
+   "extent_off_pct": 1.4,
+   "left_margin_px": 106,
+   "right_margin_px": 90,
+   "measured_at": "2026-12-24T07:22+0800",
+   "method": "python pipeline/qc-stand.py --band 实测（R139 012/019 交付片，原始输出见 var/tmp/r139/l3-stand/REPORT.md）",
+   "secondary": {
+    "method": "band",
+    "band": [
+     0.55,
+     0.95
+    ],
+    "cols": 303,
+    "mass_off_pct": -1.3,
+    "usable": true,
+    "confidence": "medium"
+   }
+  },
+  {
+   "form": "mistral/small",
+   "tier": "deep",
+   "sample": "r139-019-mistral-small-full-540x808",
+   "verdict": "pass",
+   "mass_off_pct": 0.2,
+   "extent_off_pct": 1.0,
+   "left_margin_px": 185,
+   "right_margin_px": 173,
+   "measured_at": "2026-12-24T07:22+0800",
+   "method": "python pipeline/qc-stand.py --band 实测（R139 012/019 交付片，原始输出见 var/tmp/r139/l3-stand/REPORT.md）",
+   "secondary": {
+    "method": "band",
+    "band": [
+     0.55,
+     0.95
+    ],
+    "cols": 204,
+    "mass_off_pct": -0.2,
+    "usable": true,
+    "confidence": "medium"
+   }
+  },
+  {
+   "form": "mistral/small",
+   "tier": "plain",
+   "sample": "r139-019-mistral-small-plain-540x808",
+   "verdict": "pass",
+   "mass_off_pct": -0.3,
+   "extent_off_pct": -0.3,
+   "left_margin_px": 185,
+   "right_margin_px": 187,
+   "measured_at": "2026-12-24T07:22+0800",
+   "method": "python pipeline/qc-stand.py --band 实测（R139 012/019 交付片，原始输出见 var/tmp/r139/l3-stand/REPORT.md）",
+   "secondary": {
+    "method": "band",
+    "band": [
+     0.55,
+     0.95
+    ],
+    "cols": 196,
+    "mass_off_pct": -0.0,
+    "usable": true,
+    "confidence": "medium"
+   }
   },
   {
    "form": "openai/astra",

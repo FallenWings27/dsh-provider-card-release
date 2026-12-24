@@ -218,6 +218,49 @@
               }
             }
           }
+        },
+        "helium": {
+          "alias": "Helium-Voice Floating Cat",
+          "persona": {
+            "name": "HELIUM",
+            "title": "The Balloon Cat Who Hoists Her Voice Up Into the Clouds",
+            "summon": "Don't tug the string — I drift over on my own. …Go on, tell me: do you want to hear the high notes or the low ones today?",
+            "effort": {
+              "low": "Just one sentence — I lift one pitch and it's done.",
+              "medium": "The gas valve is open — my voice starts climbing.",
+              "high": "I let the whole string of balloons go — this job, I float through till dawn."
+            },
+            "lowQuota": "The balloon has gone limp… {lbl} has only {left}% left — I'll pump the gas back in after {reset}.",
+            "skills": [
+              [
+                "Rises Without Burning",
+                "Can't be lit, can't be pressed down — I hoist the whole string of problems and carry them off."
+              ],
+              [
+                "Higher Pitch, Faster Climb",
+                "The higher my voice goes, the higher the answer floats along with it."
+              ]
+            ]
+          },
+          "dialogue": {
+            "effort": {
+              "low": {
+                "lines": [
+                  "Just one sentence — I lift one pitch and it's done."
+                ]
+              },
+              "medium": {
+                "lines": [
+                  "The gas valve is open — my voice starts climbing."
+                ]
+              },
+              "high": {
+                "lines": [
+                  "I let the whole string of balloons go — this job, I float through till dawn."
+                ]
+              }
+            }
+          }
         }
       }
     },
@@ -824,6 +867,52 @@
             "Unmeasured star positions stay blank on my chart — I never paint fake stars to fill the sky."
           ]
         ]
+      },
+      "forms": {
+        "pro": {
+          "alias": "Star-Chart Moon Reader",
+          "dialogue": {
+            "effort": {
+              "low": {
+                "lines": [
+                  "One tap of the crescent hairpin — the leading star sits right here."
+                ]
+              },
+              "medium": {
+                "lines": [
+                  "Unroll the scroll another inch — hidden reefs and forks both light up."
+                ]
+              },
+              "high": {
+                "lines": [
+                  "Eyes open all night: the whole star chart re-checked until the last lamp goes out."
+                ]
+              }
+            }
+          }
+        },
+        "flash": {
+          "alias": "Meteor Message Courier",
+          "dialogue": {
+            "effort": {
+              "low": {
+                "lines": [
+                  "Chart tucked under one arm — wind already in my heels!"
+                ]
+              },
+              "medium": {
+                "lines": [
+                  "Running the route anyway: three messages dropped off in one breath."
+                ]
+              },
+              "high": {
+                "lines": [
+                  "Before the meteor streak fades — your errand lands first!"
+                ]
+              }
+            }
+          }
+        }
       }
     },
     "013": {
@@ -1019,6 +1108,96 @@
             "Wide red-and-white brim pressed over golden hair, orange eyes wide against the gale — who dares stare this witch down?"
           ]
         ]
+      },
+      "forms": {
+        "large": {
+          "alias": "Vortex Witch",
+          "dialogue": {
+            "effort": {
+              "low": {
+                "lines": [
+                  "One crook of the finger — a small whirlwind carries the page straight to the right line."
+                ]
+              },
+              "medium": {
+                "lines": [
+                  "Long staff held crosswise — three stray gusts braided into a single tune."
+                ]
+              },
+              "high": {
+                "lines": [
+                  "Brim pressed low — the whole eye of the storm takes my orders!"
+                ]
+              }
+            }
+          }
+        },
+        "flash": {
+          "alias": "Gale Courier",
+          "dialogue": {
+            "effort": {
+              "low": {
+                "lines": [
+                  "A tap of the short staff — the wind scouts the road ahead for you."
+                ]
+              },
+              "medium": {
+                "lines": [
+                  "Three wind feathers lifted — rush orders take the first leg."
+                ]
+              },
+              "high": {
+                "lines": [
+                  "Hat brim's coming off — I ride this run flat against the gale!"
+                ]
+              }
+            }
+          }
+        },
+        "small": {
+          "alias": "Breeze Bookkeeper",
+          "dialogue": {
+            "effort": {
+              "low": {
+                "lines": [
+                  "Ledger open — one entry for this gust, to start with."
+                ]
+              },
+              "medium": {
+                "lines": [
+                  "Line by line, checked through — the wind accounts balance."
+                ]
+              },
+              "high": {
+                "lines": [
+                  "The gale split into twelve entries, every one of them posted."
+                ]
+              }
+            }
+          }
+        },
+        "nano": {
+          "alias": "Pocket Breeze Sprite",
+          "dialogue": {
+            "effort": {
+              "low": {
+                "lines": [
+                  "Whoosh — one puff, just the right size."
+                ]
+              },
+              "medium": {
+                "lines": [
+                  "Wind pouch hugged tight — enough to dry the sweat off you."
+                ]
+              },
+              "high": {
+                "lines": [
+                  "Don't call me small — this breath could fill a whole sail!"
+                ]
+              }
+            }
+          }
+        }
       }
     },
     "020": {

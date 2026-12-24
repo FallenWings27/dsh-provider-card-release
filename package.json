@@ -11,7 +11,11 @@
     "bundle",
     "role-card",
     "character-card",
-    "model-picker"
+    "model-picker",
+    "角色卡",
+    "模型卡片",
+    "模型切换",
+    "模型选择"
   ],
   "license": "MIT",
   "author": "FallenWings27",

@@ -2,7 +2,7 @@
 
 本文件记录 `@mirai27/dsh-provider-card` 对外可见的变更。格式参考 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.1.0/)，版本号遵循 [语义化版本](https://semver.org/lang/zh-CN/)。
 
-最新发布版：`2.2.0`（2026-12-06）。
+最新发布版：`2.3.0`（2026-12-24）。
 
 两种安装方式拿到的东西不一样，读每一版时请留意：
 
